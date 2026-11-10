@@ -1,0 +1,21 @@
+{
+  "definitionLines": [
+    "to [[throw]], to [[toss]] {{+obj|ar|acc<at whom> + :بِ<with what>}}",
+    "to [[throw away]], to [[throw out]], to [[discard]]",
+    "to [[shoot]] {{+obj|ar|acc<at whom> + :بِ<with what>}}",
+    "to baselessly [[accuse]], to [[defame]]"
+  ],
+  "headwordEvidence": "{{ar-verb|I.pass.vn:رَمْي,رِمَايَة}}",
+  "pageID": 3377942,
+  "pronunciationEvidence": "{{ar-pr|رَمَى}}",
+  "revisionID": 93326111,
+  "revisionSHA1": "65cf931a286d722224c3a8eec3f766c4b8e632fb",
+  "revisionTimestamp": "2026-10-01T17:30:55Z",
+  "rootEvidence": "{{ar-rootbox|ر م ي}}",
+  "selector": {
+    "etymology": "Etymology",
+    "verbOrdinal": 1
+  },
+  "snapshotVersion": 1,
+  "title": "رمى"
+}

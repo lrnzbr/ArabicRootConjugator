@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#f7f6ef">
+<title>Awzaan — An Arabic root explorer</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<aside class="sidebar">
+  <a class="brand" href="#explore" aria-label="Awzaan home"><span class="brand-mark">أ</span>awzaan<span class="brand-dot">.</span></a>
+  <div class="side-description">A little root.<br>A world of meaning.</div>
+  <nav aria-label="Main navigation">
+    <button data-page="explore" class="nav-item active"><span data-icon="explore"></span>Explore <span class="nav-arrow">↗</span></button>
+    <button data-page="saved" class="nav-item"><span data-icon="bookmark"></span>Saved roots <span id="saved-count" class="count">0</span></button>
+    <button data-page="guide" class="nav-item"><span data-icon="book"></span>Field notes</button>
+    <button data-page="reports" class="nav-item"><span aria-hidden="true">⚑</span>Your reports</button>
+  </nav>
+  <div class="sidebar-bottom"><div class="small-orbit">✳</div><p>Grow your Arabic,<br>one root at a time.</p><span class="edition">THE SEED EDITION · 001</span></div>
+</aside>
+<div class="app-shell">
+<header class="topbar"><span id="breadcrumb">THE EXPLORER</span><div><span class="status-dot"></span> <select id="dataset" aria-label="Dictionary dataset"><option value="seed">Seed dictionary</option><option value="pilot">Imported pilot</option></select> <span id="preview-badge" class="preview-badge">UI PREVIEW</span></div></header>
+<main id="main" tabindex="-1"></main>
+<footer class="footer"><span>Made for the curious.</span><span lang="ar" dir="rtl">كل كلمة حكاية</span><span>3 sample roots · Modern Standard Arabic</span></footer>
+</div>
+<dialog id="detail" aria-labelledby="detail-title"></dialog>
+<dialog id="report-dialog" aria-labelledby="report-title"></dialog>
+<div id="toast" role="status"></div>
+<script type="module" src="app.js"></script>
+</body>
+</html>

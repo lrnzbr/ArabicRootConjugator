@@ -1,0 +1,3213 @@
+[
+  {
+    "aliases" : [
+
+    ],
+    "availability" : [
+      {
+        "citations" : [
+
+        ],
+        "formNumber" : 1,
+        "note" : "Not yet assessed against a named dictionary. Seed entries are unreviewed.",
+        "review" : {
+          "status" : "needsReview"
+        },
+        "rootID" : "root:كتب",
+        "status" : "unknown"
+      },
+      {
+        "citations" : [
+
+        ],
+        "formNumber" : 2,
+        "note" : "Not yet assessed against a named dictionary. Seed entries are unreviewed.",
+        "review" : {
+          "status" : "needsReview"
+        },
+        "rootID" : "root:كتب",
+        "status" : "unknown"
+      },
+      {
+        "citations" : [
+
+        ],
+        "formNumber" : 3,
+        "note" : "Not yet assessed against a named dictionary. Seed entries are unreviewed.",
+        "review" : {
+          "status" : "needsReview"
+        },
+        "rootID" : "root:كتب",
+        "status" : "unknown"
+      },
+      {
+        "citations" : [
+
+        ],
+        "formNumber" : 4,
+        "note" : "Not yet assessed against a named dictionary. Seed entries are unreviewed.",
+        "review" : {
+          "status" : "needsReview"
+        },
+        "rootID" : "root:كتب",
+        "status" : "unknown"
+      },
+      {
+        "citations" : [
+
+        ],
+        "formNumber" : 5,
+        "note" : "Not yet assessed against a named dictionary. Seed entries are unreviewed.",
+        "review" : {
+          "status" : "needsReview"
+        },
+        "rootID" : "root:كتب",
+        "status" : "unknown"
+      },
+      {
+        "citations" : [
+
+        ],
+        "formNumber" : 6,
+        "note" : "Not yet assessed against a named dictionary. Seed entries are unreviewed.",
+        "review" : {
+          "status" : "needsReview"
+        },
+        "rootID" : "root:كتب",
+        "status" : "unknown"
+      },
+      {
+        "citations" : [
+
+        ],
+        "formNumber" : 7,
+        "note" : "Not yet assessed against a named dictionary. Seed entries are unreviewed.",
+        "review" : {
+          "status" : "needsReview"
+        },
+        "rootID" : "root:كتب",
+        "status" : "unknown"
+      },
+      {
+        "citations" : [
+
+        ],
+        "formNumber" : 8,
+        "note" : "Not yet assessed against a named dictionary. Seed entries are unreviewed.",
+        "review" : {
+          "status" : "needsReview"
+        },
+        "rootID" : "root:كتب",
+        "status" : "unknown"
+      },
+      {
+        "citations" : [
+
+        ],
+        "formNumber" : 9,
+        "note" : "Not yet assessed against a named dictionary. Seed entries are unreviewed.",
+        "review" : {
+          "status" : "needsReview"
+        },
+        "rootID" : "root:كتب",
+        "status" : "unknown"
+      },
+      {
+        "citations" : [
+
+        ],
+        "formNumber" : 10,
+        "note" : "Not yet assessed against a named dictionary. Seed entries are unreviewed.",
+        "review" : {
+          "status" : "needsReview"
+        },
+        "rootID" : "root:كتب",
+        "status" : "unknown"
+      }
+    ],
+    "forms" : [
+      {
+        "arabic" : "كَتَبَ",
+        "conjugation" : [
+          {
+            "id" : "perfect",
+            "rows" : [
+              {
+                "features" : {
+                  "aspect" : "perfect",
+                  "gender" : "masculine",
+                  "mood" : "notApplicable",
+                  "number" : "singular",
+                  "person" : "third",
+                  "voice" : "active"
+                },
+                "id" : "3ms",
+                "label" : "He",
+                "origin" : "lexicalOverride",
+                "pronoun" : "هُوَ",
+                "status" : "available",
+                "variants" : [
+                  {
+                    "text" : "كَتَبَ"
+                  }
+                ]
+              },
+              {
+                "features" : {
+                  "aspect" : "perfect",
+                  "gender" : "feminine",
+                  "mood" : "notApplicable",
+                  "number" : "singular",
+                  "person" : "third",
+                  "voice" : "active"
+                },
+                "generatorVersion" : "sound-form-i-active-1.0.0",
+                "id" : "3fs",
+                "label" : "She",
+                "origin" : "generated",
+                "pronoun" : "هِيَ",
+                "status" : "available",
+                "variants" : [
+                  {
+                    "text" : "كَتَبَتْ"
+                  }
+                ]
+              },
+              {
+                "features" : {
+                  "aspect" : "perfect",
+                  "gender" : "masculine",
+                  "mood" : "notApplicable",
+                  "number" : "dual",
+                  "person" : "third",
+                  "voice" : "active"
+                },
+                "generatorVersion" : "sound-form-i-active-1.0.0",
+                "id" : "3md",
+                "label" : "They two (m.)",
+                "origin" : "generated",
+                "pronoun" : "هُمَا",
+                "status" : "available",
+                "variants" : [
+                  {
+                    "text" : "كَتَبَا"
+                  }
+                ]
+              },
+              {
+                "features" : {
+                  "aspect" : "perfect",
+                  "gender" : "feminine",
+                  "mood" : "notApplicable",
+                  "number" : "dual",
+                  "person" : "third",
+                  "voice" : "active"
+                },
+                "generatorVersion" : "sound-form-i-active-1.0.0",
+                "id" : "3fd",
+                "label" : "They two (f.)",
+                "origin" : "generated",
+                "pronoun" : "هُمَا",
+                "status" : "available",
+                "variants" : [
+                  {
+                    "text" : "كَتَبَتَا"
+                  }
+                ]
+              },
+              {
+                "features" : {
+                  "aspect" : "perfect",
+                  "gender" : "masculine",
+                  "mood" : "notApplicable",
+                  "number" : "plural",
+                  "person" : "third",
+                  "voice" : "active"
+                },
+                "generatorVersion" : "sound-form-i-active-1.0.0",
+                "id" : "3mp",
+                "label" : "They (m.)",
+                "origin" : "generated",
+                "pronoun" : "هُمْ",
+                "status" : "available",
+                "variants" : [
+                  {
+                    "text" : "كَتَبُوا"
+                  }
+                ]
+              },
+              {
+                "features" : {
+                  "aspect" : "perfect",
+                  "gender" : "feminine",
+                  "mood" : "notApplicable",
+                  "number" : "plural",
+                  "person" : "third",
+                  "voice" : "active"
+                },
+                "generatorVersion" : "sound-form-i-active-1.0.0",
+                "id" : "3fp",
+                "label" : "They (f.)",
+                "origin" : "generated",
+                "pronoun" : "هُنَّ",
+                "status" : "available",
+                "variants" : [
+                  {
+                    "text" : "كَتَبْنَ"
+                  }
+                ]
+              },
+              {
+                "features" : {
+                  "aspect" : "perfect",
+                  "gender" : "masculine",
+                  "mood" : "notApplicable",
+                  "number" : "singular",
+                  "person" : "second",
+                  "voice" : "active"
+                },
+                "generatorVersion" : "sound-form-i-active-1.0.0",
+                "id" : "2ms",
+                "label" : "You (m. sg.)",
+                "origin" : "generated",
+                "pronoun" : "أَنْتَ",
+                "status" : "available",
+                "variants" : [
+                  {
+                    "text" : "كَتَبْتَ"
+                  }
+                ]
+              },
+              {
+                "features" : {
+                  "aspect" : "perfect",
+                  "gender" : "feminine",
+                  "mood" : "notApplicable",
+                  "number" : "singular",
+                  "person" : "second",
+                  "voice" : "active"
+                },
+                "generatorVersion" : "sound-form-i-active-1.0.0",
+                "id" : "2fs",
+                "label" : "You (f. sg.)",
+                "origin" : "generated",
+                "pronoun" : "أَنْتِ",
+                "status" : "available",
+                "variants" : [
+                  {
+                    "text" : "كَتَبْتِ"
+                  }
+                ]
+              },
+              {
+                "features" : {
+                  "aspect" : "perfect",
+                  "gender" : "masculine",
+                  "mood" : "notApplicable",
+                  "number" : "dual",
+                  "person" : "second",
+                  "voice" : "active"
+                },
+                "generatorVersion" : "sound-form-i-active-1.0.0",
+                "id" : "2md",
+                "label" : "You two (m.)",
+                "origin" : "generated",
+                "pronoun" : "أَنْتُمَا",
+                "status" : "available",
+                "variants" : [
+                  {
+                    "text" : "كَتَبْتُمَا"
+                  }
+                ]
+              },
+              {
+                "features" : {
+                  "aspect" : "perfect",
+                  "gender" : "feminine",
+                  "mood" : "notApplicable",
+                  "number" : "dual",
+                  "person" : "second",
+                  "voice" : "active"
+                },
+                "generatorVersion" : "sound-form-i-active-1.0.0",
+                "id" : "2fd",
+                "label" : "You two (f.)",
+                "origin" : "generated",
+                "pronoun" : "أَنْتُمَا",
+                "status" : "available",
+                "variants" : [
+                  {
+                    "text" : "كَتَبْتُمَا"
+                  }
+                ]
+              },
+              {
+                "features" : {
+                  "aspect" : "perfect",
+                  "gender" : "masculine",
+                  "mood" : "notApplicable",
+                  "number" : "plural",
+                  "person" : "second",
+                  "voice" : "active"
+                },
+                "generatorVersion" : "sound-form-i-active-1.0.0",
+                "id" : "2mp",
+                "label" : "You (m. pl.)",
+                "origin" : "generated",
+                "pronoun" : "أَنْتُمْ",
+                "status" : "available",
+                "variants" : [
+                  {
+                    "text" : "كَتَبْتُمْ"
+                  }
+                ]
+              },
+              {
+                "features" : {
+                  "aspect" : "perfect",
+                  "gender" : "feminine",
+                  "mood" : "notApplicable",
+                  "number" : "plural",
+                  "person" : "second",
+                  "voice" : "active"
+                },
+                "generatorVersion" : "sound-form-i-active-1.0.0",
+                "id" : "2fp",
+                "label" : "You (f. pl.)",
+                "origin" : "generated",
+                "pronoun" : "أَنْتُنَّ",
+                "status" : "available",
+                "variants" : [
+                  {
+                    "text" : "كَتَبْتُنَّ"
+                  }
+                ]
+              },
+              {
+                "features" : {
+                  "aspect" : "perfect",
+                  "gender" : "common",
+                  "mood" : "notApplicable",
+                  "number" : "singular",
+                  "person" : "first",
+                  "voice" : "active"
+                },
+                "generatorVersion" : "sound-form-i-active-1.0.0",
+                "id" : "1s",
+                "label" : "I",
+                "origin" : "generated",
+                "pronoun" : "أَنَا",
+                "status" : "available",
+                "variants" : [
+                  {
+                    "text" : "كَتَبْتُ"
+                  }
+                ]
+              },
+              {
+                "features" : {
+                  "aspect" : "perfect",
+                  "gender" : "common",
+                  "mood" : "notApplicable",
+                  "number" : "plural",
+                  "person" : "first",
+                  "voice" : "active"
+                },
+                "generatorVersion" : "sound-form-i-active-1.0.0",
+                "id" : "1p",
+                "label" : "We",
+                "origin" : "generated",
+                "pronoun" : "نَحْنُ",
+                "status" : "available",
+                "variants" : [
+                  {
+                    "text" : "كَتَبْنَا"
+                  }
+                ]
+              }
+            ],
+            "title" : "Past"
+          },
+          {
+            "id" : "indicative",
+            "rows" : [
+              {
+                "features" : {
+                  "aspect" : "imperfect",
+                  "gender" : "masculine",
+                  "mood" : "indicative",
+                  "number" : "singular",
+                  "person" : "third",
+                  "voice" : "active"
+                },
+                "id" : "3ms",
+                "label" : "He",
+                "origin" : "lexicalOverride",
+                "pronoun" : "هُوَ",
+                "status" : "available",
+                "variants" : [
+                  {
+                    "text" : "يَكْتُبُ"
+                  }
+                ]
+              },
+              {
+                "features" : {
+                  "aspect" : "imperfect",
+                  "gender" : "feminine",
+                  "mood" : "indicative",
+                  "number" : "singular",
+                  "person" : "third",
+                  "voice" : "active"
+                },
+                "generatorVersion" : "sound-form-i-active-1.0.0",
+                "id" : "3fs",
+                "label" : "She",
+                "origin" : "generated",
+                "pronoun" : "هِيَ",
+                "status" : "available",
+                "variants" : [
+                  {
+                    "text" : "تَكْتُبُ"
+                  }
+                ]
+              },
+              {
+                "features" : {
+                  "aspect" : "imperfect",
+                  "gender" : "masculine",
+                  "mood" : "indicative",
+                  "number" : "dual",
+                  "person" : "third",
+                  "voice" : "active"
+                },
+                "generatorVersion" : "sound-form-i-active-1.0.0",
+                "id" : "3md",
+                "label" : "They two (m.)",
+                "origin" : "generated",
+                "pronoun" : "هُمَا",
+                "status" : "available",
+                "variants" : [
+                  {
+                    "text" : "يَكْتُبَانِ"
+                  }
+                ]
+              },
+              {
+                "features" : {
+                  "aspect" : "imperfect",
+                  "gender" : "feminine",
+                  "mood" : "indicative",
+                  "number" : "dual",
+                  "person" : "third",
+                  "voice" : "active"
+                },
+                "generatorVersion" : "sound-form-i-active-1.0.0",
+                "id" : "3fd",
+                "label" : "They two (f.)",
+                "origin" : "generated",
+                "pronoun" : "هُمَا",
+                "status" : "available",
+                "variants" : [
+                  {
+                    "text" : "تَكْتُبَانِ"
+                  }
+                ]
+              },
+              {
+                "features" : {
+                  "aspect" : "imperfect",
+                  "gender" : "masculine",
+                  "mood" : "indicative",
+                  "number" : "plural",
+                  "person" : "third",
+                  "voice" : "active"
+                },
+                "generatorVersion" : "sound-form-i-active-1.0.0",
+                "id" : "3mp",
+                "label" : "They (m.)",
+                "origin" : "generated",
+                "pronoun" : "هُمْ",
+                "status" : "available",
+                "variants" : [
+                  {
+                    "text" : "يَكْتُبُونَ"
+                  }
+                ]
+              },
+              {
+                "features" : {
+                  "aspect" : "imperfect",
+                  "gender" : "feminine",
+                  "mood" : "indicative",
+                  "number" : "plural",
+                  "person" : "third",
+                  "voice" : "active"
+                },
+                "generatorVersion" : "sound-form-i-active-1.0.0",
+                "id" : "3fp",
+                "label" : "They (f.)",
+                "origin" : "generated",
+                "pronoun" : "هُنَّ",
+                "status" : "available",
+                "variants" : [
+                  {
+                    "text" : "يَكْتُبْنَ"
+                  }
+                ]
+              },
+              {
+                "features" : {
+                  "aspect" : "imperfect",
+                  "gender" : "masculine",
+                  "mood" : "indicative",
+                  "number" : "singular",
+                  "person" : "second",
+                  "voice" : "active"
+                },
+                "generatorVersion" : "sound-form-i-active-1.0.0",
+                "id" : "2ms",
+                "label" : "You (m. sg.)",
+                "origin" : "generated",
+                "pronoun" : "أَنْتَ",
+                "status" : "available",
+                "variants" : [
+                  {
+                    "text" : "تَكْتُبُ"
+                  }
+                ]
+              },
+              {
+                "features" : {
+                  "aspect" : "imperfect",
+                  "gender" : "feminine",
+                  "mood" : "indicative",
+                  "number" : "singular",
+                  "person" : "second",
+                  "voice" : "active"
+                },
+                "generatorVersion" : "sound-form-i-active-1.0.0",
+                "id" : "2fs",
+                "label" : "You (f. sg.)",
+                "origin" : "generated",
+                "pronoun" : "أَنْتِ",
+                "status" : "available",
+                "variants" : [
+                  {
+                    "text" : "تَكْتُبِينَ"
+                  }
+                ]
+              },
+              {
+                "features" : {
+                  "aspect" : "imperfect",
+                  "gender" : "masculine",
+                  "mood" : "indicative",
+                  "number" : "dual",
+                  "person" : "second",
+                  "voice" : "active"
+                },
+                "generatorVersion" : "sound-form-i-active-1.0.0",
+                "id" : "2md",
+                "label" : "You two (m.)",
+                "origin" : "generated",
+                "pronoun" : "أَنْتُمَا",
+                "status" : "available",
+                "variants" : [
+                  {
+                    "text" : "تَكْتُبَانِ"
+                  }
+                ]
+              },
+              {
+                "features" : {
+                  "aspect" : "imperfect",
+                  "gender" : "feminine",
+                  "mood" : "indicative",
+                  "number" : "dual",
+                  "person" : "second",
+                  "voice" : "active"
+                },
+                "generatorVersion" : "sound-form-i-active-1.0.0",
+                "id" : "2fd",
+                "label" : "You two (f.)",
+                "origin" : "generated",
+                "pronoun" : "أَنْتُمَا",
+                "status" : "available",
+                "variants" : [
+                  {
+                    "text" : "تَكْتُبَانِ"
+                  }
+                ]
+              },
+              {
+                "features" : {
+                  "aspect" : "imperfect",
+                  "gender" : "masculine",
+                  "mood" : "indicative",
+                  "number" : "plural",
+                  "person" : "second",
+                  "voice" : "active"
+                },
+                "generatorVersion" : "sound-form-i-active-1.0.0",
+                "id" : "2mp",
+                "label" : "You (m. pl.)",
+                "origin" : "generated",
+                "pronoun" : "أَنْتُمْ",
+                "status" : "available",
+                "variants" : [
+                  {
+                    "text" : "تَكْتُبُونَ"
+                  }
+                ]
+              },
+              {
+                "features" : {
+                  "aspect" : "imperfect",
+                  "gender" : "feminine",
+                  "mood" : "indicative",
+                  "number" : "plural",
+                  "person" : "second",
+                  "voice" : "active"
+                },
+                "generatorVersion" : "sound-form-i-active-1.0.0",
+                "id" : "2fp",
+                "label" : "You (f. pl.)",
+                "origin" : "generated",
+                "pronoun" : "أَنْتُنَّ",
+                "status" : "available",
+                "variants" : [
+                  {
+                    "text" : "تَكْتُبْنَ"
+                  }
+                ]
+              },
+              {
+                "features" : {
+                  "aspect" : "imperfect",
+                  "gender" : "common",
+                  "mood" : "indicative",
+                  "number" : "singular",
+                  "person" : "first",
+                  "voice" : "active"
+                },
+                "generatorVersion" : "sound-form-i-active-1.0.0",
+                "id" : "1s",
+                "label" : "I",
+                "origin" : "generated",
+                "pronoun" : "أَنَا",
+                "status" : "available",
+                "variants" : [
+                  {
+                    "text" : "أَكْتُبُ"
+                  }
+                ]
+              },
+              {
+                "features" : {
+                  "aspect" : "imperfect",
+                  "gender" : "common",
+                  "mood" : "indicative",
+                  "number" : "plural",
+                  "person" : "first",
+                  "voice" : "active"
+                },
+                "generatorVersion" : "sound-form-i-active-1.0.0",
+                "id" : "1p",
+                "label" : "We",
+                "origin" : "generated",
+                "pronoun" : "نَحْنُ",
+                "status" : "available",
+                "variants" : [
+                  {
+                    "text" : "نَكْتُبُ"
+                  }
+                ]
+              }
+            ],
+            "title" : "Present · indicative"
+          },
+          {
+            "id" : "subjunctive",
+            "rows" : [
+              {
+                "features" : {
+                  "aspect" : "imperfect",
+                  "gender" : "masculine",
+                  "mood" : "subjunctive",
+                  "number" : "singular",
+                  "person" : "third",
+                  "voice" : "active"
+                },
+                "generatorVersion" : "sound-form-i-active-1.0.0",
+                "id" : "3ms",
+                "label" : "He",
+                "origin" : "generated",
+                "pronoun" : "هُوَ",
+                "status" : "available",
+                "variants" : [
+                  {
+                    "text" : "يَكْتُبَ"
+                  }
+                ]
+              },
+              {
+                "features" : {
+                  "aspect" : "imperfect",
+                  "gender" : "feminine",
+                  "mood" : "subjunctive",
+                  "number" : "singular",
+                  "person" : "third",
+                  "voice" : "active"
+                },
+                "generatorVersion" : "sound-form-i-active-1.0.0",
+                "id" : "3fs",
+                "label" : "She",
+                "origin" : "generated",
+                "pronoun" : "هِيَ",
+                "status" : "available",
+                "variants" : [
+                  {
+                    "text" : "تَكْتُبَ"
+                  }
+                ]
+              },
+              {
+                "features" : {
+                  "aspect" : "imperfect",
+                  "gender" : "masculine",
+                  "mood" : "subjunctive",
+                  "number" : "dual",
+                  "person" : "third",
+                  "voice" : "active"
+                },
+                "generatorVersion" : "sound-form-i-active-1.0.0",
+                "id" : "3md",
+                "label" : "They two (m.)",
+                "origin" : "generated",
+                "pronoun" : "هُمَا",
+                "status" : "available",
+                "variants" : [
+                  {
+                    "text" : "يَكْتُبَا"
+                  }
+                ]
+              },
+              {
+                "features" : {
+                  "aspect" : "imperfect",
+                  "gender" : "feminine",
+                  "mood" : "subjunctive",
+                  "number" : "dual",
+                  "person" : "third",
+                  "voice" : "active"
+                },
+                "generatorVersion" : "sound-form-i-active-1.0.0",
+                "id" : "3fd",
+                "label" : "They two (f.)",
+                "origin" : "generated",
+                "pronoun" : "هُمَا",
+                "status" : "available",
+                "variants" : [
+                  {
+                    "text" : "تَكْتُبَا"
+                  }
+                ]
+              },
+              {
+                "features" : {
+                  "aspect" : "imperfect",
+                  "gender" : "masculine",
+                  "mood" : "subjunctive",
+                  "number" : "plural",
+                  "person" : "third",
+                  "voice" : "active"
+                },
+                "generatorVersion" : "sound-form-i-active-1.0.0",
+                "id" : "3mp",
+                "label" : "They (m.)",
+                "origin" : "generated",
+                "pronoun" : "هُمْ",
+                "status" : "available",
+                "variants" : [
+                  {
+                    "text" : "يَكْتُبُوا"
+                  }
+                ]
+              },
+              {
+                "features" : {
+                  "aspect" : "imperfect",
+                  "gender" : "feminine",
+                  "mood" : "subjunctive",
+                  "number" : "plural",
+                  "person" : "third",
+                  "voice" : "active"
+                },
+                "generatorVersion" : "sound-form-i-active-1.0.0",
+                "id" : "3fp",
+                "label" : "They (f.)",
+                "origin" : "generated",
+                "pronoun" : "هُنَّ",
+                "status" : "available",
+                "variants" : [
+                  {
+                    "text" : "يَكْتُبْنَ"
+                  }
+                ]
+              },
+              {
+                "features" : {
+                  "aspect" : "imperfect",
+                  "gender" : "masculine",
+                  "mood" : "subjunctive",
+                  "number" : "singular",
+                  "person" : "second",
+                  "voice" : "active"
+                },
+                "generatorVersion" : "sound-form-i-active-1.0.0",
+                "id" : "2ms",
+                "label" : "You (m. sg.)",
+                "origin" : "generated",
+                "pronoun" : "أَنْتَ",
+                "status" : "available",
+                "variants" : [
+                  {
+                    "text" : "تَكْتُبَ"
+                  }
+                ]
+              },
+              {
+                "features" : {
+                  "aspect" : "imperfect",
+                  "gender" : "feminine",
+                  "mood" : "subjunctive",
+                  "number" : "singular",
+                  "person" : "second",
+                  "voice" : "active"
+                },
+                "generatorVersion" : "sound-form-i-active-1.0.0",
+                "id" : "2fs",
+                "label" : "You (f. sg.)",
+                "origin" : "generated",
+                "pronoun" : "أَنْتِ",
+                "status" : "available",
+                "variants" : [
+                  {
+                    "text" : "تَكْتُبِي"
+                  }
+                ]
+              },
+              {
+                "features" : {
+                  "aspect" : "imperfect",
+                  "gender" : "masculine",
+                  "mood" : "subjunctive",
+                  "number" : "dual",
+                  "person" : "second",
+                  "voice" : "active"
+                },
+                "generatorVersion" : "sound-form-i-active-1.0.0",
+                "id" : "2md",
+                "label" : "You two (m.)",
+                "origin" : "generated",
+                "pronoun" : "أَنْتُمَا",
+                "status" : "available",
+                "variants" : [
+                  {
+                    "text" : "تَكْتُبَا"
+                  }
+                ]
+              },
+              {
+                "features" : {
+                  "aspect" : "imperfect",
+                  "gender" : "feminine",
+                  "mood" : "subjunctive",
+                  "number" : "dual",
+                  "person" : "second",
+                  "voice" : "active"
+                },
+                "generatorVersion" : "sound-form-i-active-1.0.0",
+                "id" : "2fd",
+                "label" : "You two (f.)",
+                "origin" : "generated",
+                "pronoun" : "أَنْتُمَا",
+                "status" : "available",
+                "variants" : [
+                  {
+                    "text" : "تَكْتُبَا"
+                  }
+                ]
+              },
+              {
+                "features" : {
+                  "aspect" : "imperfect",
+                  "gender" : "masculine",
+                  "mood" : "subjunctive",
+                  "number" : "plural",
+                  "person" : "second",
+                  "voice" : "active"
+                },
+                "generatorVersion" : "sound-form-i-active-1.0.0",
+                "id" : "2mp",
+                "label" : "You (m. pl.)",
+                "origin" : "generated",
+                "pronoun" : "أَنْتُمْ",
+                "status" : "available",
+                "variants" : [
+                  {
+                    "text" : "تَكْتُبُوا"
+                  }
+                ]
+              },
+              {
+                "features" : {
+                  "aspect" : "imperfect",
+                  "gender" : "feminine",
+                  "mood" : "subjunctive",
+                  "number" : "plural",
+                  "person" : "second",
+                  "voice" : "active"
+                },
+                "generatorVersion" : "sound-form-i-active-1.0.0",
+                "id" : "2fp",
+                "label" : "You (f. pl.)",
+                "origin" : "generated",
+                "pronoun" : "أَنْتُنَّ",
+                "status" : "available",
+                "variants" : [
+                  {
+                    "text" : "تَكْتُبْنَ"
+                  }
+                ]
+              },
+              {
+                "features" : {
+                  "aspect" : "imperfect",
+                  "gender" : "common",
+                  "mood" : "subjunctive",
+                  "number" : "singular",
+                  "person" : "first",
+                  "voice" : "active"
+                },
+                "generatorVersion" : "sound-form-i-active-1.0.0",
+                "id" : "1s",
+                "label" : "I",
+                "origin" : "generated",
+                "pronoun" : "أَنَا",
+                "status" : "available",
+                "variants" : [
+                  {
+                    "text" : "أَكْتُبَ"
+                  }
+                ]
+              },
+              {
+                "features" : {
+                  "aspect" : "imperfect",
+                  "gender" : "common",
+                  "mood" : "subjunctive",
+                  "number" : "plural",
+                  "person" : "first",
+                  "voice" : "active"
+                },
+                "generatorVersion" : "sound-form-i-active-1.0.0",
+                "id" : "1p",
+                "label" : "We",
+                "origin" : "generated",
+                "pronoun" : "نَحْنُ",
+                "status" : "available",
+                "variants" : [
+                  {
+                    "text" : "نَكْتُبَ"
+                  }
+                ]
+              }
+            ],
+            "title" : "Present · subjunctive"
+          },
+          {
+            "id" : "jussive",
+            "rows" : [
+              {
+                "features" : {
+                  "aspect" : "imperfect",
+                  "gender" : "masculine",
+                  "mood" : "jussive",
+                  "number" : "singular",
+                  "person" : "third",
+                  "voice" : "active"
+                },
+                "generatorVersion" : "sound-form-i-active-1.0.0",
+                "id" : "3ms",
+                "label" : "He",
+                "origin" : "generated",
+                "pronoun" : "هُوَ",
+                "status" : "available",
+                "variants" : [
+                  {
+                    "text" : "يَكْتُبْ"
+                  }
+                ]
+              },
+              {
+                "features" : {
+                  "aspect" : "imperfect",
+                  "gender" : "feminine",
+                  "mood" : "jussive",
+                  "number" : "singular",
+                  "person" : "third",
+                  "voice" : "active"
+                },
+                "generatorVersion" : "sound-form-i-active-1.0.0",
+                "id" : "3fs",
+                "label" : "She",
+                "origin" : "generated",
+                "pronoun" : "هِيَ",
+                "status" : "available",
+                "variants" : [
+                  {
+                    "text" : "تَكْتُبْ"
+                  }
+                ]
+              },
+              {
+                "features" : {
+                  "aspect" : "imperfect",
+                  "gender" : "masculine",
+                  "mood" : "jussive",
+                  "number" : "dual",
+                  "person" : "third",
+                  "voice" : "active"
+                },
+                "generatorVersion" : "sound-form-i-active-1.0.0",
+                "id" : "3md",
+                "label" : "They two (m.)",
+                "origin" : "generated",
+                "pronoun" : "هُمَا",
+                "status" : "available",
+                "variants" : [
+                  {
+                    "text" : "يَكْتُبَا"
+                  }
+                ]
+              },
+              {
+                "features" : {
+                  "aspect" : "imperfect",
+                  "gender" : "feminine",
+                  "mood" : "jussive",
+                  "number" : "dual",
+                  "person" : "third",
+                  "voice" : "active"
+                },
+                "generatorVersion" : "sound-form-i-active-1.0.0",
+                "id" : "3fd",
+                "label" : "They two (f.)",
+                "origin" : "generated",
+                "pronoun" : "هُمَا",
+                "status" : "available",
+                "variants" : [
+                  {
+                    "text" : "تَكْتُبَا"
+                  }
+                ]
+              },
+              {
+                "features" : {
+                  "aspect" : "imperfect",
+                  "gender" : "masculine",
+                  "mood" : "jussive",
+                  "number" : "plural",
+                  "person" : "third",
+                  "voice" : "active"
+                },
+                "generatorVersion" : "sound-form-i-active-1.0.0",
+                "id" : "3mp",
+                "label" : "They (m.)",
+                "origin" : "generated",
+                "pronoun" : "هُمْ",
+                "status" : "available",
+                "variants" : [
+                  {
+                    "text" : "يَكْتُبُوا"
+                  }
+                ]
+              },
+              {
+                "features" : {
+                  "aspect" : "imperfect",
+                  "gender" : "feminine",
+                  "mood" : "jussive",
+                  "number" : "plural",
+                  "person" : "third",
+                  "voice" : "active"
+                },
+                "generatorVersion" : "sound-form-i-active-1.0.0",
+                "id" : "3fp",
+                "label" : "They (f.)",
+                "origin" : "generated",
+                "pronoun" : "هُنَّ",
+                "status" : "available",
+                "variants" : [
+                  {
+                    "text" : "يَكْتُبْنَ"
+                  }
+                ]
+              },
+              {
+                "features" : {
+                  "aspect" : "imperfect",
+                  "gender" : "masculine",
+                  "mood" : "jussive",
+                  "number" : "singular",
+                  "person" : "second",
+                  "voice" : "active"
+                },
+                "generatorVersion" : "sound-form-i-active-1.0.0",
+                "id" : "2ms",
+                "label" : "You (m. sg.)",
+                "origin" : "generated",
+                "pronoun" : "أَنْتَ",
+                "status" : "available",
+                "variants" : [
+                  {
+                    "text" : "تَكْتُبْ"
+                  }
+                ]
+              },
+              {
+                "features" : {
+                  "aspect" : "imperfect",
+                  "gender" : "feminine",
+                  "mood" : "jussive",
+                  "number" : "singular",
+                  "person" : "second",
+                  "voice" : "active"
+                },
+                "generatorVersion" : "sound-form-i-active-1.0.0",
+                "id" : "2fs",
+                "label" : "You (f. sg.)",
+                "origin" : "generated",
+                "pronoun" : "أَنْتِ",
+                "status" : "available",
+                "variants" : [
+                  {
+                    "text" : "تَكْتُبِي"
+                  }
+                ]
+              },
+              {
+                "features" : {
+                  "aspect" : "imperfect",
+                  "gender" : "masculine",
+                  "mood" : "jussive",
+                  "number" : "dual",
+                  "person" : "second",
+                  "voice" : "active"
+                },
+                "generatorVersion" : "sound-form-i-active-1.0.0",
+                "id" : "2md",
+                "label" : "You two (m.)",
+                "origin" : "generated",
+                "pronoun" : "أَنْتُمَا",
+                "status" : "available",
+                "variants" : [
+                  {
+                    "text" : "تَكْتُبَا"
+                  }
+                ]
+              },
+              {
+                "features" : {
+                  "aspect" : "imperfect",
+                  "gender" : "feminine",
+                  "mood" : "jussive",
+                  "number" : "dual",
+                  "person" : "second",
+                  "voice" : "active"
+                },
+                "generatorVersion" : "sound-form-i-active-1.0.0",
+                "id" : "2fd",
+                "label" : "You two (f.)",
+                "origin" : "generated",
+                "pronoun" : "أَنْتُمَا",
+                "status" : "available",
+                "variants" : [
+                  {
+                    "text" : "تَكْتُبَا"
+                  }
+                ]
+              },
+              {
+                "features" : {
+                  "aspect" : "imperfect",
+                  "gender" : "masculine",
+                  "mood" : "jussive",
+                  "number" : "plural",
+                  "person" : "second",
+                  "voice" : "active"
+                },
+                "generatorVersion" : "sound-form-i-active-1.0.0",
+                "id" : "2mp",
+                "label" : "You (m. pl.)",
+                "origin" : "generated",
+                "pronoun" : "أَنْتُمْ",
+                "status" : "available",
+                "variants" : [
+                  {
+                    "text" : "تَكْتُبُوا"
+                  }
+                ]
+              },
+              {
+                "features" : {
+                  "aspect" : "imperfect",
+                  "gender" : "feminine",
+                  "mood" : "jussive",
+                  "number" : "plural",
+                  "person" : "second",
+                  "voice" : "active"
+                },
+                "generatorVersion" : "sound-form-i-active-1.0.0",
+                "id" : "2fp",
+                "label" : "You (f. pl.)",
+                "origin" : "generated",
+                "pronoun" : "أَنْتُنَّ",
+                "status" : "available",
+                "variants" : [
+                  {
+                    "text" : "تَكْتُبْنَ"
+                  }
+                ]
+              },
+              {
+                "features" : {
+                  "aspect" : "imperfect",
+                  "gender" : "common",
+                  "mood" : "jussive",
+                  "number" : "singular",
+                  "person" : "first",
+                  "voice" : "active"
+                },
+                "generatorVersion" : "sound-form-i-active-1.0.0",
+                "id" : "1s",
+                "label" : "I",
+                "origin" : "generated",
+                "pronoun" : "أَنَا",
+                "status" : "available",
+                "variants" : [
+                  {
+                    "text" : "أَكْتُبْ"
+                  }
+                ]
+              },
+              {
+                "features" : {
+                  "aspect" : "imperfect",
+                  "gender" : "common",
+                  "mood" : "jussive",
+                  "number" : "plural",
+                  "person" : "first",
+                  "voice" : "active"
+                },
+                "generatorVersion" : "sound-form-i-active-1.0.0",
+                "id" : "1p",
+                "label" : "We",
+                "origin" : "generated",
+                "pronoun" : "نَحْنُ",
+                "status" : "available",
+                "variants" : [
+                  {
+                    "text" : "نَكْتُبْ"
+                  }
+                ]
+              }
+            ],
+            "title" : "Present · jussive"
+          },
+          {
+            "id" : "imperative",
+            "rows" : [
+              {
+                "features" : {
+                  "aspect" : "imperative",
+                  "gender" : "masculine",
+                  "mood" : "notApplicable",
+                  "number" : "singular",
+                  "person" : "second",
+                  "voice" : "active"
+                },
+                "id" : "2ms",
+                "label" : "You (m. sg.)",
+                "origin" : "lexicalOverride",
+                "pronoun" : "أَنْتَ",
+                "status" : "available",
+                "variants" : [
+                  {
+                    "text" : "اُكْتُبْ"
+                  }
+                ]
+              },
+              {
+                "features" : {
+                  "aspect" : "imperative",
+                  "gender" : "feminine",
+                  "mood" : "notApplicable",
+                  "number" : "singular",
+                  "person" : "second",
+                  "voice" : "active"
+                },
+                "generatorVersion" : "sound-form-i-active-1.0.0",
+                "id" : "2fs",
+                "label" : "You (f. sg.)",
+                "origin" : "generated",
+                "pronoun" : "أَنْتِ",
+                "status" : "available",
+                "variants" : [
+                  {
+                    "text" : "اُكْتُبِي"
+                  }
+                ]
+              },
+              {
+                "features" : {
+                  "aspect" : "imperative",
+                  "gender" : "masculine",
+                  "mood" : "notApplicable",
+                  "number" : "dual",
+                  "person" : "second",
+                  "voice" : "active"
+                },
+                "generatorVersion" : "sound-form-i-active-1.0.0",
+                "id" : "2md",
+                "label" : "You two (m.)",
+                "origin" : "generated",
+                "pronoun" : "أَنْتُمَا",
+                "status" : "available",
+                "variants" : [
+                  {
+                    "text" : "اُكْتُبَا"
+                  }
+                ]
+              },
+              {
+                "features" : {
+                  "aspect" : "imperative",
+                  "gender" : "feminine",
+                  "mood" : "notApplicable",
+                  "number" : "dual",
+                  "person" : "second",
+                  "voice" : "active"
+                },
+                "generatorVersion" : "sound-form-i-active-1.0.0",
+                "id" : "2fd",
+                "label" : "You two (f.)",
+                "origin" : "generated",
+                "pronoun" : "أَنْتُمَا",
+                "status" : "available",
+                "variants" : [
+                  {
+                    "text" : "اُكْتُبَا"
+                  }
+                ]
+              },
+              {
+                "features" : {
+                  "aspect" : "imperative",
+                  "gender" : "masculine",
+                  "mood" : "notApplicable",
+                  "number" : "plural",
+                  "person" : "second",
+                  "voice" : "active"
+                },
+                "generatorVersion" : "sound-form-i-active-1.0.0",
+                "id" : "2mp",
+                "label" : "You (m. pl.)",
+                "origin" : "generated",
+                "pronoun" : "أَنْتُمْ",
+                "status" : "available",
+                "variants" : [
+                  {
+                    "text" : "اُكْتُبُوا"
+                  }
+                ]
+              },
+              {
+                "features" : {
+                  "aspect" : "imperative",
+                  "gender" : "feminine",
+                  "mood" : "notApplicable",
+                  "number" : "plural",
+                  "person" : "second",
+                  "voice" : "active"
+                },
+                "generatorVersion" : "sound-form-i-active-1.0.0",
+                "id" : "2fp",
+                "label" : "You (f. pl.)",
+                "origin" : "generated",
+                "pronoun" : "أَنْتُنَّ",
+                "status" : "available",
+                "variants" : [
+                  {
+                    "text" : "اُكْتُبْنَ"
+                  }
+                ]
+              }
+            ],
+            "title" : "Imperative"
+          }
+        ],
+        "conjugationNote" : "Active Standard Arabic patterns from the stored vowel class (a → u). Generated forms await Arabic review. Stored forms and explicit missing cells take precedence.",
+        "datasetVersion" : "seed-2.0.0",
+        "example" : "كَتَبَ الطَّالِبُ رِسَالَةً.",
+        "id" : "sense:كتب:1:1",
+        "imperative" : "اُكْتُبْ",
+        "lexemeID" : "lexeme:كتب:1",
+        "meaning" : "to write",
+        "note" : "The simplest verb form. Its vowels are lexical data: the present vowel cannot always be predicted from the root.",
+        "number" : 1,
+        "present" : "يَكْتُبُ",
+        "reviewStatus" : "needsReview",
+        "senseRevision" : 1,
+        "source" : "https://corpus.quran.com/qurandictionary.jsp?q=ktb",
+        "translation" : "The student wrote a letter.",
+        "transliteration" : "kataba"
+      },
+      {
+        "arabic" : "كَاتَبَ",
+        "conjugation" : [
+
+        ],
+        "conjugationNote" : "Full conjugation for this verb form is not yet supported. Stored forms are shown above.",
+        "datasetVersion" : "seed-2.0.0",
+        "example" : "كَاتَبَ الطَّالِبُ صَدِيقَهُ.",
+        "id" : "sense:كتب:3:1",
+        "imperative" : "كَاتِبْ",
+        "lexemeID" : "lexeme:كتب:3",
+        "meaning" : "to correspond with",
+        "note" : "Here Form III carries the idea of writing to someone. A pattern suggests a relationship; each meaning still needs its own dictionary entry.",
+        "number" : 3,
+        "present" : "يُكَاتِبُ",
+        "reviewStatus" : "needsReview",
+        "senseRevision" : 1,
+        "source" : "https://en.wiktionary.org/w/index.php?title=كاتب&oldid=92999325",
+        "translation" : "The student corresponded with his friend.",
+        "transliteration" : "kātaba"
+      },
+      {
+        "arabic" : "اِكْتَتَبَ",
+        "conjugation" : [
+
+        ],
+        "conjugationNote" : "Full conjugation for this verb form is not yet supported. Stored forms are shown above.",
+        "datasetVersion" : "seed-2.0.0",
+        "example" : "اِكْتَتَبَ فِي الْمَجَلَّةِ.",
+        "id" : "sense:كتب:8:1",
+        "imperative" : "اِكْتَتِبْ",
+        "lexemeID" : "lexeme:كتب:8",
+        "meaning" : "to subscribe; to sign up",
+        "note" : "This modern sense has a Wiktionary reference. Its usage and this original example still await Arabic editorial review.",
+        "number" : 8,
+        "present" : "يَكْتَتِبُ",
+        "reviewStatus" : "needsReview",
+        "senseRevision" : 1,
+        "source" : "https://en.wiktionary.org/w/index.php?title=اكتتب&oldid=93321679",
+        "translation" : "He subscribed to the magazine.",
+        "transliteration" : "iktataba"
+      }
+    ],
+    "id" : "كتب",
+    "kind" : "Sound root",
+    "meaning" : "Writing & written things",
+    "note" : "A book, a writer, a library. Follow the same three letters into a family of related meanings.",
+    "rootID" : "root:كتب",
+    "source" : "https://corpus.quran.com/qurandictionary.jsp?q=ktb",
+    "transliteration" : "k · t · b"
+  },
+  {
+    "aliases" : [
+
+    ],
+    "availability" : [
+      {
+        "citations" : [
+
+        ],
+        "formNumber" : 1,
+        "note" : "Not yet assessed against a named dictionary. Seed entries are unreviewed.",
+        "review" : {
+          "status" : "needsReview"
+        },
+        "rootID" : "root:علم",
+        "status" : "unknown"
+      },
+      {
+        "citations" : [
+
+        ],
+        "formNumber" : 2,
+        "note" : "Not yet assessed against a named dictionary. Seed entries are unreviewed.",
+        "review" : {
+          "status" : "needsReview"
+        },
+        "rootID" : "root:علم",
+        "status" : "unknown"
+      },
+      {
+        "citations" : [
+
+        ],
+        "formNumber" : 3,
+        "note" : "Not yet assessed against a named dictionary. Seed entries are unreviewed.",
+        "review" : {
+          "status" : "needsReview"
+        },
+        "rootID" : "root:علم",
+        "status" : "unknown"
+      },
+      {
+        "citations" : [
+
+        ],
+        "formNumber" : 4,
+        "note" : "Not yet assessed against a named dictionary. Seed entries are unreviewed.",
+        "review" : {
+          "status" : "needsReview"
+        },
+        "rootID" : "root:علم",
+        "status" : "unknown"
+      },
+      {
+        "citations" : [
+
+        ],
+        "formNumber" : 5,
+        "note" : "Not yet assessed against a named dictionary. Seed entries are unreviewed.",
+        "review" : {
+          "status" : "needsReview"
+        },
+        "rootID" : "root:علم",
+        "status" : "unknown"
+      },
+      {
+        "citations" : [
+
+        ],
+        "formNumber" : 6,
+        "note" : "Not yet assessed against a named dictionary. Seed entries are unreviewed.",
+        "review" : {
+          "status" : "needsReview"
+        },
+        "rootID" : "root:علم",
+        "status" : "unknown"
+      },
+      {
+        "citations" : [
+
+        ],
+        "formNumber" : 7,
+        "note" : "Not yet assessed against a named dictionary. Seed entries are unreviewed.",
+        "review" : {
+          "status" : "needsReview"
+        },
+        "rootID" : "root:علم",
+        "status" : "unknown"
+      },
+      {
+        "citations" : [
+
+        ],
+        "formNumber" : 8,
+        "note" : "Not yet assessed against a named dictionary. Seed entries are unreviewed.",
+        "review" : {
+          "status" : "needsReview"
+        },
+        "rootID" : "root:علم",
+        "status" : "unknown"
+      },
+      {
+        "citations" : [
+
+        ],
+        "formNumber" : 9,
+        "note" : "Not yet assessed against a named dictionary. Seed entries are unreviewed.",
+        "review" : {
+          "status" : "needsReview"
+        },
+        "rootID" : "root:علم",
+        "status" : "unknown"
+      },
+      {
+        "citations" : [
+
+        ],
+        "formNumber" : 10,
+        "note" : "Not yet assessed against a named dictionary. Seed entries are unreviewed.",
+        "review" : {
+          "status" : "needsReview"
+        },
+        "rootID" : "root:علم",
+        "status" : "unknown"
+      }
+    ],
+    "forms" : [
+      {
+        "arabic" : "عَلِمَ",
+        "conjugation" : [
+          {
+            "id" : "perfect",
+            "rows" : [
+              {
+                "features" : {
+                  "aspect" : "perfect",
+                  "gender" : "masculine",
+                  "mood" : "notApplicable",
+                  "number" : "singular",
+                  "person" : "third",
+                  "voice" : "active"
+                },
+                "id" : "3ms",
+                "label" : "He",
+                "origin" : "lexicalOverride",
+                "pronoun" : "هُوَ",
+                "status" : "available",
+                "variants" : [
+                  {
+                    "text" : "عَلِمَ"
+                  }
+                ]
+              },
+              {
+                "features" : {
+                  "aspect" : "perfect",
+                  "gender" : "feminine",
+                  "mood" : "notApplicable",
+                  "number" : "singular",
+                  "person" : "third",
+                  "voice" : "active"
+                },
+                "generatorVersion" : "sound-form-i-active-1.0.0",
+                "id" : "3fs",
+                "label" : "She",
+                "origin" : "generated",
+                "pronoun" : "هِيَ",
+                "status" : "available",
+                "variants" : [
+                  {
+                    "text" : "عَلِمَتْ"
+                  }
+                ]
+              },
+              {
+                "features" : {
+                  "aspect" : "perfect",
+                  "gender" : "masculine",
+                  "mood" : "notApplicable",
+                  "number" : "dual",
+                  "person" : "third",
+                  "voice" : "active"
+                },
+                "generatorVersion" : "sound-form-i-active-1.0.0",
+                "id" : "3md",
+                "label" : "They two (m.)",
+                "origin" : "generated",
+                "pronoun" : "هُمَا",
+                "status" : "available",
+                "variants" : [
+                  {
+                    "text" : "عَلِمَا"
+                  }
+                ]
+              },
+              {
+                "features" : {
+                  "aspect" : "perfect",
+                  "gender" : "feminine",
+                  "mood" : "notApplicable",
+                  "number" : "dual",
+                  "person" : "third",
+                  "voice" : "active"
+                },
+                "generatorVersion" : "sound-form-i-active-1.0.0",
+                "id" : "3fd",
+                "label" : "They two (f.)",
+                "origin" : "generated",
+                "pronoun" : "هُمَا",
+                "status" : "available",
+                "variants" : [
+                  {
+                    "text" : "عَلِمَتَا"
+                  }
+                ]
+              },
+              {
+                "features" : {
+                  "aspect" : "perfect",
+                  "gender" : "masculine",
+                  "mood" : "notApplicable",
+                  "number" : "plural",
+                  "person" : "third",
+                  "voice" : "active"
+                },
+                "generatorVersion" : "sound-form-i-active-1.0.0",
+                "id" : "3mp",
+                "label" : "They (m.)",
+                "origin" : "generated",
+                "pronoun" : "هُمْ",
+                "status" : "available",
+                "variants" : [
+                  {
+                    "text" : "عَلِمُوا"
+                  }
+                ]
+              },
+              {
+                "features" : {
+                  "aspect" : "perfect",
+                  "gender" : "feminine",
+                  "mood" : "notApplicable",
+                  "number" : "plural",
+                  "person" : "third",
+                  "voice" : "active"
+                },
+                "generatorVersion" : "sound-form-i-active-1.0.0",
+                "id" : "3fp",
+                "label" : "They (f.)",
+                "origin" : "generated",
+                "pronoun" : "هُنَّ",
+                "status" : "available",
+                "variants" : [
+                  {
+                    "text" : "عَلِمْنَ"
+                  }
+                ]
+              },
+              {
+                "features" : {
+                  "aspect" : "perfect",
+                  "gender" : "masculine",
+                  "mood" : "notApplicable",
+                  "number" : "singular",
+                  "person" : "second",
+                  "voice" : "active"
+                },
+                "generatorVersion" : "sound-form-i-active-1.0.0",
+                "id" : "2ms",
+                "label" : "You (m. sg.)",
+                "origin" : "generated",
+                "pronoun" : "أَنْتَ",
+                "status" : "available",
+                "variants" : [
+                  {
+                    "text" : "عَلِمْتَ"
+                  }
+                ]
+              },
+              {
+                "features" : {
+                  "aspect" : "perfect",
+                  "gender" : "feminine",
+                  "mood" : "notApplicable",
+                  "number" : "singular",
+                  "person" : "second",
+                  "voice" : "active"
+                },
+                "generatorVersion" : "sound-form-i-active-1.0.0",
+                "id" : "2fs",
+                "label" : "You (f. sg.)",
+                "origin" : "generated",
+                "pronoun" : "أَنْتِ",
+                "status" : "available",
+                "variants" : [
+                  {
+                    "text" : "عَلِمْتِ"
+                  }
+                ]
+              },
+              {
+                "features" : {
+                  "aspect" : "perfect",
+                  "gender" : "masculine",
+                  "mood" : "notApplicable",
+                  "number" : "dual",
+                  "person" : "second",
+                  "voice" : "active"
+                },
+                "generatorVersion" : "sound-form-i-active-1.0.0",
+                "id" : "2md",
+                "label" : "You two (m.)",
+                "origin" : "generated",
+                "pronoun" : "أَنْتُمَا",
+                "status" : "available",
+                "variants" : [
+                  {
+                    "text" : "عَلِمْتُمَا"
+                  }
+                ]
+              },
+              {
+                "features" : {
+                  "aspect" : "perfect",
+                  "gender" : "feminine",
+                  "mood" : "notApplicable",
+                  "number" : "dual",
+                  "person" : "second",
+                  "voice" : "active"
+                },
+                "generatorVersion" : "sound-form-i-active-1.0.0",
+                "id" : "2fd",
+                "label" : "You two (f.)",
+                "origin" : "generated",
+                "pronoun" : "أَنْتُمَا",
+                "status" : "available",
+                "variants" : [
+                  {
+                    "text" : "عَلِمْتُمَا"
+                  }
+                ]
+              },
+              {
+                "features" : {
+                  "aspect" : "perfect",
+                  "gender" : "masculine",
+                  "mood" : "notApplicable",
+                  "number" : "plural",
+                  "person" : "second",
+                  "voice" : "active"
+                },
+                "generatorVersion" : "sound-form-i-active-1.0.0",
+                "id" : "2mp",
+                "label" : "You (m. pl.)",
+                "origin" : "generated",
+                "pronoun" : "أَنْتُمْ",
+                "status" : "available",
+                "variants" : [
+                  {
+                    "text" : "عَلِمْتُمْ"
+                  }
+                ]
+              },
+              {
+                "features" : {
+                  "aspect" : "perfect",
+                  "gender" : "feminine",
+                  "mood" : "notApplicable",
+                  "number" : "plural",
+                  "person" : "second",
+                  "voice" : "active"
+                },
+                "generatorVersion" : "sound-form-i-active-1.0.0",
+                "id" : "2fp",
+                "label" : "You (f. pl.)",
+                "origin" : "generated",
+                "pronoun" : "أَنْتُنَّ",
+                "status" : "available",
+                "variants" : [
+                  {
+                    "text" : "عَلِمْتُنَّ"
+                  }
+                ]
+              },
+              {
+                "features" : {
+                  "aspect" : "perfect",
+                  "gender" : "common",
+                  "mood" : "notApplicable",
+                  "number" : "singular",
+                  "person" : "first",
+                  "voice" : "active"
+                },
+                "generatorVersion" : "sound-form-i-active-1.0.0",
+                "id" : "1s",
+                "label" : "I",
+                "origin" : "generated",
+                "pronoun" : "أَنَا",
+                "status" : "available",
+                "variants" : [
+                  {
+                    "text" : "عَلِمْتُ"
+                  }
+                ]
+              },
+              {
+                "features" : {
+                  "aspect" : "perfect",
+                  "gender" : "common",
+                  "mood" : "notApplicable",
+                  "number" : "plural",
+                  "person" : "first",
+                  "voice" : "active"
+                },
+                "generatorVersion" : "sound-form-i-active-1.0.0",
+                "id" : "1p",
+                "label" : "We",
+                "origin" : "generated",
+                "pronoun" : "نَحْنُ",
+                "status" : "available",
+                "variants" : [
+                  {
+                    "text" : "عَلِمْنَا"
+                  }
+                ]
+              }
+            ],
+            "title" : "Past"
+          },
+          {
+            "id" : "indicative",
+            "rows" : [
+              {
+                "features" : {
+                  "aspect" : "imperfect",
+                  "gender" : "masculine",
+                  "mood" : "indicative",
+                  "number" : "singular",
+                  "person" : "third",
+                  "voice" : "active"
+                },
+                "id" : "3ms",
+                "label" : "He",
+                "origin" : "lexicalOverride",
+                "pronoun" : "هُوَ",
+                "status" : "available",
+                "variants" : [
+                  {
+                    "text" : "يَعْلَمُ"
+                  }
+                ]
+              },
+              {
+                "features" : {
+                  "aspect" : "imperfect",
+                  "gender" : "feminine",
+                  "mood" : "indicative",
+                  "number" : "singular",
+                  "person" : "third",
+                  "voice" : "active"
+                },
+                "generatorVersion" : "sound-form-i-active-1.0.0",
+                "id" : "3fs",
+                "label" : "She",
+                "origin" : "generated",
+                "pronoun" : "هِيَ",
+                "status" : "available",
+                "variants" : [
+                  {
+                    "text" : "تَعْلَمُ"
+                  }
+                ]
+              },
+              {
+                "features" : {
+                  "aspect" : "imperfect",
+                  "gender" : "masculine",
+                  "mood" : "indicative",
+                  "number" : "dual",
+                  "person" : "third",
+                  "voice" : "active"
+                },
+                "generatorVersion" : "sound-form-i-active-1.0.0",
+                "id" : "3md",
+                "label" : "They two (m.)",
+                "origin" : "generated",
+                "pronoun" : "هُمَا",
+                "status" : "available",
+                "variants" : [
+                  {
+                    "text" : "يَعْلَمَانِ"
+                  }
+                ]
+              },
+              {
+                "features" : {
+                  "aspect" : "imperfect",
+                  "gender" : "feminine",
+                  "mood" : "indicative",
+                  "number" : "dual",
+                  "person" : "third",
+                  "voice" : "active"
+                },
+                "generatorVersion" : "sound-form-i-active-1.0.0",
+                "id" : "3fd",
+                "label" : "They two (f.)",
+                "origin" : "generated",
+                "pronoun" : "هُمَا",
+                "status" : "available",
+                "variants" : [
+                  {
+                    "text" : "تَعْلَمَانِ"
+                  }
+                ]
+              },
+              {
+                "features" : {
+                  "aspect" : "imperfect",
+                  "gender" : "masculine",
+                  "mood" : "indicative",
+                  "number" : "plural",
+                  "person" : "third",
+                  "voice" : "active"
+                },
+                "generatorVersion" : "sound-form-i-active-1.0.0",
+                "id" : "3mp",
+                "label" : "They (m.)",
+                "origin" : "generated",
+                "pronoun" : "هُمْ",
+                "status" : "available",
+                "variants" : [
+                  {
+                    "text" : "يَعْلَمُونَ"
+                  }
+                ]
+              },
+              {
+                "features" : {
+                  "aspect" : "imperfect",
+                  "gender" : "feminine",
+                  "mood" : "indicative",
+                  "number" : "plural",
+                  "person" : "third",
+                  "voice" : "active"
+                },
+                "generatorVersion" : "sound-form-i-active-1.0.0",
+                "id" : "3fp",
+                "label" : "They (f.)",
+                "origin" : "generated",
+                "pronoun" : "هُنَّ",
+                "status" : "available",
+                "variants" : [
+                  {
+                    "text" : "يَعْلَمْنَ"
+                  }
+                ]
+              },
+              {
+                "features" : {
+                  "aspect" : "imperfect",
+                  "gender" : "masculine",
+                  "mood" : "indicative",
+                  "number" : "singular",
+                  "person" : "second",
+                  "voice" : "active"
+                },
+                "generatorVersion" : "sound-form-i-active-1.0.0",
+                "id" : "2ms",
+                "label" : "You (m. sg.)",
+                "origin" : "generated",
+                "pronoun" : "أَنْتَ",
+                "status" : "available",
+                "variants" : [
+                  {
+                    "text" : "تَعْلَمُ"
+                  }
+                ]
+              },
+              {
+                "features" : {
+                  "aspect" : "imperfect",
+                  "gender" : "feminine",
+                  "mood" : "indicative",
+                  "number" : "singular",
+                  "person" : "second",
+                  "voice" : "active"
+                },
+                "generatorVersion" : "sound-form-i-active-1.0.0",
+                "id" : "2fs",
+                "label" : "You (f. sg.)",
+                "origin" : "generated",
+                "pronoun" : "أَنْتِ",
+                "status" : "available",
+                "variants" : [
+                  {
+                    "text" : "تَعْلَمِينَ"
+                  }
+                ]
+              },
+              {
+                "features" : {
+                  "aspect" : "imperfect",
+                  "gender" : "masculine",
+                  "mood" : "indicative",
+                  "number" : "dual",
+                  "person" : "second",
+                  "voice" : "active"
+                },
+                "generatorVersion" : "sound-form-i-active-1.0.0",
+                "id" : "2md",
+                "label" : "You two (m.)",
+                "origin" : "generated",
+                "pronoun" : "أَنْتُمَا",
+                "status" : "available",
+                "variants" : [
+                  {
+                    "text" : "تَعْلَمَانِ"
+                  }
+                ]
+              },
+              {
+                "features" : {
+                  "aspect" : "imperfect",
+                  "gender" : "feminine",
+                  "mood" : "indicative",
+                  "number" : "dual",
+                  "person" : "second",
+                  "voice" : "active"
+                },
+                "generatorVersion" : "sound-form-i-active-1.0.0",
+                "id" : "2fd",
+                "label" : "You two (f.)",
+                "origin" : "generated",
+                "pronoun" : "أَنْتُمَا",
+                "status" : "available",
+                "variants" : [
+                  {
+                    "text" : "تَعْلَمَانِ"
+                  }
+                ]
+              },
+              {
+                "features" : {
+                  "aspect" : "imperfect",
+                  "gender" : "masculine",
+                  "mood" : "indicative",
+                  "number" : "plural",
+                  "person" : "second",
+                  "voice" : "active"
+                },
+                "generatorVersion" : "sound-form-i-active-1.0.0",
+                "id" : "2mp",
+                "label" : "You (m. pl.)",
+                "origin" : "generated",
+                "pronoun" : "أَنْتُمْ",
+                "status" : "available",
+                "variants" : [
+                  {
+                    "text" : "تَعْلَمُونَ"
+                  }
+                ]
+              },
+              {
+                "features" : {
+                  "aspect" : "imperfect",
+                  "gender" : "feminine",
+                  "mood" : "indicative",
+                  "number" : "plural",
+                  "person" : "second",
+                  "voice" : "active"
+                },
+                "generatorVersion" : "sound-form-i-active-1.0.0",
+                "id" : "2fp",
+                "label" : "You (f. pl.)",
+                "origin" : "generated",
+                "pronoun" : "أَنْتُنَّ",
+                "status" : "available",
+                "variants" : [
+                  {
+                    "text" : "تَعْلَمْنَ"
+                  }
+                ]
+              },
+              {
+                "features" : {
+                  "aspect" : "imperfect",
+                  "gender" : "common",
+                  "mood" : "indicative",
+                  "number" : "singular",
+                  "person" : "first",
+                  "voice" : "active"
+                },
+                "generatorVersion" : "sound-form-i-active-1.0.0",
+                "id" : "1s",
+                "label" : "I",
+                "origin" : "generated",
+                "pronoun" : "أَنَا",
+                "status" : "available",
+                "variants" : [
+                  {
+                    "text" : "أَعْلَمُ"
+                  }
+                ]
+              },
+              {
+                "features" : {
+                  "aspect" : "imperfect",
+                  "gender" : "common",
+                  "mood" : "indicative",
+                  "number" : "plural",
+                  "person" : "first",
+                  "voice" : "active"
+                },
+                "generatorVersion" : "sound-form-i-active-1.0.0",
+                "id" : "1p",
+                "label" : "We",
+                "origin" : "generated",
+                "pronoun" : "نَحْنُ",
+                "status" : "available",
+                "variants" : [
+                  {
+                    "text" : "نَعْلَمُ"
+                  }
+                ]
+              }
+            ],
+            "title" : "Present · indicative"
+          },
+          {
+            "id" : "subjunctive",
+            "rows" : [
+              {
+                "features" : {
+                  "aspect" : "imperfect",
+                  "gender" : "masculine",
+                  "mood" : "subjunctive",
+                  "number" : "singular",
+                  "person" : "third",
+                  "voice" : "active"
+                },
+                "generatorVersion" : "sound-form-i-active-1.0.0",
+                "id" : "3ms",
+                "label" : "He",
+                "origin" : "generated",
+                "pronoun" : "هُوَ",
+                "status" : "available",
+                "variants" : [
+                  {
+                    "text" : "يَعْلَمَ"
+                  }
+                ]
+              },
+              {
+                "features" : {
+                  "aspect" : "imperfect",
+                  "gender" : "feminine",
+                  "mood" : "subjunctive",
+                  "number" : "singular",
+                  "person" : "third",
+                  "voice" : "active"
+                },
+                "generatorVersion" : "sound-form-i-active-1.0.0",
+                "id" : "3fs",
+                "label" : "She",
+                "origin" : "generated",
+                "pronoun" : "هِيَ",
+                "status" : "available",
+                "variants" : [
+                  {
+                    "text" : "تَعْلَمَ"
+                  }
+                ]
+              },
+              {
+                "features" : {
+                  "aspect" : "imperfect",
+                  "gender" : "masculine",
+                  "mood" : "subjunctive",
+                  "number" : "dual",
+                  "person" : "third",
+                  "voice" : "active"
+                },
+                "generatorVersion" : "sound-form-i-active-1.0.0",
+                "id" : "3md",
+                "label" : "They two (m.)",
+                "origin" : "generated",
+                "pronoun" : "هُمَا",
+                "status" : "available",
+                "variants" : [
+                  {
+                    "text" : "يَعْلَمَا"
+                  }
+                ]
+              },
+              {
+                "features" : {
+                  "aspect" : "imperfect",
+                  "gender" : "feminine",
+                  "mood" : "subjunctive",
+                  "number" : "dual",
+                  "person" : "third",
+                  "voice" : "active"
+                },
+                "generatorVersion" : "sound-form-i-active-1.0.0",
+                "id" : "3fd",
+                "label" : "They two (f.)",
+                "origin" : "generated",
+                "pronoun" : "هُمَا",
+                "status" : "available",
+                "variants" : [
+                  {
+                    "text" : "تَعْلَمَا"
+                  }
+                ]
+              },
+              {
+                "features" : {
+                  "aspect" : "imperfect",
+                  "gender" : "masculine",
+                  "mood" : "subjunctive",
+                  "number" : "plural",
+                  "person" : "third",
+                  "voice" : "active"
+                },
+                "generatorVersion" : "sound-form-i-active-1.0.0",
+                "id" : "3mp",
+                "label" : "They (m.)",
+                "origin" : "generated",
+                "pronoun" : "هُمْ",
+                "status" : "available",
+                "variants" : [
+                  {
+                    "text" : "يَعْلَمُوا"
+                  }
+                ]
+              },
+              {
+                "features" : {
+                  "aspect" : "imperfect",
+                  "gender" : "feminine",
+                  "mood" : "subjunctive",
+                  "number" : "plural",
+                  "person" : "third",
+                  "voice" : "active"
+                },
+                "generatorVersion" : "sound-form-i-active-1.0.0",
+                "id" : "3fp",
+                "label" : "They (f.)",
+                "origin" : "generated",
+                "pronoun" : "هُنَّ",
+                "status" : "available",
+                "variants" : [
+                  {
+                    "text" : "يَعْلَمْنَ"
+                  }
+                ]
+              },
+              {
+                "features" : {
+                  "aspect" : "imperfect",
+                  "gender" : "masculine",
+                  "mood" : "subjunctive",
+                  "number" : "singular",
+                  "person" : "second",
+                  "voice" : "active"
+                },
+                "generatorVersion" : "sound-form-i-active-1.0.0",
+                "id" : "2ms",
+                "label" : "You (m. sg.)",
+                "origin" : "generated",
+                "pronoun" : "أَنْتَ",
+                "status" : "available",
+                "variants" : [
+                  {
+                    "text" : "تَعْلَمَ"
+                  }
+                ]
+              },
+              {
+                "features" : {
+                  "aspect" : "imperfect",
+                  "gender" : "feminine",
+                  "mood" : "subjunctive",
+                  "number" : "singular",
+                  "person" : "second",
+                  "voice" : "active"
+                },
+                "generatorVersion" : "sound-form-i-active-1.0.0",
+                "id" : "2fs",
+                "label" : "You (f. sg.)",
+                "origin" : "generated",
+                "pronoun" : "أَنْتِ",
+                "status" : "available",
+                "variants" : [
+                  {
+                    "text" : "تَعْلَمِي"
+                  }
+                ]
+              },
+              {
+                "features" : {
+                  "aspect" : "imperfect",
+                  "gender" : "masculine",
+                  "mood" : "subjunctive",
+                  "number" : "dual",
+                  "person" : "second",
+                  "voice" : "active"
+                },
+                "generatorVersion" : "sound-form-i-active-1.0.0",
+                "id" : "2md",
+                "label" : "You two (m.)",
+                "origin" : "generated",
+                "pronoun" : "أَنْتُمَا",
+                "status" : "available",
+                "variants" : [
+                  {
+                    "text" : "تَعْلَمَا"
+                  }
+                ]
+              },
+              {
+                "features" : {
+                  "aspect" : "imperfect",
+                  "gender" : "feminine",
+                  "mood" : "subjunctive",
+                  "number" : "dual",
+                  "person" : "second",
+                  "voice" : "active"
+                },
+                "generatorVersion" : "sound-form-i-active-1.0.0",
+                "id" : "2fd",
+                "label" : "You two (f.)",
+                "origin" : "generated",
+                "pronoun" : "أَنْتُمَا",
+                "status" : "available",
+                "variants" : [
+                  {
+                    "text" : "تَعْلَمَا"
+                  }
+                ]
+              },
+              {
+                "features" : {
+                  "aspect" : "imperfect",
+                  "gender" : "masculine",
+                  "mood" : "subjunctive",
+                  "number" : "plural",
+                  "person" : "second",
+                  "voice" : "active"
+                },
+                "generatorVersion" : "sound-form-i-active-1.0.0",
+                "id" : "2mp",
+                "label" : "You (m. pl.)",
+                "origin" : "generated",
+                "pronoun" : "أَنْتُمْ",
+                "status" : "available",
+                "variants" : [
+                  {
+                    "text" : "تَعْلَمُوا"
+                  }
+                ]
+              },
+              {
+                "features" : {
+                  "aspect" : "imperfect",
+                  "gender" : "feminine",
+                  "mood" : "subjunctive",
+                  "number" : "plural",
+                  "person" : "second",
+                  "voice" : "active"
+                },
+                "generatorVersion" : "sound-form-i-active-1.0.0",
+                "id" : "2fp",
+                "label" : "You (f. pl.)",
+                "origin" : "generated",
+                "pronoun" : "أَنْتُنَّ",
+                "status" : "available",
+                "variants" : [
+                  {
+                    "text" : "تَعْلَمْنَ"
+                  }
+                ]
+              },
+              {
+                "features" : {
+                  "aspect" : "imperfect",
+                  "gender" : "common",
+                  "mood" : "subjunctive",
+                  "number" : "singular",
+                  "person" : "first",
+                  "voice" : "active"
+                },
+                "generatorVersion" : "sound-form-i-active-1.0.0",
+                "id" : "1s",
+                "label" : "I",
+                "origin" : "generated",
+                "pronoun" : "أَنَا",
+                "status" : "available",
+                "variants" : [
+                  {
+                    "text" : "أَعْلَمَ"
+                  }
+                ]
+              },
+              {
+                "features" : {
+                  "aspect" : "imperfect",
+                  "gender" : "common",
+                  "mood" : "subjunctive",
+                  "number" : "plural",
+                  "person" : "first",
+                  "voice" : "active"
+                },
+                "generatorVersion" : "sound-form-i-active-1.0.0",
+                "id" : "1p",
+                "label" : "We",
+                "origin" : "generated",
+                "pronoun" : "نَحْنُ",
+                "status" : "available",
+                "variants" : [
+                  {
+                    "text" : "نَعْلَمَ"
+                  }
+                ]
+              }
+            ],
+            "title" : "Present · subjunctive"
+          },
+          {
+            "id" : "jussive",
+            "rows" : [
+              {
+                "features" : {
+                  "aspect" : "imperfect",
+                  "gender" : "masculine",
+                  "mood" : "jussive",
+                  "number" : "singular",
+                  "person" : "third",
+                  "voice" : "active"
+                },
+                "generatorVersion" : "sound-form-i-active-1.0.0",
+                "id" : "3ms",
+                "label" : "He",
+                "origin" : "generated",
+                "pronoun" : "هُوَ",
+                "status" : "available",
+                "variants" : [
+                  {
+                    "text" : "يَعْلَمْ"
+                  }
+                ]
+              },
+              {
+                "features" : {
+                  "aspect" : "imperfect",
+                  "gender" : "feminine",
+                  "mood" : "jussive",
+                  "number" : "singular",
+                  "person" : "third",
+                  "voice" : "active"
+                },
+                "generatorVersion" : "sound-form-i-active-1.0.0",
+                "id" : "3fs",
+                "label" : "She",
+                "origin" : "generated",
+                "pronoun" : "هِيَ",
+                "status" : "available",
+                "variants" : [
+                  {
+                    "text" : "تَعْلَمْ"
+                  }
+                ]
+              },
+              {
+                "features" : {
+                  "aspect" : "imperfect",
+                  "gender" : "masculine",
+                  "mood" : "jussive",
+                  "number" : "dual",
+                  "person" : "third",
+                  "voice" : "active"
+                },
+                "generatorVersion" : "sound-form-i-active-1.0.0",
+                "id" : "3md",
+                "label" : "They two (m.)",
+                "origin" : "generated",
+                "pronoun" : "هُمَا",
+                "status" : "available",
+                "variants" : [
+                  {
+                    "text" : "يَعْلَمَا"
+                  }
+                ]
+              },
+              {
+                "features" : {
+                  "aspect" : "imperfect",
+                  "gender" : "feminine",
+                  "mood" : "jussive",
+                  "number" : "dual",
+                  "person" : "third",
+                  "voice" : "active"
+                },
+                "generatorVersion" : "sound-form-i-active-1.0.0",
+                "id" : "3fd",
+                "label" : "They two (f.)",
+                "origin" : "generated",
+                "pronoun" : "هُمَا",
+                "status" : "available",
+                "variants" : [
+                  {
+                    "text" : "تَعْلَمَا"
+                  }
+                ]
+              },
+              {
+                "features" : {
+                  "aspect" : "imperfect",
+                  "gender" : "masculine",
+                  "mood" : "jussive",
+                  "number" : "plural",
+                  "person" : "third",
+                  "voice" : "active"
+                },
+                "generatorVersion" : "sound-form-i-active-1.0.0",
+                "id" : "3mp",
+                "label" : "They (m.)",
+                "origin" : "generated",
+                "pronoun" : "هُمْ",
+                "status" : "available",
+                "variants" : [
+                  {
+                    "text" : "يَعْلَمُوا"
+                  }
+                ]
+              },
+              {
+                "features" : {
+                  "aspect" : "imperfect",
+                  "gender" : "feminine",
+                  "mood" : "jussive",
+                  "number" : "plural",
+                  "person" : "third",
+                  "voice" : "active"
+                },
+                "generatorVersion" : "sound-form-i-active-1.0.0",
+                "id" : "3fp",
+                "label" : "They (f.)",
+                "origin" : "generated",
+                "pronoun" : "هُنَّ",
+                "status" : "available",
+                "variants" : [
+                  {
+                    "text" : "يَعْلَمْنَ"
+                  }
+                ]
+              },
+              {
+                "features" : {
+                  "aspect" : "imperfect",
+                  "gender" : "masculine",
+                  "mood" : "jussive",
+                  "number" : "singular",
+                  "person" : "second",
+                  "voice" : "active"
+                },
+                "generatorVersion" : "sound-form-i-active-1.0.0",
+                "id" : "2ms",
+                "label" : "You (m. sg.)",
+                "origin" : "generated",
+                "pronoun" : "أَنْتَ",
+                "status" : "available",
+                "variants" : [
+                  {
+                    "text" : "تَعْلَمْ"
+                  }
+                ]
+              },
+              {
+                "features" : {
+                  "aspect" : "imperfect",
+                  "gender" : "feminine",
+                  "mood" : "jussive",
+                  "number" : "singular",
+                  "person" : "second",
+                  "voice" : "active"
+                },
+                "generatorVersion" : "sound-form-i-active-1.0.0",
+                "id" : "2fs",
+                "label" : "You (f. sg.)",
+                "origin" : "generated",
+                "pronoun" : "أَنْتِ",
+                "status" : "available",
+                "variants" : [
+                  {
+                    "text" : "تَعْلَمِي"
+                  }
+                ]
+              },
+              {
+                "features" : {
+                  "aspect" : "imperfect",
+                  "gender" : "masculine",
+                  "mood" : "jussive",
+                  "number" : "dual",
+                  "person" : "second",
+                  "voice" : "active"
+                },
+                "generatorVersion" : "sound-form-i-active-1.0.0",
+                "id" : "2md",
+                "label" : "You two (m.)",
+                "origin" : "generated",
+                "pronoun" : "أَنْتُمَا",
+                "status" : "available",
+                "variants" : [
+                  {
+                    "text" : "تَعْلَمَا"
+                  }
+                ]
+              },
+              {
+                "features" : {
+                  "aspect" : "imperfect",
+                  "gender" : "feminine",
+                  "mood" : "jussive",
+                  "number" : "dual",
+                  "person" : "second",
+                  "voice" : "active"
+                },
+                "generatorVersion" : "sound-form-i-active-1.0.0",
+                "id" : "2fd",
+                "label" : "You two (f.)",
+                "origin" : "generated",
+                "pronoun" : "أَنْتُمَا",
+                "status" : "available",
+                "variants" : [
+                  {
+                    "text" : "تَعْلَمَا"
+                  }
+                ]
+              },
+              {
+                "features" : {
+                  "aspect" : "imperfect",
+                  "gender" : "masculine",
+                  "mood" : "jussive",
+                  "number" : "plural",
+                  "person" : "second",
+                  "voice" : "active"
+                },
+                "generatorVersion" : "sound-form-i-active-1.0.0",
+                "id" : "2mp",
+                "label" : "You (m. pl.)",
+                "origin" : "generated",
+                "pronoun" : "أَنْتُمْ",
+                "status" : "available",
+                "variants" : [
+                  {
+                    "text" : "تَعْلَمُوا"
+                  }
+                ]
+              },
+              {
+                "features" : {
+                  "aspect" : "imperfect",
+                  "gender" : "feminine",
+                  "mood" : "jussive",
+                  "number" : "plural",
+                  "person" : "second",
+                  "voice" : "active"
+                },
+                "generatorVersion" : "sound-form-i-active-1.0.0",
+                "id" : "2fp",
+                "label" : "You (f. pl.)",
+                "origin" : "generated",
+                "pronoun" : "أَنْتُنَّ",
+                "status" : "available",
+                "variants" : [
+                  {
+                    "text" : "تَعْلَمْنَ"
+                  }
+                ]
+              },
+              {
+                "features" : {
+                  "aspect" : "imperfect",
+                  "gender" : "common",
+                  "mood" : "jussive",
+                  "number" : "singular",
+                  "person" : "first",
+                  "voice" : "active"
+                },
+                "generatorVersion" : "sound-form-i-active-1.0.0",
+                "id" : "1s",
+                "label" : "I",
+                "origin" : "generated",
+                "pronoun" : "أَنَا",
+                "status" : "available",
+                "variants" : [
+                  {
+                    "text" : "أَعْلَمْ"
+                  }
+                ]
+              },
+              {
+                "features" : {
+                  "aspect" : "imperfect",
+                  "gender" : "common",
+                  "mood" : "jussive",
+                  "number" : "plural",
+                  "person" : "first",
+                  "voice" : "active"
+                },
+                "generatorVersion" : "sound-form-i-active-1.0.0",
+                "id" : "1p",
+                "label" : "We",
+                "origin" : "generated",
+                "pronoun" : "نَحْنُ",
+                "status" : "available",
+                "variants" : [
+                  {
+                    "text" : "نَعْلَمْ"
+                  }
+                ]
+              }
+            ],
+            "title" : "Present · jussive"
+          },
+          {
+            "id" : "imperative",
+            "rows" : [
+              {
+                "features" : {
+                  "aspect" : "imperative",
+                  "gender" : "masculine",
+                  "mood" : "notApplicable",
+                  "number" : "singular",
+                  "person" : "second",
+                  "voice" : "active"
+                },
+                "id" : "2ms",
+                "label" : "You (m. sg.)",
+                "origin" : "lexicalOverride",
+                "pronoun" : "أَنْتَ",
+                "status" : "available",
+                "variants" : [
+                  {
+                    "text" : "اِعْلَمْ"
+                  }
+                ]
+              },
+              {
+                "features" : {
+                  "aspect" : "imperative",
+                  "gender" : "feminine",
+                  "mood" : "notApplicable",
+                  "number" : "singular",
+                  "person" : "second",
+                  "voice" : "active"
+                },
+                "generatorVersion" : "sound-form-i-active-1.0.0",
+                "id" : "2fs",
+                "label" : "You (f. sg.)",
+                "origin" : "generated",
+                "pronoun" : "أَنْتِ",
+                "status" : "available",
+                "variants" : [
+                  {
+                    "text" : "اِعْلَمِي"
+                  }
+                ]
+              },
+              {
+                "features" : {
+                  "aspect" : "imperative",
+                  "gender" : "masculine",
+                  "mood" : "notApplicable",
+                  "number" : "dual",
+                  "person" : "second",
+                  "voice" : "active"
+                },
+                "generatorVersion" : "sound-form-i-active-1.0.0",
+                "id" : "2md",
+                "label" : "You two (m.)",
+                "origin" : "generated",
+                "pronoun" : "أَنْتُمَا",
+                "status" : "available",
+                "variants" : [
+                  {
+                    "text" : "اِعْلَمَا"
+                  }
+                ]
+              },
+              {
+                "features" : {
+                  "aspect" : "imperative",
+                  "gender" : "feminine",
+                  "mood" : "notApplicable",
+                  "number" : "dual",
+                  "person" : "second",
+                  "voice" : "active"
+                },
+                "generatorVersion" : "sound-form-i-active-1.0.0",
+                "id" : "2fd",
+                "label" : "You two (f.)",
+                "origin" : "generated",
+                "pronoun" : "أَنْتُمَا",
+                "status" : "available",
+                "variants" : [
+                  {
+                    "text" : "اِعْلَمَا"
+                  }
+                ]
+              },
+              {
+                "features" : {
+                  "aspect" : "imperative",
+                  "gender" : "masculine",
+                  "mood" : "notApplicable",
+                  "number" : "plural",
+                  "person" : "second",
+                  "voice" : "active"
+                },
+                "generatorVersion" : "sound-form-i-active-1.0.0",
+                "id" : "2mp",
+                "label" : "You (m. pl.)",
+                "origin" : "generated",
+                "pronoun" : "أَنْتُمْ",
+                "status" : "available",
+                "variants" : [
+                  {
+                    "text" : "اِعْلَمُوا"
+                  }
+                ]
+              },
+              {
+                "features" : {
+                  "aspect" : "imperative",
+                  "gender" : "feminine",
+                  "mood" : "notApplicable",
+                  "number" : "plural",
+                  "person" : "second",
+                  "voice" : "active"
+                },
+                "generatorVersion" : "sound-form-i-active-1.0.0",
+                "id" : "2fp",
+                "label" : "You (f. pl.)",
+                "origin" : "generated",
+                "pronoun" : "أَنْتُنَّ",
+                "status" : "available",
+                "variants" : [
+                  {
+                    "text" : "اِعْلَمْنَ"
+                  }
+                ]
+              }
+            ],
+            "title" : "Imperative"
+          }
+        ],
+        "conjugationNote" : "Active Standard Arabic patterns from the stored vowel class (i → a). Generated forms await Arabic review. Stored forms and explicit missing cells take precedence.",
+        "datasetVersion" : "seed-2.0.0",
+        "example" : "عَلِمَ الطَّالِبُ الْجَوَابَ.",
+        "id" : "sense:علم:1:1",
+        "imperative" : "اِعْلَمْ",
+        "lexemeID" : "lexeme:علم:1",
+        "meaning" : "to know",
+        "note" : "Notice the i vowel in the past: Form I does not have one universal vowel pattern.",
+        "number" : 1,
+        "present" : "يَعْلَمُ",
+        "reviewStatus" : "needsReview",
+        "senseRevision" : 1,
+        "source" : "https://corpus.quran.com/qurandictionary.jsp?q=Elm",
+        "translation" : "The student knew the answer.",
+        "transliteration" : "ʿalima"
+      },
+      {
+        "arabic" : "عَلَّمَ",
+        "conjugation" : [
+
+        ],
+        "conjugationNote" : "Full conjugation for this verb form is not yet supported. Stored forms are shown above.",
+        "datasetVersion" : "seed-2.0.0",
+        "example" : "عَلَّمَ الْمُدَرِّسُ الطَّالِبَ.",
+        "id" : "sense:علم:2:1",
+        "imperative" : "عَلِّمْ",
+        "lexemeID" : "lexeme:علم:2",
+        "meaning" : "to teach",
+        "note" : "The doubled middle consonant marks Form II. Here the meaning moves from knowing to helping someone know.",
+        "number" : 2,
+        "present" : "يُعَلِّمُ",
+        "reviewStatus" : "needsReview",
+        "senseRevision" : 1,
+        "source" : "https://corpus.quran.com/qurandictionary.jsp?q=Elm",
+        "translation" : "The teacher taught the student.",
+        "transliteration" : "ʿallama"
+      },
+      {
+        "arabic" : "تَعَلَّمَ",
+        "conjugation" : [
+
+        ],
+        "conjugationNote" : "Full conjugation for this verb form is not yet supported. Stored forms are shown above.",
+        "datasetVersion" : "seed-2.0.0",
+        "example" : "تَعَلَّمَ الطَّالِبُ الْعَرَبِيَّةَ.",
+        "id" : "sense:علم:5:1",
+        "imperative" : "تَعَلَّمْ",
+        "lexemeID" : "lexeme:علم:5",
+        "meaning" : "to learn",
+        "note" : "Here Form V expresses learning for oneself. Compare it with Form II, to teach.",
+        "number" : 5,
+        "present" : "يَتَعَلَّمُ",
+        "reviewStatus" : "needsReview",
+        "senseRevision" : 1,
+        "source" : "https://corpus.quran.com/qurandictionary.jsp?q=Elm",
+        "translation" : "The student learned Arabic.",
+        "transliteration" : "taʿallama"
+      }
+    ],
+    "id" : "علم",
+    "kind" : "Sound root",
+    "meaning" : "Knowing, teaching & learning",
+    "note" : "Know something. Teach it to someone. Learn it yourself. One root, three different perspectives.",
+    "rootID" : "root:علم",
+    "source" : "https://corpus.quran.com/qurandictionary.jsp?q=Elm",
+    "transliteration" : "ʿ · l · m"
+  },
+  {
+    "aliases" : [
+
+    ],
+    "availability" : [
+      {
+        "citations" : [
+
+        ],
+        "formNumber" : 1,
+        "note" : "Not yet assessed against a named dictionary. Seed entries are unreviewed.",
+        "review" : {
+          "status" : "needsReview"
+        },
+        "rootID" : "root:قول",
+        "status" : "unknown"
+      },
+      {
+        "citations" : [
+
+        ],
+        "formNumber" : 2,
+        "note" : "Not yet assessed against a named dictionary. Seed entries are unreviewed.",
+        "review" : {
+          "status" : "needsReview"
+        },
+        "rootID" : "root:قول",
+        "status" : "unknown"
+      },
+      {
+        "citations" : [
+
+        ],
+        "formNumber" : 3,
+        "note" : "Not yet assessed against a named dictionary. Seed entries are unreviewed.",
+        "review" : {
+          "status" : "needsReview"
+        },
+        "rootID" : "root:قول",
+        "status" : "unknown"
+      },
+      {
+        "citations" : [
+
+        ],
+        "formNumber" : 4,
+        "note" : "Not yet assessed against a named dictionary. Seed entries are unreviewed.",
+        "review" : {
+          "status" : "needsReview"
+        },
+        "rootID" : "root:قول",
+        "status" : "unknown"
+      },
+      {
+        "citations" : [
+
+        ],
+        "formNumber" : 5,
+        "note" : "Not yet assessed against a named dictionary. Seed entries are unreviewed.",
+        "review" : {
+          "status" : "needsReview"
+        },
+        "rootID" : "root:قول",
+        "status" : "unknown"
+      },
+      {
+        "citations" : [
+
+        ],
+        "formNumber" : 6,
+        "note" : "Not yet assessed against a named dictionary. Seed entries are unreviewed.",
+        "review" : {
+          "status" : "needsReview"
+        },
+        "rootID" : "root:قول",
+        "status" : "unknown"
+      },
+      {
+        "citations" : [
+
+        ],
+        "formNumber" : 7,
+        "note" : "Not yet assessed against a named dictionary. Seed entries are unreviewed.",
+        "review" : {
+          "status" : "needsReview"
+        },
+        "rootID" : "root:قول",
+        "status" : "unknown"
+      },
+      {
+        "citations" : [
+
+        ],
+        "formNumber" : 8,
+        "note" : "Not yet assessed against a named dictionary. Seed entries are unreviewed.",
+        "review" : {
+          "status" : "needsReview"
+        },
+        "rootID" : "root:قول",
+        "status" : "unknown"
+      },
+      {
+        "citations" : [
+
+        ],
+        "formNumber" : 9,
+        "note" : "Not yet assessed against a named dictionary. Seed entries are unreviewed.",
+        "review" : {
+          "status" : "needsReview"
+        },
+        "rootID" : "root:قول",
+        "status" : "unknown"
+      },
+      {
+        "citations" : [
+
+        ],
+        "formNumber" : 10,
+        "note" : "Not yet assessed against a named dictionary. Seed entries are unreviewed.",
+        "review" : {
+          "status" : "needsReview"
+        },
+        "rootID" : "root:قول",
+        "status" : "unknown"
+      }
+    ],
+    "forms" : [
+      {
+        "arabic" : "قَالَ",
+        "conjugation" : [
+
+        ],
+        "conjugationNote" : "This root needs irregular rules or explicit lexical forms. Stored forms are shown above.",
+        "datasetVersion" : "seed-2.0.0",
+        "example" : "قَالَ الطَّالِبُ شُكْرًا.",
+        "id" : "sense:قول:1:1",
+        "imperative" : "قُلْ",
+        "lexemeID" : "lexeme:قول:1",
+        "meaning" : "to say",
+        "note" : "A hollow root: the middle و changes in the past, and the imperative is قُلْ. These are explicit lexical forms, not concatenated letters.",
+        "number" : 1,
+        "present" : "يَقُولُ",
+        "reviewStatus" : "needsReview",
+        "senseRevision" : 1,
+        "source" : "https://corpus.quran.com/qurandictionary.jsp?q=qwl",
+        "translation" : "The student said thank you.",
+        "transliteration" : "qāla"
+      }
+    ],
+    "id" : "قول",
+    "kind" : "Hollow root",
+    "meaning" : "Saying & speaking",
+    "note" : "The middle root letter is و, but the past-tense word is قَالَ. Some roots need more than a pattern.",
+    "rootID" : "root:قول",
+    "source" : "https://corpus.quran.com/qurandictionary.jsp?q=qwl",
+    "transliteration" : "q · w · l"
+  }
+]

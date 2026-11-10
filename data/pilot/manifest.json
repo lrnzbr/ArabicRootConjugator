@@ -1,0 +1,220 @@
+{
+  "accessedAt": "2026-10-19",
+  "datasetVersion": "wiktionary-pilot-0.1.0",
+  "entries": [
+    {
+      "aliases": [],
+      "expectedForm": 1,
+      "expectedLemma": "كَتَبَ",
+      "expectedRoot": "كتب",
+      "key": "ktb-I",
+      "pageID": 250722,
+      "revisionID": 92727926,
+      "revisionSHA1": "e3476cf09fcacc6c10226446478dbbbca352cd62",
+      "rootTitle": "Writing and written things",
+      "rootTransliteration": "k · t · b",
+      "selector": {
+        "etymology": "Etymology 1",
+        "verbOrdinal": 1
+      },
+      "snapshotSHA256": "cfbae5bb7ddb1d4368fe27521feb827afde439a5456fb6f93810ac87d751efec",
+      "title": "كتب",
+      "transliteration": "kataba"
+    },
+    {
+      "aliases": [],
+      "expectedForm": 3,
+      "expectedLemma": "كَاتَبَ",
+      "expectedRoot": "كتب",
+      "key": "ktb-III",
+      "pageID": 1142808,
+      "revisionID": 92999325,
+      "revisionSHA1": "2e87ddcbea336e29e643c639667ad7854ad9b003",
+      "rootTitle": "Writing and written things",
+      "rootTransliteration": "k · t · b",
+      "selector": {
+        "etymology": "Etymology 1",
+        "verbOrdinal": 1
+      },
+      "snapshotSHA256": "8f6768fc744bc4a21fa3315da8f92faf983ea60720ea8ca9a5948b11f0e1fb76",
+      "title": "كاتب",
+      "transliteration": "kātaba"
+    },
+    {
+      "aliases": [],
+      "expectedForm": 8,
+      "expectedLemma": "اِكْتَتَبَ",
+      "expectedRoot": "كتب",
+      "key": "ktb-VIII",
+      "pageID": 3314476,
+      "revisionID": 93321679,
+      "revisionSHA1": "067116c8b91f5f00bd8a372432892899f609247b",
+      "rootTitle": "Writing and written things",
+      "rootTransliteration": "k · t · b",
+      "selector": {
+        "etymology": "",
+        "verbOrdinal": 1
+      },
+      "snapshotSHA256": "3217850a9f7f0166460f240eb31982c3247a8855596f4a2af166fafc6fe9056f",
+      "title": "اكتتب",
+      "transliteration": "iktataba"
+    },
+    {
+      "aliases": [],
+      "expectedForm": 1,
+      "expectedLemma": "عَلِمَ",
+      "expectedRoot": "علم",
+      "key": "alm-I",
+      "pageID": 326892,
+      "revisionID": 93508856,
+      "revisionSHA1": "11cac34f5fff6642c697db707df685957984251b",
+      "rootTitle": "Knowing and learning",
+      "rootTransliteration": "ʿ · l · m",
+      "selector": {
+        "etymology": "Etymology 1",
+        "verbOrdinal": 1
+      },
+      "snapshotSHA256": "4b044d4219560ddd1d100617a8d25e9f6432003da9f9e040a4ccb031065704a7",
+      "title": "علم",
+      "transliteration": "ʿalima"
+    },
+    {
+      "aliases": [],
+      "expectedForm": 1,
+      "expectedLemma": "قَالَ",
+      "expectedRoot": "قول",
+      "key": "qwl-I",
+      "pageID": 1120524,
+      "revisionID": 93448276,
+      "revisionSHA1": "d4044ad7f991f44f8901ec2ef40568423e334a5c",
+      "rootTitle": "Saying and speaking",
+      "rootTransliteration": "q · w · l",
+      "selector": {
+        "etymology": "Etymology 1",
+        "verbOrdinal": 1
+      },
+      "snapshotSHA256": "9b328d597dd39808ac079dbd843365f76c68c3ba654985e98a14b19e7b278f55",
+      "title": "قال",
+      "transliteration": "qāla"
+    },
+    {
+      "aliases": [],
+      "expectedForm": 1,
+      "expectedLemma": "وَعَدَ",
+      "expectedRoot": "وعد",
+      "key": "wad-I",
+      "pageID": 4538042,
+      "revisionID": 92981855,
+      "revisionSHA1": "8f32c2e9e085fad87b44177b32d7abff361da8cc",
+      "rootTitle": "Promising",
+      "rootTransliteration": "w · ʿ · d",
+      "selector": {
+        "etymology": "Etymology 1.1",
+        "verbOrdinal": 1
+      },
+      "snapshotSHA256": "3054759203bd66077755bc60ae48d74591c1ba430ce43fcf0d05a209927b11b0",
+      "title": "وعد",
+      "transliteration": "waʿada"
+    },
+    {
+      "aliases": [],
+      "expectedForm": 1,
+      "expectedLemma": "رَمَى",
+      "expectedRoot": "رمي",
+      "key": "rmy-I",
+      "pageID": 3377942,
+      "revisionID": 93326111,
+      "revisionSHA1": "65cf931a286d722224c3a8eec3f766c4b8e632fb",
+      "rootTitle": "Throwing",
+      "rootTransliteration": "r · m · y",
+      "selector": {
+        "etymology": "Etymology",
+        "verbOrdinal": 1
+      },
+      "snapshotSHA256": "ec778acc6a4013aeec9ae9cadbf1d9f45164ce77577a26a162b2f94536f08bb9",
+      "title": "رمى",
+      "transliteration": "ramā"
+    },
+    {
+      "aliases": [
+        "أكل"
+      ],
+      "expectedForm": 1,
+      "expectedLemma": "أَكَلَ",
+      "expectedRoot": "ءكل",
+      "key": "akl-I",
+      "pageID": 1023329,
+      "revisionID": 92969028,
+      "revisionSHA1": "8ee02fada03baac200efd1b9f7fdb0219985d6a2",
+      "rootTitle": "Eating",
+      "rootTransliteration": "ʾ · k · l",
+      "selector": {
+        "etymology": "Etymology 1.1",
+        "verbOrdinal": 1
+      },
+      "snapshotSHA256": "e0376f73bac1c7ffb31e7706526e6baf790a1f89c2979bec35dcdb5f6babdbba",
+      "title": "أكل",
+      "transliteration": "ʾakala"
+    },
+    {
+      "aliases": [],
+      "expectedForm": 1,
+      "expectedLemma": "مَدَّ",
+      "expectedRoot": "مدد",
+      "key": "mdd-I",
+      "pageID": 4702382,
+      "revisionID": 91167330,
+      "revisionSHA1": "18ee6c3abf925b446acde01ee809d0d822c1a7a6",
+      "rootTitle": "Extending",
+      "rootTransliteration": "m · d · d",
+      "selector": {
+        "etymology": "Etymology 1.1",
+        "verbOrdinal": 1
+      },
+      "snapshotSHA256": "2968267c77f1575c91b48a0b217d93f2b4c5bfc7ad0b76abc52371fd16c1422d",
+      "title": "مد",
+      "transliteration": "madda"
+    },
+    {
+      "aliases": [],
+      "expectedForm": 1,
+      "expectedLemma": "وَقَى",
+      "expectedRoot": "وقي",
+      "key": "wqy-I",
+      "pageID": 4535622,
+      "revisionID": 93333344,
+      "revisionSHA1": "9229d924bcae0c3fef3205dcbaf9cd1976961adb",
+      "rootTitle": "Protecting",
+      "rootTransliteration": "w · q · y",
+      "selector": {
+        "etymology": "",
+        "verbOrdinal": 1
+      },
+      "snapshotSHA256": "0531d1e68c2922edc90632c1a139ef9742e1b3e228ba412bbd29254912059f40",
+      "title": "وقى",
+      "transliteration": "waqā"
+    },
+    {
+      "aliases": [],
+      "expectedForm": 1,
+      "expectedLemma": "حَسَبَ",
+      "expectedRoot": "حسب",
+      "key": "hsb-I",
+      "pageID": 315130,
+      "revisionID": 93009232,
+      "revisionSHA1": "2291fa8ab4a62a0fdf9771b7d9f925249c3e32e9",
+      "rootTitle": "Counting",
+      "rootTransliteration": "ḥ · s · b",
+      "selector": {
+        "etymology": "Etymology 1",
+        "verbOrdinal": 1
+      },
+      "snapshotSHA256": "b4ecd62c41754596ae88da2298c51cb69f736b0cca38fa5f17b79d8b3f905063",
+      "title": "حسب",
+      "transliteration": "ḥasaba"
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "licenseTextSHA256": "28a9529c7d0bb4dc51f4bf5c116a3d16ef247a052f7591466768ddf563fd1cf5",
+  "manifestVersion": 1
+}

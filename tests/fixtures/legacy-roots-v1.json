@@ -1,0 +1,30 @@
+[
+  {
+    "id": "كتب", "transliteration": "k · t · b", "meaning": "Writing & written things", "kind": "Sound root",
+    "note": "A book, a writer, a library. Follow the same three letters into a family of related meanings.",
+    "source": "https://corpus.quran.com/qurandictionary.jsp?q=ktb",
+    "forms": [
+      {"number":1,"arabic":"كَتَبَ","transliteration":"kataba","meaning":"to write","present":"يَكْتُبُ","imperative":"اُكْتُبْ","example":"كَتَبَ الطَّالِبُ رِسَالَةً.","translation":"The student wrote a letter.","note":"The simplest verb form. Its vowels are lexical data: the present vowel cannot always be predicted from the root."},
+      {"number":3,"arabic":"كَاتَبَ","transliteration":"kātaba","meaning":"to correspond with","present":"يُكَاتِبُ","imperative":"كَاتِبْ","example":"كَاتَبَ الطَّالِبُ صَدِيقَهُ.","translation":"The student corresponded with his friend.","note":"Here Form III carries the idea of writing to someone. A pattern suggests a relationship; each meaning still needs its own dictionary entry."},
+      {"number":8,"arabic":"اِكْتَتَبَ","transliteration":"iktataba","meaning":"to subscribe; to sign up","present":"يَكْتَتِبُ","imperative":"اِكْتَتِبْ","example":"اِكْتَتَبَ فِي الْمَجَلَّةِ.","translation":"He subscribed to the magazine.","note":"This modern sense is illustrative seed content and still needs an MSA dictionary reference and editorial review."}
+    ]
+  },
+  {
+    "id": "علم", "transliteration": "ʿ · l · m", "meaning": "Knowing, teaching & learning", "kind": "Sound root",
+    "note": "Know something. Teach it to someone. Learn it yourself. One root, three different perspectives.",
+    "source": "https://corpus.quran.com/qurandictionary.jsp?q=Elm",
+    "forms": [
+      {"number":1,"arabic":"عَلِمَ","transliteration":"ʿalima","meaning":"to know","present":"يَعْلَمُ","imperative":"اِعْلَمْ","example":"عَلِمَ الطَّالِبُ الْجَوَابَ.","translation":"The student knew the answer.","note":"Notice the i vowel in the past: Form I does not have one universal vowel pattern."},
+      {"number":2,"arabic":"عَلَّمَ","transliteration":"ʿallama","meaning":"to teach","present":"يُعَلِّمُ","imperative":"عَلِّمْ","example":"عَلَّمَ الْمُدَرِّسُ الطَّالِبَ.","translation":"The teacher taught the student.","note":"The doubled middle consonant marks Form II. Here the meaning moves from knowing to helping someone know."},
+      {"number":5,"arabic":"تَعَلَّمَ","transliteration":"taʿallama","meaning":"to learn","present":"يَتَعَلَّمُ","imperative":"تَعَلَّمْ","example":"تَعَلَّمَ الطَّالِبُ الْعَرَبِيَّةَ.","translation":"The student learned Arabic.","note":"Here Form V expresses learning for oneself. Compare it with Form II, to teach."}
+    ]
+  },
+  {
+    "id": "قول", "transliteration": "q · w · l", "meaning": "Saying & speaking", "kind": "Hollow root",
+    "note": "The middle root letter is و, but the past-tense word is قَالَ. Some roots need more than a pattern.",
+    "source": "https://corpus.quran.com/qurandictionary.jsp?q=qwl",
+    "forms": [
+      {"number":1,"arabic":"قَالَ","transliteration":"qāla","meaning":"to say","present":"يَقُولُ","imperative":"قُلْ","example":"قَالَ الطَّالِبُ شُكْرًا.","translation":"The student said thank you.","note":"A hollow root: the middle و changes in the past, and the imperative is قُلْ. These are explicit lexical forms, not concatenated letters."}
+    ]
+  }
+]

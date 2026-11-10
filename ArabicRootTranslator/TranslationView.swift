@@ -11,7 +11,7 @@ struct TranslationView: View {
     var body: some View {
         VStack {
             Text("انا اكتبُ")
-            Text("I read")
+            Text("I write")
             
             Text("Literary Examples: ")
             

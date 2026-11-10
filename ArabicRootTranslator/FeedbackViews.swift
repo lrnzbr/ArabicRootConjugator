@@ -1,0 +1,161 @@
+import SwiftUI
+
+@MainActor
+final class FeedbackOutbox: ObservableObject {
+    static let shared = FeedbackOutbox()
+    @Published private(set) var reports: [FeedbackReport] = []
+    @Published private(set) var isSending = false
+    @Published private(set) var storageError: String?
+    private let file: URL
+    private let service: FeedbackService
+    private var readable = true
+
+    private init() {
+        let config = FeedbackConfiguration.bundled
+        service = FeedbackService(configuration: config,
+            loadSession: { try FeedbackKeychain.read(account: config.projectURL) },
+            saveSession: { try FeedbackKeychain.write($0, account: config.projectURL) })
+        file = FileManager.default.urls(for: .applicationSupportDirectory, in: .userDomainMask)[0]
+            .appendingPathComponent("Juthoor/feedback.json")
+        if FileManager.default.fileExists(atPath: file.path) {
+            do {
+                reports = try JSONDecoder().decode([FeedbackReport].self, from: Data(contentsOf: file))
+                try reports.forEach { try $0.validate() }
+            } catch {
+                readable = false; reports = []; storageError = "Earlier reports couldn't be loaded. They have been kept on this device."
+            }
+        }
+    }
+    func add(context: FeedbackContext, category: FeedbackCategory, comment: String, suggestion: String) throws -> String {
+        guard readable else { throw FeedbackError.storage }
+        var report = FeedbackReport(context: context, category: category,
+            comment: comment.trimmingCharacters(in: .whitespacesAndNewlines), suggestedText: suggestion.trimmingCharacters(in: .whitespacesAndNewlines))
+        if FeedbackConfiguration.bundled.isConfigured { report.destination = FeedbackConfiguration.bundled.projectURL }
+        try report.validate()
+        try persist(reports + [report]); reports.append(report)
+        return report.id
+    }
+    func flush() async {
+        guard !isSending, readable else { return }
+        isSending = true; defer { isSending = false }
+        for id in reports.filter({ $0.delivery == "queued" }).map(\.id) {
+            guard let index = reports.firstIndex(where: { $0.id == id }) else { continue }
+            var report = reports[index]
+            do {
+                if report.destination == nil && FeedbackConfiguration.bundled.isConfigured {
+                    report.destination = FeedbackConfiguration.bundled.projectURL
+                }
+                try await service.send(report)
+                report.delivery = "submitted"; report.lastError = nil
+                report.submittedAt = ISO8601DateFormatter().string(from: Date())
+            } catch {
+                report.lastError = (error as? FeedbackError)?.errorDescription ?? FeedbackError.connection.errorDescription
+            }
+            var updated = reports; updated[index] = report
+            do { try persist(updated); reports = updated }
+            catch { storageError = FeedbackError.storage.errorDescription; break }
+        }
+    }
+    func hold(_ id: String) throws {
+        guard !isSending, let index = reports.firstIndex(where: { $0.id == id && $0.delivery == "queued" }) else { return }
+        var updated = reports; updated[index].delivery = "draft"; updated[index].lastError = nil
+        try persist(updated); reports = updated
+    }
+    func resume(_ id: String) throws {
+        guard !isSending, let index = reports.firstIndex(where: { $0.id == id && $0.delivery == "draft" }) else { return }
+        var updated = reports; updated[index].delivery = "queued"
+        try persist(updated); reports = updated
+    }
+    private func persist(_ values: [FeedbackReport]) throws {
+        do {
+            try FileManager.default.createDirectory(at: file.deletingLastPathComponent(), withIntermediateDirectories: true)
+            try JSONEncoder().encode(values).write(to: file, options: .atomic)
+        } catch { storageError = FeedbackError.storage.errorDescription; throw FeedbackError.storage }
+    }
+}
+
+struct FeedbackReportView: View {
+    var context: FeedbackContext
+    @StateObject private var store = FeedbackOutbox.shared
+    @Environment(\.dismiss) private var dismiss
+    @State private var category: FeedbackCategory
+    @State private var comment = ""
+    @State private var suggestion = ""
+    @State private var reportID: String?
+    @State private var error: String?
+    @State private var saving = false
+    init(context: FeedbackContext) {
+        self.context = context
+        _category = State(initialValue: context.target == "inflection" ? (context.displayedText.isEmpty ? .missingData : .arabicForm) : .meaning)
+    }
+    var body: some View {
+        NavigationStack {
+            Form {
+                Section("What you're reviewing") {
+                    Text(context.root.map(String.init).joined(separator: " · ")).font(.title2)
+                    if let label = context.cellLabel { Text(label).font(.subheadline) }
+                    Text(context.displayedText.isEmpty ? "An unrecorded form" : context.displayedText)
+                        .font(context.target == "inflection" && !context.displayedText.isEmpty ? .system(size: 34) : .body)
+                }
+                if let storageError = store.storageError { Text(storageError).font(.footnote).foregroundStyle(.red) }
+                if let reportID, let report = store.reports.first(where: { $0.id == reportID }) {
+                    Section {
+                        Label(report.delivery == "submitted" ? "Sent for review" : "Saved on this device", systemImage: report.delivery == "submitted" ? "checkmark.circle" : "tray")
+                        Text(report.lastError ?? "Thank you. Reports are reviewed before dictionary entries change.").font(.footnote)
+                        if report.delivery == "queued" {
+                            Button("Retry sending") { Task { await store.flush() } }.disabled(store.isSending)
+                            Button("Keep on this device") { do { try store.hold(report.id) } catch { self.error = error.localizedDescription } }.disabled(store.isSending)
+                        }
+                        if report.delivery == "draft" { Text("Kept on this device. Resume sending from Your reports when you're ready.").font(.footnote) }
+                        Button("Done") { dismiss() }
+                    }
+                } else {
+                    Section("Tell us what needs work") {
+                        Picker("Issue", selection: $category) { ForEach(FeedbackCategory.allCases) { Text($0.title).tag($0) } }
+                        TextField("What did you notice?", text: $comment, axis: .vertical).lineLimit(3...8)
+                            .accessibilityLabel("What did you notice?")
+                        TextField("Suggested correction (optional)", text: $suggestion, axis: .vertical).lineLimit(2...5)
+                        Text("No account form needed. Your report includes the exact entry and stays saved if sending fails.")
+                            .font(.footnote).foregroundStyle(Palette.muted)
+                        if let error { Text(error).font(.footnote).foregroundStyle(.red) }
+                        Button(saving ? "Sending…" : "Send report") {
+                            saving = true
+                            do {
+                                reportID = try store.add(context: context, category: category, comment: comment, suggestion: suggestion)
+                                Task { await store.flush(); saving = false }
+                            } catch { self.error = error.localizedDescription; saving = false }
+                        }.disabled(saving || comment.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty)
+                    }
+                }
+            }.navigationTitle("Report an inconsistency").navigationBarTitleDisplayMode(.inline)
+                .toolbar { ToolbarItem(placement: .cancellationAction) { Button("Close") { dismiss() } } }
+        }.tint(Palette.green)
+    }
+}
+
+struct FeedbackInboxView: View {
+    @StateObject private var store = FeedbackOutbox.shared
+    var body: some View {
+        List {
+            if let error = store.storageError { Text(error) }
+            if store.reports.isEmpty { Text("No reports yet. Flag a meaning or a conjugation form to tell us what needs work.") }
+            ForEach(store.reports.reversed()) { report in
+                VStack(alignment: .leading, spacing: 8) {
+                    Text(report.context.root + " · " + report.category.title).font(.headline)
+                    Text(report.context.displayedText.isEmpty ? "Unrecorded form" : report.context.displayedText)
+                    if let label = report.context.cellLabel { Text(label).font(.caption).foregroundStyle(Palette.muted) }
+                    Text(report.comment).font(.subheadline)
+                    if !report.suggestedText.isEmpty { Text("Suggested: " + report.suggestedText).font(.subheadline) }
+                    Text(report.delivery == "submitted" ? "Sent for review" : (report.delivery == "draft" ? "Kept on this device" : "Waiting to send")).font(.caption).foregroundStyle(Palette.muted)
+                    if let error = report.lastError { Text(error).font(.caption).foregroundStyle(Palette.muted) }
+                    if report.delivery == "queued" { Button("Keep on this device") { try? store.hold(report.id) }.disabled(store.isSending) }
+                    if report.delivery == "draft" { Button("Send this report") { do { try store.resume(report.id); Task { await store.flush() } } catch { } }.disabled(store.isSending) }
+                }.padding(.vertical, 6)
+            }
+            if store.reports.contains(where: { $0.delivery == "queued" }) {
+                Button(store.isSending ? "Sending…" : "Retry queued reports") { Task { await store.flush() } }.disabled(store.isSending)
+            }
+            Text("Reports are suggestions. Sending one does not change an entry or approve a generated form.").font(.footnote).foregroundStyle(Palette.muted)
+        }.navigationTitle("Your reports").task { await store.flush() }
+    }
+}

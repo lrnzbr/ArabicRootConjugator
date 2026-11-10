@@ -1,0 +1,11 @@
+.DS_Store
+**/.DS_Store
+**/xcuserdata/
+*.xcuserstate
+.build/
+DerivedData/
+*.xcarchive
+*.ipa
+.env
+.env.*
+!.env.example

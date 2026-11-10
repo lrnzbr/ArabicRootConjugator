@@ -1,0 +1,122 @@
+[
+  {
+    "input": "كَتَبَ",
+    "normalized": "كتب",
+    "valid": true
+  },
+  {
+    "input": " ك ت ب ",
+    "normalized": "كتب",
+    "valid": true
+  },
+  {
+    "input": "ك·ت·ب",
+    "normalized": "كتب",
+    "valid": true
+  },
+  {
+    "input": "كِـتَـبَ",
+    "normalized": "كتب",
+    "valid": true
+  },
+  {
+    "input": "ﻛﺘﺐ",
+    "normalized": "كتب",
+    "valid": true
+  },
+  {
+    "input": "أَكَلَ",
+    "normalized": "أكل",
+    "valid": true
+  },
+  {
+    "input": "أكل",
+    "normalized": "أكل",
+    "valid": true
+  },
+  {
+    "input": "إكل",
+    "normalized": "إكل",
+    "valid": true
+  },
+  {
+    "input": "ءكل",
+    "normalized": "ءكل",
+    "valid": true
+  },
+  {
+    "input": "اكل",
+    "normalized": "اكل",
+    "valid": true
+  },
+  {
+    "input": "رمى",
+    "normalized": "رمى",
+    "valid": true
+  },
+  {
+    "input": "رمي",
+    "normalized": "رمي",
+    "valid": true
+  },
+  {
+    "input": "كت",
+    "normalized": "كت",
+    "valid": false
+  },
+  {
+    "input": "كتبب",
+    "normalized": "كتبب",
+    "valid": false
+  },
+  {
+    "input": "kataba",
+    "normalized": "kataba",
+    "valid": false
+  },
+  {
+    "input": "ك<script>تب",
+    "normalized": "ك<script>تب",
+    "valid": false
+  },
+  {
+    "input": "",
+    "normalized": "",
+    "valid": false
+  },
+  {
+    "input": "ك\nت\tب",
+    "normalized": "كتب",
+    "valid": true
+  },
+  {
+    "input": "كت ب",
+    "normalized": "كتب",
+    "valid": true
+  },
+  {
+    "input": "ك​تب",
+    "normalized": "ك​تب",
+    "valid": false
+  },
+  {
+    "input": "ك﻿تب",
+    "normalized": "ك﻿تب",
+    "valid": false
+  },
+  {
+    "input": "ك‮تب",
+    "normalized": "ك‮تب",
+    "valid": false
+  },
+  {
+    "input": "كٔتب",
+    "normalized": "كٔتب",
+    "valid": false
+  },
+  {
+    "input": "آكل",
+    "normalized": "آكل",
+    "valid": true
+  }
+]

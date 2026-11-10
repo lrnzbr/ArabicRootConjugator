@@ -1,0 +1,2404 @@
+{
+  "datasetVersion": "schema-fixtures-1",
+  "examples": [
+    {
+      "arabic": "كَتَبَ الطَّالِبُ رِسَالَةً.",
+      "citations": [],
+      "id": "example:كتب:1:1",
+      "origin": "originalLearningExample",
+      "review": {
+        "status": "needsReview"
+      },
+      "senseID": "sense:كتب:1:1",
+      "translation": "The student wrote a letter.",
+      "translationLanguage": "en"
+    },
+    {
+      "arabic": "كَاتَبَ الطَّالِبُ صَدِيقَهُ.",
+      "citations": [],
+      "id": "example:كتب:3:1",
+      "origin": "originalLearningExample",
+      "review": {
+        "status": "needsReview"
+      },
+      "senseID": "sense:كتب:3:1",
+      "translation": "The student corresponded with his friend.",
+      "translationLanguage": "en"
+    },
+    {
+      "arabic": "اِكْتَتَبَ فِي الْمَجَلَّةِ.",
+      "citations": [],
+      "id": "example:كتب:8:1",
+      "origin": "originalLearningExample",
+      "review": {
+        "status": "needsReview"
+      },
+      "senseID": "sense:كتب:8:1",
+      "translation": "He subscribed to the magazine.",
+      "translationLanguage": "en"
+    },
+    {
+      "arabic": "عَلِمَ الطَّالِبُ الْجَوَابَ.",
+      "citations": [],
+      "id": "example:علم:1:1",
+      "origin": "originalLearningExample",
+      "review": {
+        "status": "needsReview"
+      },
+      "senseID": "sense:علم:1:1",
+      "translation": "The student knew the answer.",
+      "translationLanguage": "en"
+    },
+    {
+      "arabic": "عَلَّمَ الْمُدَرِّسُ الطَّالِبَ.",
+      "citations": [],
+      "id": "example:علم:2:1",
+      "origin": "originalLearningExample",
+      "review": {
+        "status": "needsReview"
+      },
+      "senseID": "sense:علم:2:1",
+      "translation": "The teacher taught the student.",
+      "translationLanguage": "en"
+    },
+    {
+      "arabic": "تَعَلَّمَ الطَّالِبُ الْعَرَبِيَّةَ.",
+      "citations": [],
+      "id": "example:علم:5:1",
+      "origin": "originalLearningExample",
+      "review": {
+        "status": "needsReview"
+      },
+      "senseID": "sense:علم:5:1",
+      "translation": "The student learned Arabic.",
+      "translationLanguage": "en"
+    },
+    {
+      "arabic": "قَالَ الطَّالِبُ شُكْرًا.",
+      "citations": [],
+      "id": "example:قول:1:1",
+      "origin": "originalLearningExample",
+      "review": {
+        "status": "needsReview"
+      },
+      "senseID": "sense:قول:1:1",
+      "translation": "The student said thank you.",
+      "translationLanguage": "en"
+    }
+  ],
+  "formAvailability": [
+    {
+      "citations": [],
+      "formNumber": 1,
+      "note": "Not yet assessed against a named dictionary. Seed entries are unreviewed.",
+      "review": {
+        "status": "needsReview"
+      },
+      "rootID": "root:كتب",
+      "status": "unknown"
+    },
+    {
+      "citations": [],
+      "formNumber": 2,
+      "note": "Not yet assessed against a named dictionary. Seed entries are unreviewed.",
+      "review": {
+        "status": "needsReview"
+      },
+      "rootID": "root:كتب",
+      "status": "unknown"
+    },
+    {
+      "citations": [],
+      "formNumber": 3,
+      "note": "Not yet assessed against a named dictionary. Seed entries are unreviewed.",
+      "review": {
+        "status": "needsReview"
+      },
+      "rootID": "root:كتب",
+      "status": "unknown"
+    },
+    {
+      "citations": [],
+      "formNumber": 4,
+      "note": "Not yet assessed against a named dictionary. Seed entries are unreviewed.",
+      "review": {
+        "status": "needsReview"
+      },
+      "rootID": "root:كتب",
+      "status": "unknown"
+    },
+    {
+      "citations": [],
+      "formNumber": 5,
+      "note": "Not yet assessed against a named dictionary. Seed entries are unreviewed.",
+      "review": {
+        "status": "needsReview"
+      },
+      "rootID": "root:كتب",
+      "status": "unknown"
+    },
+    {
+      "citations": [],
+      "formNumber": 6,
+      "note": "Not yet assessed against a named dictionary. Seed entries are unreviewed.",
+      "review": {
+        "status": "needsReview"
+      },
+      "rootID": "root:كتب",
+      "status": "unknown"
+    },
+    {
+      "citations": [],
+      "formNumber": 7,
+      "note": "Not yet assessed against a named dictionary. Seed entries are unreviewed.",
+      "review": {
+        "status": "needsReview"
+      },
+      "rootID": "root:كتب",
+      "status": "unknown"
+    },
+    {
+      "citations": [],
+      "formNumber": 8,
+      "note": "Not yet assessed against a named dictionary. Seed entries are unreviewed.",
+      "review": {
+        "status": "needsReview"
+      },
+      "rootID": "root:كتب",
+      "status": "unknown"
+    },
+    {
+      "citations": [
+        {
+          "sourceID": "source:synthetic-test",
+          "locator": "Synthetic absence case",
+          "coverage": "lexeme",
+          "accessedAt": "2026-10-19",
+          "note": "Mechanical validation fixture, not an actual dictionary finding."
+        }
+      ],
+      "formNumber": 9,
+      "note": "Not yet assessed against a named dictionary. Seed entries are unreviewed.",
+      "review": {
+        "status": "approved",
+        "reviewerID": "test-fixture-reviewer",
+        "reviewedAt": "2026-10-19"
+      },
+      "rootID": "root:كتب",
+      "status": "notAttestedInSource",
+      "scope": "Synthetic test source only; no claim about real Arabic usage"
+    },
+    {
+      "citations": [],
+      "formNumber": 10,
+      "note": "Not yet assessed against a named dictionary. Seed entries are unreviewed.",
+      "review": {
+        "status": "needsReview"
+      },
+      "rootID": "root:كتب",
+      "status": "unknown"
+    },
+    {
+      "citations": [],
+      "formNumber": 1,
+      "note": "Not yet assessed against a named dictionary. Seed entries are unreviewed.",
+      "review": {
+        "status": "needsReview"
+      },
+      "rootID": "root:علم",
+      "status": "unknown"
+    },
+    {
+      "citations": [],
+      "formNumber": 2,
+      "note": "Not yet assessed against a named dictionary. Seed entries are unreviewed.",
+      "review": {
+        "status": "needsReview"
+      },
+      "rootID": "root:علم",
+      "status": "unknown"
+    },
+    {
+      "citations": [],
+      "formNumber": 3,
+      "note": "Not yet assessed against a named dictionary. Seed entries are unreviewed.",
+      "review": {
+        "status": "needsReview"
+      },
+      "rootID": "root:علم",
+      "status": "unknown"
+    },
+    {
+      "citations": [],
+      "formNumber": 4,
+      "note": "Not yet assessed against a named dictionary. Seed entries are unreviewed.",
+      "review": {
+        "status": "needsReview"
+      },
+      "rootID": "root:علم",
+      "status": "unknown"
+    },
+    {
+      "citations": [],
+      "formNumber": 5,
+      "note": "Not yet assessed against a named dictionary. Seed entries are unreviewed.",
+      "review": {
+        "status": "needsReview"
+      },
+      "rootID": "root:علم",
+      "status": "unknown"
+    },
+    {
+      "citations": [],
+      "formNumber": 6,
+      "note": "Not yet assessed against a named dictionary. Seed entries are unreviewed.",
+      "review": {
+        "status": "needsReview"
+      },
+      "rootID": "root:علم",
+      "status": "unknown"
+    },
+    {
+      "citations": [],
+      "formNumber": 7,
+      "note": "Not yet assessed against a named dictionary. Seed entries are unreviewed.",
+      "review": {
+        "status": "needsReview"
+      },
+      "rootID": "root:علم",
+      "status": "unknown"
+    },
+    {
+      "citations": [],
+      "formNumber": 8,
+      "note": "Not yet assessed against a named dictionary. Seed entries are unreviewed.",
+      "review": {
+        "status": "needsReview"
+      },
+      "rootID": "root:علم",
+      "status": "unknown"
+    },
+    {
+      "citations": [],
+      "formNumber": 9,
+      "note": "Not yet assessed against a named dictionary. Seed entries are unreviewed.",
+      "review": {
+        "status": "needsReview"
+      },
+      "rootID": "root:علم",
+      "status": "unknown"
+    },
+    {
+      "citations": [],
+      "formNumber": 10,
+      "note": "Not yet assessed against a named dictionary. Seed entries are unreviewed.",
+      "review": {
+        "status": "needsReview"
+      },
+      "rootID": "root:علم",
+      "status": "unknown"
+    },
+    {
+      "citations": [],
+      "formNumber": 1,
+      "note": "Not yet assessed against a named dictionary. Seed entries are unreviewed.",
+      "review": {
+        "status": "needsReview"
+      },
+      "rootID": "root:قول",
+      "status": "unknown"
+    },
+    {
+      "citations": [],
+      "formNumber": 2,
+      "note": "Not yet assessed against a named dictionary. Seed entries are unreviewed.",
+      "review": {
+        "status": "needsReview"
+      },
+      "rootID": "root:قول",
+      "status": "unknown"
+    },
+    {
+      "citations": [],
+      "formNumber": 3,
+      "note": "Not yet assessed against a named dictionary. Seed entries are unreviewed.",
+      "review": {
+        "status": "needsReview"
+      },
+      "rootID": "root:قول",
+      "status": "unknown"
+    },
+    {
+      "citations": [],
+      "formNumber": 4,
+      "note": "Not yet assessed against a named dictionary. Seed entries are unreviewed.",
+      "review": {
+        "status": "needsReview"
+      },
+      "rootID": "root:قول",
+      "status": "unknown"
+    },
+    {
+      "citations": [],
+      "formNumber": 5,
+      "note": "Not yet assessed against a named dictionary. Seed entries are unreviewed.",
+      "review": {
+        "status": "needsReview"
+      },
+      "rootID": "root:قول",
+      "status": "unknown"
+    },
+    {
+      "citations": [],
+      "formNumber": 6,
+      "note": "Not yet assessed against a named dictionary. Seed entries are unreviewed.",
+      "review": {
+        "status": "needsReview"
+      },
+      "rootID": "root:قول",
+      "status": "unknown"
+    },
+    {
+      "citations": [],
+      "formNumber": 7,
+      "note": "Not yet assessed against a named dictionary. Seed entries are unreviewed.",
+      "review": {
+        "status": "needsReview"
+      },
+      "rootID": "root:قول",
+      "status": "unknown"
+    },
+    {
+      "citations": [],
+      "formNumber": 8,
+      "note": "Not yet assessed against a named dictionary. Seed entries are unreviewed.",
+      "review": {
+        "status": "needsReview"
+      },
+      "rootID": "root:قول",
+      "status": "unknown"
+    },
+    {
+      "citations": [],
+      "formNumber": 9,
+      "note": "Not yet assessed against a named dictionary. Seed entries are unreviewed.",
+      "review": {
+        "status": "needsReview"
+      },
+      "rootID": "root:قول",
+      "status": "unknown"
+    },
+    {
+      "citations": [],
+      "formNumber": 10,
+      "note": "Not yet assessed against a named dictionary. Seed entries are unreviewed.",
+      "review": {
+        "status": "needsReview"
+      },
+      "rootID": "root:قول",
+      "status": "unknown"
+    }
+  ],
+  "inflectedForms": [
+    {
+      "citations": [],
+      "features": {
+        "aspect": "perfect",
+        "gender": "masculine",
+        "mood": "notApplicable",
+        "number": "singular",
+        "person": "third",
+        "voice": "active"
+      },
+      "id": "inflection:كتب:1:past-3ms",
+      "lexemeID": "lexeme:كتب:1",
+      "origin": "lexicalOverride",
+      "review": {
+        "status": "needsReview"
+      },
+      "status": "available",
+      "variants": [
+        {
+          "text": "كَتَبَ"
+        }
+      ]
+    },
+    {
+      "citations": [],
+      "features": {
+        "aspect": "imperfect",
+        "gender": "masculine",
+        "mood": "indicative",
+        "number": "singular",
+        "person": "third",
+        "voice": "active"
+      },
+      "id": "inflection:كتب:1:present-3ms",
+      "lexemeID": "lexeme:كتب:1",
+      "origin": "lexicalOverride",
+      "review": {
+        "status": "needsReview"
+      },
+      "status": "available",
+      "variants": [
+        {
+          "text": "يَكْتُبُ"
+        }
+      ]
+    },
+    {
+      "citations": [],
+      "features": {
+        "aspect": "imperative",
+        "gender": "masculine",
+        "mood": "notApplicable",
+        "number": "singular",
+        "person": "second",
+        "voice": "active"
+      },
+      "id": "inflection:كتب:1:imperative-2ms",
+      "lexemeID": "lexeme:كتب:1",
+      "origin": "lexicalOverride",
+      "review": {
+        "status": "needsReview"
+      },
+      "status": "available",
+      "variants": [
+        {
+          "text": "اُكْتُبْ"
+        }
+      ]
+    },
+    {
+      "citations": [],
+      "features": {
+        "aspect": "perfect",
+        "gender": "masculine",
+        "mood": "notApplicable",
+        "number": "singular",
+        "person": "third",
+        "voice": "active"
+      },
+      "id": "inflection:كتب:3:past-3ms",
+      "lexemeID": "lexeme:كتب:3",
+      "origin": "lexicalOverride",
+      "review": {
+        "status": "needsReview"
+      },
+      "status": "available",
+      "variants": [
+        {
+          "text": "كَاتَبَ"
+        }
+      ]
+    },
+    {
+      "citations": [],
+      "features": {
+        "aspect": "imperfect",
+        "gender": "masculine",
+        "mood": "indicative",
+        "number": "singular",
+        "person": "third",
+        "voice": "active"
+      },
+      "id": "inflection:كتب:3:present-3ms",
+      "lexemeID": "lexeme:كتب:3",
+      "origin": "lexicalOverride",
+      "review": {
+        "status": "needsReview"
+      },
+      "status": "available",
+      "variants": [
+        {
+          "text": "يُكَاتِبُ"
+        }
+      ]
+    },
+    {
+      "citations": [],
+      "features": {
+        "aspect": "imperative",
+        "gender": "masculine",
+        "mood": "notApplicable",
+        "number": "singular",
+        "person": "second",
+        "voice": "active"
+      },
+      "id": "inflection:كتب:3:imperative-2ms",
+      "lexemeID": "lexeme:كتب:3",
+      "origin": "lexicalOverride",
+      "review": {
+        "status": "needsReview"
+      },
+      "status": "available",
+      "variants": [
+        {
+          "text": "كَاتِبْ"
+        }
+      ]
+    },
+    {
+      "citations": [],
+      "features": {
+        "aspect": "perfect",
+        "gender": "masculine",
+        "mood": "notApplicable",
+        "number": "singular",
+        "person": "third",
+        "voice": "active"
+      },
+      "id": "inflection:كتب:8:past-3ms",
+      "lexemeID": "lexeme:كتب:8",
+      "origin": "lexicalOverride",
+      "review": {
+        "status": "needsReview"
+      },
+      "status": "available",
+      "variants": [
+        {
+          "text": "اِكْتَتَبَ"
+        }
+      ]
+    },
+    {
+      "citations": [],
+      "features": {
+        "aspect": "imperfect",
+        "gender": "masculine",
+        "mood": "indicative",
+        "number": "singular",
+        "person": "third",
+        "voice": "active"
+      },
+      "id": "inflection:كتب:8:present-3ms",
+      "lexemeID": "lexeme:كتب:8",
+      "origin": "lexicalOverride",
+      "review": {
+        "status": "needsReview"
+      },
+      "status": "available",
+      "variants": [
+        {
+          "text": "يَكْتَتِبُ"
+        }
+      ]
+    },
+    {
+      "citations": [],
+      "features": {
+        "aspect": "imperative",
+        "gender": "masculine",
+        "mood": "notApplicable",
+        "number": "singular",
+        "person": "second",
+        "voice": "active"
+      },
+      "id": "inflection:كتب:8:imperative-2ms",
+      "lexemeID": "lexeme:كتب:8",
+      "origin": "lexicalOverride",
+      "review": {
+        "status": "needsReview"
+      },
+      "status": "available",
+      "variants": [
+        {
+          "text": "اِكْتَتِبْ"
+        }
+      ]
+    },
+    {
+      "citations": [],
+      "features": {
+        "aspect": "perfect",
+        "gender": "masculine",
+        "mood": "notApplicable",
+        "number": "singular",
+        "person": "third",
+        "voice": "active"
+      },
+      "id": "inflection:علم:1:past-3ms",
+      "lexemeID": "lexeme:علم:1",
+      "origin": "lexicalOverride",
+      "review": {
+        "status": "needsReview"
+      },
+      "status": "available",
+      "variants": [
+        {
+          "text": "عَلِمَ"
+        }
+      ]
+    },
+    {
+      "citations": [],
+      "features": {
+        "aspect": "imperfect",
+        "gender": "masculine",
+        "mood": "indicative",
+        "number": "singular",
+        "person": "third",
+        "voice": "active"
+      },
+      "id": "inflection:علم:1:present-3ms",
+      "lexemeID": "lexeme:علم:1",
+      "origin": "lexicalOverride",
+      "review": {
+        "status": "needsReview"
+      },
+      "status": "available",
+      "variants": [
+        {
+          "text": "يَعْلَمُ"
+        }
+      ]
+    },
+    {
+      "citations": [],
+      "features": {
+        "aspect": "imperative",
+        "gender": "masculine",
+        "mood": "notApplicable",
+        "number": "singular",
+        "person": "second",
+        "voice": "active"
+      },
+      "id": "inflection:علم:1:imperative-2ms",
+      "lexemeID": "lexeme:علم:1",
+      "origin": "lexicalOverride",
+      "review": {
+        "status": "needsReview"
+      },
+      "status": "available",
+      "variants": [
+        {
+          "text": "اِعْلَمْ"
+        }
+      ]
+    },
+    {
+      "citations": [],
+      "features": {
+        "aspect": "perfect",
+        "gender": "masculine",
+        "mood": "notApplicable",
+        "number": "singular",
+        "person": "third",
+        "voice": "active"
+      },
+      "id": "inflection:علم:2:past-3ms",
+      "lexemeID": "lexeme:علم:2",
+      "origin": "lexicalOverride",
+      "review": {
+        "status": "needsReview"
+      },
+      "status": "available",
+      "variants": [
+        {
+          "text": "عَلَّمَ"
+        }
+      ]
+    },
+    {
+      "citations": [],
+      "features": {
+        "aspect": "imperfect",
+        "gender": "masculine",
+        "mood": "indicative",
+        "number": "singular",
+        "person": "third",
+        "voice": "active"
+      },
+      "id": "inflection:علم:2:present-3ms",
+      "lexemeID": "lexeme:علم:2",
+      "origin": "lexicalOverride",
+      "review": {
+        "status": "needsReview"
+      },
+      "status": "available",
+      "variants": [
+        {
+          "text": "يُعَلِّمُ"
+        }
+      ]
+    },
+    {
+      "citations": [],
+      "features": {
+        "aspect": "imperative",
+        "gender": "masculine",
+        "mood": "notApplicable",
+        "number": "singular",
+        "person": "second",
+        "voice": "active"
+      },
+      "id": "inflection:علم:2:imperative-2ms",
+      "lexemeID": "lexeme:علم:2",
+      "origin": "lexicalOverride",
+      "review": {
+        "status": "needsReview"
+      },
+      "status": "available",
+      "variants": [
+        {
+          "text": "عَلِّمْ"
+        }
+      ]
+    },
+    {
+      "citations": [],
+      "features": {
+        "aspect": "perfect",
+        "gender": "masculine",
+        "mood": "notApplicable",
+        "number": "singular",
+        "person": "third",
+        "voice": "active"
+      },
+      "id": "inflection:علم:5:past-3ms",
+      "lexemeID": "lexeme:علم:5",
+      "origin": "lexicalOverride",
+      "review": {
+        "status": "needsReview"
+      },
+      "status": "available",
+      "variants": [
+        {
+          "text": "تَعَلَّمَ"
+        }
+      ]
+    },
+    {
+      "citations": [],
+      "features": {
+        "aspect": "imperfect",
+        "gender": "masculine",
+        "mood": "indicative",
+        "number": "singular",
+        "person": "third",
+        "voice": "active"
+      },
+      "id": "inflection:علم:5:present-3ms",
+      "lexemeID": "lexeme:علم:5",
+      "origin": "lexicalOverride",
+      "review": {
+        "status": "needsReview"
+      },
+      "status": "available",
+      "variants": [
+        {
+          "text": "يَتَعَلَّمُ"
+        }
+      ]
+    },
+    {
+      "citations": [],
+      "features": {
+        "aspect": "imperative",
+        "gender": "masculine",
+        "mood": "notApplicable",
+        "number": "singular",
+        "person": "second",
+        "voice": "active"
+      },
+      "id": "inflection:علم:5:imperative-2ms",
+      "lexemeID": "lexeme:علم:5",
+      "origin": "lexicalOverride",
+      "review": {
+        "status": "needsReview"
+      },
+      "status": "available",
+      "variants": [
+        {
+          "text": "تَعَلَّمْ"
+        }
+      ]
+    },
+    {
+      "citations": [],
+      "features": {
+        "aspect": "perfect",
+        "gender": "masculine",
+        "mood": "notApplicable",
+        "number": "singular",
+        "person": "third",
+        "voice": "active"
+      },
+      "id": "inflection:قول:1:past-3ms",
+      "lexemeID": "lexeme:قول:1",
+      "origin": "lexicalOverride",
+      "review": {
+        "status": "needsReview"
+      },
+      "status": "available",
+      "variants": [
+        {
+          "text": "قَالَ"
+        }
+      ]
+    },
+    {
+      "citations": [],
+      "features": {
+        "aspect": "imperfect",
+        "gender": "masculine",
+        "mood": "indicative",
+        "number": "singular",
+        "person": "third",
+        "voice": "active"
+      },
+      "id": "inflection:قول:1:present-3ms",
+      "lexemeID": "lexeme:قول:1",
+      "origin": "lexicalOverride",
+      "review": {
+        "status": "needsReview"
+      },
+      "status": "available",
+      "variants": [
+        {
+          "text": "يَقُولُ"
+        }
+      ]
+    },
+    {
+      "citations": [],
+      "features": {
+        "aspect": "imperative",
+        "gender": "masculine",
+        "mood": "notApplicable",
+        "number": "singular",
+        "person": "second",
+        "voice": "active"
+      },
+      "id": "inflection:قول:1:imperative-2ms",
+      "lexemeID": "lexeme:قول:1",
+      "origin": "lexicalOverride",
+      "review": {
+        "status": "needsReview"
+      },
+      "status": "available",
+      "variants": [
+        {
+          "text": "قُلْ"
+        }
+      ]
+    },
+    {
+      "id": "inflection:وعد:1:0",
+      "lexemeID": "lexeme:وعد:1",
+      "features": {
+        "aspect": "perfect",
+        "mood": "notApplicable",
+        "voice": "active",
+        "person": "third",
+        "number": "singular",
+        "gender": "masculine"
+      },
+      "status": "available",
+      "variants": [
+        {
+          "text": "وَعَدَ"
+        }
+      ],
+      "origin": "lexicalOverride",
+      "citations": [
+        {
+          "sourceID": "source:fixture-reference:وعد",
+          "locator": "Arabic verb and conjugation",
+          "coverage": "inflection",
+          "accessedAt": "2026-10-19",
+          "note": "Reference for irregular class coverage; not an editorial approval."
+        }
+      ],
+      "review": {
+        "status": "needsReview"
+      }
+    },
+    {
+      "id": "inflection:وعد:1:1",
+      "lexemeID": "lexeme:وعد:1",
+      "features": {
+        "aspect": "imperfect",
+        "mood": "indicative",
+        "voice": "active",
+        "person": "third",
+        "number": "singular",
+        "gender": "masculine"
+      },
+      "status": "available",
+      "variants": [
+        {
+          "text": "يَعِدُ"
+        }
+      ],
+      "origin": "lexicalOverride",
+      "citations": [
+        {
+          "sourceID": "source:fixture-reference:وعد",
+          "locator": "Arabic verb and conjugation",
+          "coverage": "inflection",
+          "accessedAt": "2026-10-19",
+          "note": "Reference for irregular class coverage; not an editorial approval."
+        }
+      ],
+      "review": {
+        "status": "needsReview"
+      }
+    },
+    {
+      "id": "inflection:وعد:1:2",
+      "lexemeID": "lexeme:وعد:1",
+      "features": {
+        "aspect": "imperative",
+        "mood": "notApplicable",
+        "voice": "active",
+        "person": "second",
+        "number": "singular",
+        "gender": "masculine"
+      },
+      "status": "available",
+      "variants": [
+        {
+          "text": "عِدْ"
+        }
+      ],
+      "origin": "lexicalOverride",
+      "citations": [
+        {
+          "sourceID": "source:fixture-reference:وعد",
+          "locator": "Arabic verb and conjugation",
+          "coverage": "inflection",
+          "accessedAt": "2026-10-19",
+          "note": "Reference for irregular class coverage; not an editorial approval."
+        }
+      ],
+      "review": {
+        "status": "needsReview"
+      }
+    },
+    {
+      "id": "inflection:رمي:1:0",
+      "lexemeID": "lexeme:رمي:1",
+      "features": {
+        "aspect": "perfect",
+        "mood": "notApplicable",
+        "voice": "active",
+        "person": "third",
+        "number": "singular",
+        "gender": "masculine"
+      },
+      "status": "available",
+      "variants": [
+        {
+          "text": "رَمَى"
+        }
+      ],
+      "origin": "lexicalOverride",
+      "citations": [
+        {
+          "sourceID": "source:fixture-reference:رمي",
+          "locator": "Arabic verb and conjugation",
+          "coverage": "inflection",
+          "accessedAt": "2026-10-19",
+          "note": "Reference for irregular class coverage; not an editorial approval."
+        }
+      ],
+      "review": {
+        "status": "needsReview"
+      }
+    },
+    {
+      "id": "inflection:رمي:1:1",
+      "lexemeID": "lexeme:رمي:1",
+      "features": {
+        "aspect": "imperfect",
+        "mood": "indicative",
+        "voice": "active",
+        "person": "third",
+        "number": "singular",
+        "gender": "masculine"
+      },
+      "status": "available",
+      "variants": [
+        {
+          "text": "يَرْمِي"
+        }
+      ],
+      "origin": "lexicalOverride",
+      "citations": [
+        {
+          "sourceID": "source:fixture-reference:رمي",
+          "locator": "Arabic verb and conjugation",
+          "coverage": "inflection",
+          "accessedAt": "2026-10-19",
+          "note": "Reference for irregular class coverage; not an editorial approval."
+        }
+      ],
+      "review": {
+        "status": "needsReview"
+      }
+    },
+    {
+      "id": "inflection:رمي:1:2",
+      "lexemeID": "lexeme:رمي:1",
+      "features": {
+        "aspect": "imperative",
+        "mood": "notApplicable",
+        "voice": "active",
+        "person": "second",
+        "number": "singular",
+        "gender": "masculine"
+      },
+      "status": "available",
+      "variants": [
+        {
+          "text": "اِرْمِ"
+        }
+      ],
+      "origin": "lexicalOverride",
+      "citations": [
+        {
+          "sourceID": "source:fixture-reference:رمي",
+          "locator": "Arabic verb and conjugation",
+          "coverage": "inflection",
+          "accessedAt": "2026-10-19",
+          "note": "Reference for irregular class coverage; not an editorial approval."
+        }
+      ],
+      "review": {
+        "status": "needsReview"
+      }
+    },
+    {
+      "id": "inflection:مدد:1:0",
+      "lexemeID": "lexeme:مدد:1",
+      "features": {
+        "aspect": "perfect",
+        "mood": "notApplicable",
+        "voice": "active",
+        "person": "third",
+        "number": "singular",
+        "gender": "masculine"
+      },
+      "status": "available",
+      "variants": [
+        {
+          "text": "مَدَّ"
+        }
+      ],
+      "origin": "lexicalOverride",
+      "citations": [
+        {
+          "sourceID": "source:fixture-reference:مدد",
+          "locator": "Arabic verb and conjugation",
+          "coverage": "inflection",
+          "accessedAt": "2026-10-19",
+          "note": "Reference for irregular class coverage; not an editorial approval."
+        }
+      ],
+      "review": {
+        "status": "needsReview"
+      }
+    },
+    {
+      "id": "inflection:مدد:1:1",
+      "lexemeID": "lexeme:مدد:1",
+      "features": {
+        "aspect": "imperfect",
+        "mood": "indicative",
+        "voice": "active",
+        "person": "third",
+        "number": "singular",
+        "gender": "masculine"
+      },
+      "status": "available",
+      "variants": [
+        {
+          "text": "يَمُدُّ"
+        }
+      ],
+      "origin": "lexicalOverride",
+      "citations": [
+        {
+          "sourceID": "source:fixture-reference:مدد",
+          "locator": "Arabic verb and conjugation",
+          "coverage": "inflection",
+          "accessedAt": "2026-10-19",
+          "note": "Reference for irregular class coverage; not an editorial approval."
+        }
+      ],
+      "review": {
+        "status": "needsReview"
+      }
+    },
+    {
+      "id": "inflection:مدد:1:2",
+      "lexemeID": "lexeme:مدد:1",
+      "features": {
+        "aspect": "imperative",
+        "mood": "notApplicable",
+        "voice": "active",
+        "person": "second",
+        "number": "singular",
+        "gender": "masculine"
+      },
+      "status": "available",
+      "variants": [
+        {
+          "text": "مُدَّ"
+        },
+        {
+          "text": "اُمْدُدْ",
+          "label": "uncontracted"
+        }
+      ],
+      "origin": "lexicalOverride",
+      "citations": [
+        {
+          "sourceID": "source:fixture-reference:مدد",
+          "locator": "Arabic verb and conjugation",
+          "coverage": "inflection",
+          "accessedAt": "2026-10-19",
+          "note": "Reference for irregular class coverage; not an editorial approval."
+        }
+      ],
+      "review": {
+        "status": "needsReview"
+      }
+    },
+    {
+      "id": "inflection:ءكل:1:0",
+      "lexemeID": "lexeme:ءكل:1",
+      "features": {
+        "aspect": "perfect",
+        "mood": "notApplicable",
+        "voice": "active",
+        "person": "third",
+        "number": "singular",
+        "gender": "masculine"
+      },
+      "status": "available",
+      "variants": [
+        {
+          "text": "أَكَلَ"
+        }
+      ],
+      "origin": "lexicalOverride",
+      "citations": [
+        {
+          "sourceID": "source:fixture-reference:ءكل",
+          "locator": "Arabic verb and conjugation",
+          "coverage": "inflection",
+          "accessedAt": "2026-10-19",
+          "note": "Reference for irregular class coverage; not an editorial approval."
+        }
+      ],
+      "review": {
+        "status": "needsReview"
+      }
+    },
+    {
+      "id": "inflection:ءكل:1:1",
+      "lexemeID": "lexeme:ءكل:1",
+      "features": {
+        "aspect": "imperfect",
+        "mood": "indicative",
+        "voice": "active",
+        "person": "third",
+        "number": "singular",
+        "gender": "masculine"
+      },
+      "status": "available",
+      "variants": [
+        {
+          "text": "يَأْكُلُ"
+        }
+      ],
+      "origin": "lexicalOverride",
+      "citations": [
+        {
+          "sourceID": "source:fixture-reference:ءكل",
+          "locator": "Arabic verb and conjugation",
+          "coverage": "inflection",
+          "accessedAt": "2026-10-19",
+          "note": "Reference for irregular class coverage; not an editorial approval."
+        }
+      ],
+      "review": {
+        "status": "needsReview"
+      }
+    },
+    {
+      "id": "inflection:ءكل:1:2",
+      "lexemeID": "lexeme:ءكل:1",
+      "features": {
+        "aspect": "imperative",
+        "mood": "notApplicable",
+        "voice": "active",
+        "person": "second",
+        "number": "singular",
+        "gender": "masculine"
+      },
+      "status": "available",
+      "variants": [
+        {
+          "text": "كُلْ"
+        }
+      ],
+      "origin": "lexicalOverride",
+      "citations": [
+        {
+          "sourceID": "source:fixture-reference:ءكل",
+          "locator": "Arabic verb and conjugation",
+          "coverage": "inflection",
+          "accessedAt": "2026-10-19",
+          "note": "Reference for irregular class coverage; not an editorial approval."
+        }
+      ],
+      "review": {
+        "status": "needsReview"
+      }
+    },
+    {
+      "id": "inflection:وقي:1:0",
+      "lexemeID": "lexeme:وقي:1",
+      "features": {
+        "aspect": "perfect",
+        "mood": "notApplicable",
+        "voice": "active",
+        "person": "third",
+        "number": "singular",
+        "gender": "masculine"
+      },
+      "status": "available",
+      "variants": [
+        {
+          "text": "وَقَى"
+        }
+      ],
+      "origin": "lexicalOverride",
+      "citations": [
+        {
+          "sourceID": "source:fixture-reference:وقي",
+          "locator": "Arabic verb and conjugation",
+          "coverage": "inflection",
+          "accessedAt": "2026-10-19",
+          "note": "Reference for irregular class coverage; not an editorial approval."
+        }
+      ],
+      "review": {
+        "status": "needsReview"
+      }
+    },
+    {
+      "id": "inflection:وقي:1:1",
+      "lexemeID": "lexeme:وقي:1",
+      "features": {
+        "aspect": "imperfect",
+        "mood": "indicative",
+        "voice": "active",
+        "person": "third",
+        "number": "singular",
+        "gender": "masculine"
+      },
+      "status": "available",
+      "variants": [
+        {
+          "text": "يَقِي"
+        }
+      ],
+      "origin": "lexicalOverride",
+      "citations": [
+        {
+          "sourceID": "source:fixture-reference:وقي",
+          "locator": "Arabic verb and conjugation",
+          "coverage": "inflection",
+          "accessedAt": "2026-10-19",
+          "note": "Reference for irregular class coverage; not an editorial approval."
+        }
+      ],
+      "review": {
+        "status": "needsReview"
+      }
+    },
+    {
+      "id": "inflection:وقي:1:2",
+      "lexemeID": "lexeme:وقي:1",
+      "features": {
+        "aspect": "imperative",
+        "mood": "notApplicable",
+        "voice": "active",
+        "person": "second",
+        "number": "singular",
+        "gender": "masculine"
+      },
+      "status": "available",
+      "variants": [
+        {
+          "text": "قِ"
+        }
+      ],
+      "origin": "lexicalOverride",
+      "citations": [
+        {
+          "sourceID": "source:fixture-reference:وقي",
+          "locator": "Arabic verb and conjugation",
+          "coverage": "inflection",
+          "accessedAt": "2026-10-19",
+          "note": "Reference for irregular class coverage; not an editorial approval."
+        }
+      ],
+      "review": {
+        "status": "needsReview"
+      }
+    },
+    {
+      "id": "inflection:حسب:1:0",
+      "lexemeID": "lexeme:حسب:1",
+      "features": {
+        "aspect": "perfect",
+        "mood": "notApplicable",
+        "voice": "active",
+        "person": "third",
+        "number": "singular",
+        "gender": "masculine"
+      },
+      "status": "available",
+      "variants": [
+        {
+          "text": "حَسَبَ"
+        }
+      ],
+      "origin": "lexicalOverride",
+      "citations": [
+        {
+          "sourceID": "source:fixture-reference:حسب",
+          "locator": "Arabic verb and conjugation",
+          "coverage": "inflection",
+          "accessedAt": "2026-10-19",
+          "note": "Reference for irregular class coverage; not an editorial approval."
+        }
+      ],
+      "review": {
+        "status": "needsReview"
+      }
+    },
+    {
+      "id": "inflection:حسب:1:1",
+      "lexemeID": "lexeme:حسب:1",
+      "features": {
+        "aspect": "imperfect",
+        "mood": "indicative",
+        "voice": "active",
+        "person": "third",
+        "number": "singular",
+        "gender": "masculine"
+      },
+      "status": "available",
+      "variants": [
+        {
+          "text": "يَحْسُبُ"
+        }
+      ],
+      "origin": "lexicalOverride",
+      "citations": [
+        {
+          "sourceID": "source:fixture-reference:حسب",
+          "locator": "Arabic verb and conjugation",
+          "coverage": "inflection",
+          "accessedAt": "2026-10-19",
+          "note": "Reference for irregular class coverage; not an editorial approval."
+        }
+      ],
+      "review": {
+        "status": "needsReview"
+      }
+    },
+    {
+      "id": "inflection:حسب:1:2",
+      "lexemeID": "lexeme:حسب:1",
+      "features": {
+        "aspect": "imperative",
+        "mood": "notApplicable",
+        "voice": "active",
+        "person": "second",
+        "number": "singular",
+        "gender": "masculine"
+      },
+      "status": "available",
+      "variants": [
+        {
+          "text": "اُحْسُبْ"
+        }
+      ],
+      "origin": "lexicalOverride",
+      "citations": [
+        {
+          "sourceID": "source:fixture-reference:حسب",
+          "locator": "Arabic verb and conjugation",
+          "coverage": "inflection",
+          "accessedAt": "2026-10-19",
+          "note": "Reference for irregular class coverage; not an editorial approval."
+        }
+      ],
+      "review": {
+        "status": "needsReview"
+      }
+    },
+    {
+      "id": "inflection:حسب:think:present",
+      "lexemeID": "lexeme:حسب:1:think",
+      "features": {
+        "aspect": "imperfect",
+        "mood": "indicative",
+        "voice": "active",
+        "person": "third",
+        "number": "singular",
+        "gender": "masculine"
+      },
+      "status": "notRecorded",
+      "variants": [],
+      "origin": "lexicalOverride",
+      "reason": "Intentionally absent in this fixture",
+      "citations": [],
+      "review": {
+        "status": "needsReview"
+      }
+    },
+    {
+      "id": "inflection:حسب:think:past-first-dual",
+      "lexemeID": "lexeme:حسب:1:think",
+      "features": {
+        "aspect": "perfect",
+        "mood": "notApplicable",
+        "voice": "active",
+        "person": "first",
+        "number": "dual",
+        "gender": "common"
+      },
+      "status": "notApplicable",
+      "variants": [],
+      "origin": "lexicalOverride",
+      "reason": "No first-person dual in the supported Arabic paradigm",
+      "citations": [],
+      "review": {
+        "status": "needsReview"
+      }
+    }
+  ],
+  "lexemes": [
+    {
+      "attestation": "unverified",
+      "citations": [
+        {
+          "accessedAt": "2026-10-19",
+          "coverage": "root",
+          "locator": "https://corpus.quran.com/qurandictionary.jsp?q=ktb",
+          "note": "Migrated root reference; per-lexeme and per-sense verification is pending.",
+          "sourceID": "source:root-reference:كتب"
+        }
+      ],
+      "formNumber": 1,
+      "id": "lexeme:كتب:1",
+      "lemma": "كَتَبَ",
+      "note": "The simplest verb form. Its vowels are lexical data: the present vowel cannot always be predicted from the root.",
+      "review": {
+        "status": "needsReview"
+      },
+      "rootID": "root:كتب",
+      "transliteration": "kataba",
+      "vowelClass": {
+        "perfect": "a",
+        "imperfect": "u"
+      }
+    },
+    {
+      "attestation": "unverified",
+      "citations": [
+        {
+          "sourceID": "source:wiktionary:كاتب",
+          "locator": "Arabic / Verb / senses and conjugation",
+          "coverage": "lexeme",
+          "accessedAt": "2026-10-19",
+          "note": "Supports the modern sense in the seed. Does not verify the original learning sentence or its preposition."
+        },
+        {
+          "accessedAt": "2026-10-19",
+          "coverage": "root",
+          "locator": "https://corpus.quran.com/qurandictionary.jsp?q=ktb",
+          "note": "Migrated root reference; per-lexeme and per-sense verification is pending.",
+          "sourceID": "source:root-reference:كتب"
+        }
+      ],
+      "formNumber": 3,
+      "id": "lexeme:كتب:3",
+      "lemma": "كَاتَبَ",
+      "note": "Here Form III carries the idea of writing to someone. A pattern suggests a relationship; each meaning still needs its own dictionary entry.",
+      "review": {
+        "status": "needsReview"
+      },
+      "rootID": "root:كتب",
+      "transliteration": "kātaba"
+    },
+    {
+      "attestation": "unverified",
+      "citations": [
+        {
+          "sourceID": "source:wiktionary:اكتتب",
+          "locator": "Arabic / Verb / senses and conjugation",
+          "coverage": "lexeme",
+          "accessedAt": "2026-10-19",
+          "note": "Supports the modern sense in the seed. Does not verify the original learning sentence or its preposition."
+        },
+        {
+          "accessedAt": "2026-10-19",
+          "coverage": "root",
+          "locator": "https://corpus.quran.com/qurandictionary.jsp?q=ktb",
+          "note": "Migrated root reference; per-lexeme and per-sense verification is pending.",
+          "sourceID": "source:root-reference:كتب"
+        }
+      ],
+      "formNumber": 8,
+      "id": "lexeme:كتب:8",
+      "lemma": "اِكْتَتَبَ",
+      "note": "This modern sense has a Wiktionary reference. Its usage and this original example still await Arabic editorial review.",
+      "review": {
+        "status": "needsReview"
+      },
+      "rootID": "root:كتب",
+      "transliteration": "iktataba"
+    },
+    {
+      "attestation": "unverified",
+      "citations": [
+        {
+          "accessedAt": "2026-10-19",
+          "coverage": "root",
+          "locator": "https://corpus.quran.com/qurandictionary.jsp?q=Elm",
+          "note": "Migrated root reference; per-lexeme and per-sense verification is pending.",
+          "sourceID": "source:root-reference:علم"
+        }
+      ],
+      "formNumber": 1,
+      "id": "lexeme:علم:1",
+      "lemma": "عَلِمَ",
+      "note": "Notice the i vowel in the past: Form I does not have one universal vowel pattern.",
+      "review": {
+        "status": "needsReview"
+      },
+      "rootID": "root:علم",
+      "transliteration": "ʿalima",
+      "vowelClass": {
+        "perfect": "i",
+        "imperfect": "a"
+      }
+    },
+    {
+      "attestation": "unverified",
+      "citations": [
+        {
+          "accessedAt": "2026-10-19",
+          "coverage": "root",
+          "locator": "https://corpus.quran.com/qurandictionary.jsp?q=Elm",
+          "note": "Migrated root reference; per-lexeme and per-sense verification is pending.",
+          "sourceID": "source:root-reference:علم"
+        }
+      ],
+      "formNumber": 2,
+      "id": "lexeme:علم:2",
+      "lemma": "عَلَّمَ",
+      "note": "The doubled middle consonant marks Form II. Here the meaning moves from knowing to helping someone know.",
+      "review": {
+        "status": "needsReview"
+      },
+      "rootID": "root:علم",
+      "transliteration": "ʿallama"
+    },
+    {
+      "attestation": "unverified",
+      "citations": [
+        {
+          "accessedAt": "2026-10-19",
+          "coverage": "root",
+          "locator": "https://corpus.quran.com/qurandictionary.jsp?q=Elm",
+          "note": "Migrated root reference; per-lexeme and per-sense verification is pending.",
+          "sourceID": "source:root-reference:علم"
+        }
+      ],
+      "formNumber": 5,
+      "id": "lexeme:علم:5",
+      "lemma": "تَعَلَّمَ",
+      "note": "Here Form V expresses learning for oneself. Compare it with Form II, to teach.",
+      "review": {
+        "status": "needsReview"
+      },
+      "rootID": "root:علم",
+      "transliteration": "taʿallama"
+    },
+    {
+      "attestation": "unverified",
+      "citations": [
+        {
+          "accessedAt": "2026-10-19",
+          "coverage": "root",
+          "locator": "https://corpus.quran.com/qurandictionary.jsp?q=qwl",
+          "note": "Migrated root reference; per-lexeme and per-sense verification is pending.",
+          "sourceID": "source:root-reference:قول"
+        }
+      ],
+      "formNumber": 1,
+      "id": "lexeme:قول:1",
+      "lemma": "قَالَ",
+      "note": "A hollow root: the middle و changes in the past, and the imperative is قُلْ. These are explicit lexical forms, not concatenated letters.",
+      "review": {
+        "status": "needsReview"
+      },
+      "rootID": "root:قول",
+      "transliteration": "qāla",
+      "vowelClass": {
+        "perfect": "a",
+        "imperfect": "u"
+      }
+    },
+    {
+      "id": "lexeme:وعد:1",
+      "rootID": "root:وعد",
+      "formNumber": 1,
+      "lemma": "وَعَدَ",
+      "transliteration": "waʿada",
+      "vowelClass": {
+        "perfect": "a",
+        "imperfect": "i"
+      },
+      "attestation": "unverified",
+      "citations": [
+        {
+          "sourceID": "source:fixture-reference:وعد",
+          "locator": "Arabic verb and conjugation",
+          "coverage": "lexeme",
+          "accessedAt": "2026-10-19",
+          "note": "Reference for irregular class coverage; not an editorial approval."
+        }
+      ],
+      "review": {
+        "status": "needsReview"
+      },
+      "note": "Schema fixture only."
+    },
+    {
+      "id": "lexeme:رمي:1",
+      "rootID": "root:رمي",
+      "formNumber": 1,
+      "lemma": "رَمَى",
+      "transliteration": "ramā",
+      "vowelClass": {
+        "perfect": "a",
+        "imperfect": "i"
+      },
+      "attestation": "unverified",
+      "citations": [
+        {
+          "sourceID": "source:fixture-reference:رمي",
+          "locator": "Arabic verb and conjugation",
+          "coverage": "lexeme",
+          "accessedAt": "2026-10-19",
+          "note": "Reference for irregular class coverage; not an editorial approval."
+        }
+      ],
+      "review": {
+        "status": "needsReview"
+      },
+      "note": "Schema fixture only."
+    },
+    {
+      "id": "lexeme:مدد:1",
+      "rootID": "root:مدد",
+      "formNumber": 1,
+      "lemma": "مَدَّ",
+      "transliteration": "madda",
+      "vowelClass": {
+        "perfect": "a",
+        "imperfect": "u"
+      },
+      "attestation": "unverified",
+      "citations": [
+        {
+          "sourceID": "source:fixture-reference:مدد",
+          "locator": "Arabic verb and conjugation",
+          "coverage": "lexeme",
+          "accessedAt": "2026-10-19",
+          "note": "Reference for irregular class coverage; not an editorial approval."
+        }
+      ],
+      "review": {
+        "status": "needsReview"
+      },
+      "note": "Schema fixture only."
+    },
+    {
+      "id": "lexeme:ءكل:1",
+      "rootID": "root:ءكل",
+      "formNumber": 1,
+      "lemma": "أَكَلَ",
+      "transliteration": "ʾakala",
+      "vowelClass": {
+        "perfect": "a",
+        "imperfect": "u"
+      },
+      "attestation": "unverified",
+      "citations": [
+        {
+          "sourceID": "source:fixture-reference:ءكل",
+          "locator": "Arabic verb and conjugation",
+          "coverage": "lexeme",
+          "accessedAt": "2026-10-19",
+          "note": "Reference for irregular class coverage; not an editorial approval."
+        }
+      ],
+      "review": {
+        "status": "needsReview"
+      },
+      "note": "Schema fixture only."
+    },
+    {
+      "id": "lexeme:وقي:1",
+      "rootID": "root:وقي",
+      "formNumber": 1,
+      "lemma": "وَقَى",
+      "transliteration": "waqā",
+      "vowelClass": {
+        "perfect": "a",
+        "imperfect": "i"
+      },
+      "attestation": "unverified",
+      "citations": [
+        {
+          "sourceID": "source:fixture-reference:وقي",
+          "locator": "Arabic verb and conjugation",
+          "coverage": "lexeme",
+          "accessedAt": "2026-10-19",
+          "note": "Reference for irregular class coverage; not an editorial approval."
+        }
+      ],
+      "review": {
+        "status": "needsReview"
+      },
+      "note": "Schema fixture only."
+    },
+    {
+      "id": "lexeme:حسب:1",
+      "rootID": "root:حسب",
+      "formNumber": 1,
+      "lemma": "حَسَبَ",
+      "transliteration": "ḥasaba",
+      "vowelClass": {
+        "perfect": "a",
+        "imperfect": "u"
+      },
+      "attestation": "unverified",
+      "citations": [
+        {
+          "sourceID": "source:fixture-reference:حسب",
+          "locator": "Arabic verb and conjugation",
+          "coverage": "lexeme",
+          "accessedAt": "2026-10-19",
+          "note": "Reference for irregular class coverage; not an editorial approval."
+        }
+      ],
+      "review": {
+        "status": "needsReview"
+      },
+      "note": "Schema fixture only."
+    },
+    {
+      "id": "lexeme:حسب:1:think",
+      "rootID": "root:حسب",
+      "formNumber": 1,
+      "lemma": "حَسِبَ",
+      "transliteration": "ḥasiba",
+      "vowelClass": {
+        "perfect": "i",
+        "imperfect": "a"
+      },
+      "attestation": "unverified",
+      "citations": [
+        {
+          "sourceID": "source:fixture-reference:حسب",
+          "locator": "Arabic verb and conjugation",
+          "coverage": "lexeme",
+          "accessedAt": "2026-10-19",
+          "note": "Reference for irregular class coverage; not an editorial approval."
+        }
+      ],
+      "review": {
+        "status": "needsReview"
+      },
+      "note": "Schema fixture only."
+    }
+  ],
+  "proposals": [
+    {
+      "id": "proposal:fixture:1",
+      "senseID": "sense:حسب:think:1",
+      "baseSenseRevision": 1,
+      "revision": 1,
+      "language": "en",
+      "text": "A proposed replacement gloss",
+      "authorID": "test-author",
+      "citations": [],
+      "review": {
+        "status": "needsReview"
+      }
+    }
+  ],
+  "roots": [
+    {
+      "aliases": [],
+      "citations": [
+        {
+          "accessedAt": "2026-10-19",
+          "coverage": "root",
+          "locator": "https://corpus.quran.com/qurandictionary.jsp?q=ktb",
+          "note": "Migrated root reference; per-lexeme and per-sense verification is pending.",
+          "sourceID": "source:root-reference:كتب"
+        }
+      ],
+      "consonants": [
+        "ك",
+        "ت",
+        "ب"
+      ],
+      "id": "root:كتب",
+      "note": "A book, a writer, a library. Follow the same three letters into a family of related meanings.",
+      "review": {
+        "status": "needsReview"
+      },
+      "title": "Writing & written things",
+      "transliteration": "k · t · b"
+    },
+    {
+      "aliases": [],
+      "citations": [
+        {
+          "accessedAt": "2026-10-19",
+          "coverage": "root",
+          "locator": "https://corpus.quran.com/qurandictionary.jsp?q=Elm",
+          "note": "Migrated root reference; per-lexeme and per-sense verification is pending.",
+          "sourceID": "source:root-reference:علم"
+        }
+      ],
+      "consonants": [
+        "ع",
+        "ل",
+        "م"
+      ],
+      "id": "root:علم",
+      "note": "Know something. Teach it to someone. Learn it yourself. One root, three different perspectives.",
+      "review": {
+        "status": "needsReview"
+      },
+      "title": "Knowing, teaching & learning",
+      "transliteration": "ʿ · l · m"
+    },
+    {
+      "aliases": [],
+      "citations": [
+        {
+          "accessedAt": "2026-10-19",
+          "coverage": "root",
+          "locator": "https://corpus.quran.com/qurandictionary.jsp?q=qwl",
+          "note": "Migrated root reference; per-lexeme and per-sense verification is pending.",
+          "sourceID": "source:root-reference:قول"
+        }
+      ],
+      "consonants": [
+        "ق",
+        "و",
+        "ل"
+      ],
+      "id": "root:قول",
+      "note": "The middle root letter is و, but the past-tense word is قَالَ. Some roots need more than a pattern.",
+      "review": {
+        "status": "needsReview"
+      },
+      "title": "Saying & speaking",
+      "transliteration": "q · w · l"
+    },
+    {
+      "id": "root:وعد",
+      "consonants": [
+        "و",
+        "ع",
+        "د"
+      ],
+      "aliases": [],
+      "transliteration": "waʿada",
+      "title": "promise",
+      "note": "Schema fixture only; not bundled in the app.",
+      "citations": [
+        {
+          "sourceID": "source:fixture-reference:وعد",
+          "locator": "Arabic verb and conjugation",
+          "coverage": "root",
+          "accessedAt": "2026-10-19",
+          "note": "Reference for irregular class coverage; not an editorial approval."
+        }
+      ],
+      "review": {
+        "status": "needsReview"
+      }
+    },
+    {
+      "id": "root:رمي",
+      "consonants": [
+        "ر",
+        "م",
+        "ي"
+      ],
+      "aliases": [],
+      "transliteration": "ramā",
+      "title": "throw",
+      "note": "Schema fixture only; not bundled in the app.",
+      "citations": [
+        {
+          "sourceID": "source:fixture-reference:رمي",
+          "locator": "Arabic verb and conjugation",
+          "coverage": "root",
+          "accessedAt": "2026-10-19",
+          "note": "Reference for irregular class coverage; not an editorial approval."
+        }
+      ],
+      "review": {
+        "status": "needsReview"
+      }
+    },
+    {
+      "id": "root:مدد",
+      "consonants": [
+        "م",
+        "د",
+        "د"
+      ],
+      "aliases": [],
+      "transliteration": "madda",
+      "title": "extend",
+      "note": "Schema fixture only; not bundled in the app.",
+      "citations": [
+        {
+          "sourceID": "source:fixture-reference:مدد",
+          "locator": "Arabic verb and conjugation",
+          "coverage": "root",
+          "accessedAt": "2026-10-19",
+          "note": "Reference for irregular class coverage; not an editorial approval."
+        }
+      ],
+      "review": {
+        "status": "needsReview"
+      }
+    },
+    {
+      "id": "root:ءكل",
+      "consonants": [
+        "ء",
+        "ك",
+        "ل"
+      ],
+      "aliases": [
+        "أكل"
+      ],
+      "transliteration": "ʾakala",
+      "title": "eat",
+      "note": "Schema fixture only; not bundled in the app.",
+      "citations": [
+        {
+          "sourceID": "source:fixture-reference:ءكل",
+          "locator": "Arabic verb and conjugation",
+          "coverage": "root",
+          "accessedAt": "2026-10-19",
+          "note": "Reference for irregular class coverage; not an editorial approval."
+        }
+      ],
+      "review": {
+        "status": "needsReview"
+      }
+    },
+    {
+      "id": "root:وقي",
+      "consonants": [
+        "و",
+        "ق",
+        "ي"
+      ],
+      "aliases": [],
+      "transliteration": "waqā",
+      "title": "protect",
+      "note": "Schema fixture only; not bundled in the app.",
+      "citations": [
+        {
+          "sourceID": "source:fixture-reference:وقي",
+          "locator": "Arabic verb and conjugation",
+          "coverage": "root",
+          "accessedAt": "2026-10-19",
+          "note": "Reference for irregular class coverage; not an editorial approval."
+        }
+      ],
+      "review": {
+        "status": "needsReview"
+      }
+    },
+    {
+      "id": "root:حسب",
+      "consonants": [
+        "ح",
+        "س",
+        "ب"
+      ],
+      "aliases": [],
+      "transliteration": "ḥasaba",
+      "title": "count",
+      "note": "Schema fixture only; not bundled in the app.",
+      "citations": [
+        {
+          "sourceID": "source:fixture-reference:حسب",
+          "locator": "Arabic verb and conjugation",
+          "coverage": "root",
+          "accessedAt": "2026-10-19",
+          "note": "Reference for irregular class coverage; not an editorial approval."
+        }
+      ],
+      "review": {
+        "status": "needsReview"
+      }
+    }
+  ],
+  "schemaVersion": 2,
+  "senses": [
+    {
+      "citations": [],
+      "gloss": "to write",
+      "id": "sense:كتب:1:1",
+      "language": "en",
+      "lexemeID": "lexeme:كتب:1",
+      "prepositions": [],
+      "register": "unspecified",
+      "review": {
+        "status": "needsReview"
+      },
+      "revision": 1,
+      "variety": "msa"
+    },
+    {
+      "citations": [
+        {
+          "sourceID": "source:wiktionary:كاتب",
+          "locator": "Arabic / Verb / senses and conjugation",
+          "coverage": "sense",
+          "accessedAt": "2026-10-19",
+          "note": "Supports the modern sense in the seed. Does not verify the original learning sentence or its preposition."
+        }
+      ],
+      "gloss": "to correspond with",
+      "id": "sense:كتب:3:1",
+      "language": "en",
+      "lexemeID": "lexeme:كتب:3",
+      "prepositions": [],
+      "register": "unspecified",
+      "review": {
+        "status": "needsReview"
+      },
+      "revision": 1,
+      "variety": "msa"
+    },
+    {
+      "citations": [
+        {
+          "sourceID": "source:wiktionary:اكتتب",
+          "locator": "Arabic / Verb / senses and conjugation",
+          "coverage": "sense",
+          "accessedAt": "2026-10-19",
+          "note": "Supports the modern sense in the seed. Does not verify the original learning sentence or its preposition."
+        }
+      ],
+      "gloss": "to subscribe; to sign up",
+      "id": "sense:كتب:8:1",
+      "language": "en",
+      "lexemeID": "lexeme:كتب:8",
+      "prepositions": [],
+      "register": "unspecified",
+      "review": {
+        "status": "needsReview"
+      },
+      "revision": 1,
+      "variety": "msa"
+    },
+    {
+      "citations": [],
+      "gloss": "to know",
+      "id": "sense:علم:1:1",
+      "language": "en",
+      "lexemeID": "lexeme:علم:1",
+      "prepositions": [],
+      "register": "unspecified",
+      "review": {
+        "status": "needsReview"
+      },
+      "revision": 1,
+      "variety": "msa"
+    },
+    {
+      "citations": [],
+      "gloss": "to teach",
+      "id": "sense:علم:2:1",
+      "language": "en",
+      "lexemeID": "lexeme:علم:2",
+      "prepositions": [],
+      "register": "unspecified",
+      "review": {
+        "status": "needsReview"
+      },
+      "revision": 1,
+      "variety": "msa"
+    },
+    {
+      "citations": [],
+      "gloss": "to learn",
+      "id": "sense:علم:5:1",
+      "language": "en",
+      "lexemeID": "lexeme:علم:5",
+      "prepositions": [],
+      "register": "unspecified",
+      "review": {
+        "status": "needsReview"
+      },
+      "revision": 1,
+      "variety": "msa"
+    },
+    {
+      "citations": [],
+      "gloss": "to say",
+      "id": "sense:قول:1:1",
+      "language": "en",
+      "lexemeID": "lexeme:قول:1",
+      "prepositions": [],
+      "register": "unspecified",
+      "review": {
+        "status": "needsReview"
+      },
+      "revision": 1,
+      "variety": "msa"
+    },
+    {
+      "id": "sense:وعد:1:1",
+      "lexemeID": "lexeme:وعد:1",
+      "revision": 1,
+      "language": "en",
+      "gloss": "promise",
+      "variety": "msa",
+      "register": "unspecified",
+      "prepositions": [],
+      "citations": [],
+      "review": {
+        "status": "needsReview"
+      }
+    },
+    {
+      "id": "sense:رمي:1:1",
+      "lexemeID": "lexeme:رمي:1",
+      "revision": 1,
+      "language": "en",
+      "gloss": "throw",
+      "variety": "msa",
+      "register": "unspecified",
+      "prepositions": [],
+      "citations": [],
+      "review": {
+        "status": "needsReview"
+      }
+    },
+    {
+      "id": "sense:مدد:1:1",
+      "lexemeID": "lexeme:مدد:1",
+      "revision": 1,
+      "language": "en",
+      "gloss": "extend",
+      "variety": "msa",
+      "register": "unspecified",
+      "prepositions": [],
+      "citations": [],
+      "review": {
+        "status": "needsReview"
+      }
+    },
+    {
+      "id": "sense:ءكل:1:1",
+      "lexemeID": "lexeme:ءكل:1",
+      "revision": 1,
+      "language": "en",
+      "gloss": "eat",
+      "variety": "msa",
+      "register": "unspecified",
+      "prepositions": [],
+      "citations": [],
+      "review": {
+        "status": "needsReview"
+      }
+    },
+    {
+      "id": "sense:وقي:1:1",
+      "lexemeID": "lexeme:وقي:1",
+      "revision": 1,
+      "language": "en",
+      "gloss": "protect",
+      "variety": "msa",
+      "register": "unspecified",
+      "prepositions": [],
+      "citations": [],
+      "review": {
+        "status": "needsReview"
+      }
+    },
+    {
+      "id": "sense:حسب:1:1",
+      "lexemeID": "lexeme:حسب:1",
+      "revision": 1,
+      "language": "en",
+      "gloss": "count",
+      "variety": "msa",
+      "register": "unspecified",
+      "prepositions": [],
+      "citations": [],
+      "review": {
+        "status": "needsReview"
+      }
+    },
+    {
+      "id": "sense:حسب:think:1",
+      "lexemeID": "lexeme:حسب:1:think",
+      "revision": 1,
+      "language": "en",
+      "gloss": "think",
+      "variety": "msa",
+      "register": "unspecified",
+      "prepositions": [],
+      "citations": [],
+      "review": {
+        "status": "needsReview"
+      }
+    },
+    {
+      "id": "sense:حسب:think:2",
+      "lexemeID": "lexeme:حسب:1:think",
+      "revision": 1,
+      "language": "en",
+      "gloss": "suppose",
+      "variety": "msa",
+      "register": "unspecified",
+      "prepositions": [],
+      "citations": [],
+      "review": {
+        "status": "needsReview"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "source:original-seed",
+      "note": "Original project draft; no redistribution license assigned. Arabic editorial review pending.",
+      "reuseStatus": "projectOriginal",
+      "title": "Awzaan original seed content",
+      "url": "urn:juthoor:original-seed"
+    },
+    {
+      "id": "source:root-reference:كتب",
+      "note": "Link only. Evidence of root usage; not a license to redistribute the dataset or evidence for every modern sense.",
+      "reuseStatus": "referenceOnly",
+      "title": "Quranic Arabic Corpus root reference: كتب",
+      "url": "https://corpus.quran.com/qurandictionary.jsp?q=ktb"
+    },
+    {
+      "id": "source:root-reference:علم",
+      "note": "Link only. Evidence of root usage; not a license to redistribute the dataset or evidence for every modern sense.",
+      "reuseStatus": "referenceOnly",
+      "title": "Quranic Arabic Corpus root reference: علم",
+      "url": "https://corpus.quran.com/qurandictionary.jsp?q=Elm"
+    },
+    {
+      "id": "source:root-reference:قول",
+      "note": "Link only. Evidence of root usage; not a license to redistribute the dataset or evidence for every modern sense.",
+      "reuseStatus": "referenceOnly",
+      "title": "Quranic Arabic Corpus root reference: قول",
+      "url": "https://corpus.quran.com/qurandictionary.jsp?q=qwl"
+    },
+    {
+      "id": "source:wiktionary:كاتب",
+      "title": "Wiktionary contributors — كاتب Arabic verb",
+      "url": "https://en.wiktionary.org/w/index.php?title=كاتب&oldid=92999325",
+      "licenseIdentifier": "CC-BY-SA-4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "reuseStatus": "referenceOnly",
+      "attribution": "Wiktionary contributors, كاتب, revision 92999325",
+      "snapshot": "92999325",
+      "note": "Reference link for the existing original seed wording, not a bulk dictionary import. Editorial approval remains pending."
+    },
+    {
+      "id": "source:wiktionary:اكتتب",
+      "title": "Wiktionary contributors — اكتتب Arabic verb",
+      "url": "https://en.wiktionary.org/w/index.php?title=اكتتب&oldid=93321679",
+      "licenseIdentifier": "CC-BY-SA-4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "reuseStatus": "referenceOnly",
+      "attribution": "Wiktionary contributors, اكتتب, revision 93321679",
+      "snapshot": "93321679",
+      "note": "Reference link for the existing original seed wording, not a bulk dictionary import. Editorial approval remains pending."
+    },
+    {
+      "id": "source:fixture-reference:وعد",
+      "title": "Wiktionary reference for model fixture وعد",
+      "url": "https://en.wiktionary.org/wiki/%D9%88%D8%B9%D8%AF",
+      "reuseStatus": "referenceOnly",
+      "note": "Unreviewed fixture of basic lexical facts, not a production dictionary import."
+    },
+    {
+      "id": "source:fixture-reference:رمي",
+      "title": "Wiktionary reference for model fixture رمي",
+      "url": "https://en.wiktionary.org/wiki/%D8%B1%D9%85%D9%89",
+      "reuseStatus": "referenceOnly",
+      "note": "Unreviewed fixture of basic lexical facts, not a production dictionary import."
+    },
+    {
+      "id": "source:fixture-reference:مدد",
+      "title": "Wiktionary reference for model fixture مدد",
+      "url": "https://en.wiktionary.org/wiki/%D9%85%D8%AF",
+      "reuseStatus": "referenceOnly",
+      "note": "Unreviewed fixture of basic lexical facts, not a production dictionary import."
+    },
+    {
+      "id": "source:fixture-reference:ءكل",
+      "title": "Wiktionary reference for model fixture ءكل",
+      "url": "https://en.wiktionary.org/wiki/%D8%A3%D9%83%D9%84",
+      "reuseStatus": "referenceOnly",
+      "note": "Unreviewed fixture of basic lexical facts, not a production dictionary import."
+    },
+    {
+      "id": "source:fixture-reference:وقي",
+      "title": "Wiktionary reference for model fixture وقي",
+      "url": "https://en.wiktionary.org/wiki/%D9%88%D9%82%D9%89",
+      "reuseStatus": "referenceOnly",
+      "note": "Unreviewed fixture of basic lexical facts, not a production dictionary import."
+    },
+    {
+      "id": "source:fixture-reference:حسب",
+      "title": "Wiktionary reference for model fixture حسب",
+      "url": "https://en.wiktionary.org/wiki/%D8%AD%D8%B3%D8%A8",
+      "reuseStatus": "referenceOnly",
+      "note": "Unreviewed fixture of basic lexical facts, not a production dictionary import."
+    },
+    {
+      "id": "source:synthetic-test",
+      "title": "Synthetic evidence scope for importer tests",
+      "url": "urn:juthoor:synthetic-test",
+      "reuseStatus": "projectOriginal",
+      "note": "Not a real dictionary and not a linguistic assertion."
+    }
+  ]
+}

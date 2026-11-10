@@ -1,0 +1,556 @@
+{
+  "datasetVersion": "wiktionary-pilot-0.1.0",
+  "queue": [
+    {
+      "entry": "akl-I",
+      "raw": "{{lb|ar|transferred sense}}:",
+      "reason": "Nested sense group requires editorial handling",
+      "sourceURL": "https://en.wiktionary.org/w/index.php?title=%D8%A3%D9%83%D9%84&oldid=92969028",
+      "status": "deferredSense"
+    },
+    {
+      "entry": "mdd-I",
+      "reason": "No single explicit vocalized lemma; template expansion or editorial review required",
+      "sourceURL": "https://en.wiktionary.org/w/index.php?title=%D9%85%D8%AF&oldid=91167330",
+      "status": "deferred"
+    },
+    {
+      "entry": "wqy-I",
+      "reason": "No single explicit vocalized lemma; template expansion or editorial review required",
+      "sourceURL": "https://en.wiktionary.org/w/index.php?title=%D9%88%D9%82%D9%89&oldid=93333344",
+      "status": "deferred"
+    },
+    {
+      "entry": "hsb-I",
+      "reason": "No single explicit vocalized lemma; template expansion or editorial review required",
+      "sourceURL": "https://en.wiktionary.org/w/index.php?title=%D8%AD%D8%B3%D8%A8&oldid=93009232",
+      "status": "deferred"
+    }
+  ],
+  "records": [
+    {
+      "checksNeeded": [
+        "Arabic variety and register",
+        "meaning and sense boundaries",
+        "lemma and local transliteration",
+        "usage labels and prepositions",
+        "learning example not yet authored"
+      ],
+      "entry": "ktb-I",
+      "form": 1,
+      "gloss": "to mark (symbols, shapes, graphs, glyphs, letters, and the like) on a surface, to write, to inscribe",
+      "id": "sense:wiktionary:ktb-I:7a1bab5461a3710d",
+      "lemma": "كَتَبَ",
+      "rawDefinition": "to [[mark]] (symbols, shapes, graphs, glyphs, letters, and the like) on a [[surface]], to [[write]], to [[inscribe]]",
+      "reviewStatus": "needsReview",
+      "root": "كتب",
+      "sourceURL": "https://en.wiktionary.org/w/index.php?title=%D9%83%D8%AA%D8%A8&oldid=92727926",
+      "upstreamArgumentFrames": [],
+      "upstreamHeadword": "{{ar-verb|I/a~u.pass.vn:كِتَابَة,كَتْب,كِتَاب}} {{tlb|ar|transitive}}",
+      "upstreamLabels": [
+        "transitive"
+      ],
+      "upstreamVerbSpec": "I/a~u.pass.vn:كِتَابَة,كَتْب,كِتَاب"
+    },
+    {
+      "checksNeeded": [
+        "Arabic variety and register",
+        "meaning and sense boundaries",
+        "lemma and local transliteration",
+        "usage labels and prepositions",
+        "learning example not yet authored"
+      ],
+      "entry": "ktb-I",
+      "form": 1,
+      "gloss": "to produce or generate by writing",
+      "id": "sense:wiktionary:ktb-I:075edce38638540a",
+      "lemma": "كَتَبَ",
+      "rawDefinition": "to [[produce]] or [[generate]] by [[writing]]",
+      "reviewStatus": "needsReview",
+      "root": "كتب",
+      "sourceURL": "https://en.wiktionary.org/w/index.php?title=%D9%83%D8%AA%D8%A8&oldid=92727926",
+      "upstreamArgumentFrames": [],
+      "upstreamHeadword": "{{ar-verb|I/a~u.pass.vn:كِتَابَة,كَتْب,كِتَاب}} {{tlb|ar|transitive}}",
+      "upstreamLabels": [
+        "transitive"
+      ],
+      "upstreamVerbSpec": "I/a~u.pass.vn:كِتَابَة,كَتْب,كِتَاب"
+    },
+    {
+      "checksNeeded": [
+        "Arabic variety and register",
+        "meaning and sense boundaries",
+        "lemma and local transliteration",
+        "usage labels and prepositions",
+        "learning example not yet authored"
+      ],
+      "entry": "ktb-I",
+      "form": 1,
+      "gloss": "to put down in writing, to write down; to record; to register; to track",
+      "id": "sense:wiktionary:ktb-I:9176fbfe25678ff5",
+      "lemma": "كَتَبَ",
+      "rawDefinition": "to [[put down]] in [[writing]], to [[write down]]; to [[record]]; to [[register]]; to [[track]]",
+      "reviewStatus": "needsReview",
+      "root": "كتب",
+      "sourceURL": "https://en.wiktionary.org/w/index.php?title=%D9%83%D8%AA%D8%A8&oldid=92727926",
+      "upstreamArgumentFrames": [],
+      "upstreamHeadword": "{{ar-verb|I/a~u.pass.vn:كِتَابَة,كَتْب,كِتَاب}} {{tlb|ar|transitive}}",
+      "upstreamLabels": [
+        "transitive"
+      ],
+      "upstreamVerbSpec": "I/a~u.pass.vn:كِتَابَة,كَتْب,كِتَاب"
+    },
+    {
+      "checksNeeded": [
+        "Arabic variety and register",
+        "meaning and sense boundaries",
+        "lemma and local transliteration",
+        "usage labels and prepositions",
+        "learning example not yet authored"
+      ],
+      "entry": "ktb-III",
+      "form": 3,
+      "gloss": "to keep up a correspondence, to correspond with",
+      "id": "sense:wiktionary:ktb-III:65cfde016b070f67",
+      "lemma": "كَاتَبَ",
+      "rawDefinition": "to keep up a [[correspondence]], to [[correspond]] with",
+      "reviewStatus": "needsReview",
+      "root": "كتب",
+      "sourceURL": "https://en.wiktionary.org/w/index.php?title=%D9%83%D8%A7%D8%AA%D8%A8&oldid=92999325",
+      "upstreamArgumentFrames": [],
+      "upstreamHeadword": "{{ar-verb|III.pass.vn:+}}",
+      "upstreamLabels": [],
+      "upstreamVerbSpec": "III.pass.vn:+"
+    },
+    {
+      "checksNeeded": [
+        "Arabic variety and register",
+        "meaning and sense boundaries",
+        "lemma and local transliteration",
+        "usage labels and prepositions",
+        "learning example not yet authored"
+      ],
+      "entry": "ktb-VIII",
+      "form": 8,
+      "gloss": "to write something",
+      "id": "sense:wiktionary:ktb-VIII:5cbbadaac3d503bc",
+      "lemma": "اِكْتَتَبَ",
+      "rawDefinition": "to [[write]] something",
+      "reviewStatus": "needsReview",
+      "root": "كتب",
+      "sourceURL": "https://en.wiktionary.org/w/index.php?title=%D8%A7%D9%83%D8%AA%D8%AA%D8%A8&oldid=93321679",
+      "upstreamArgumentFrames": [],
+      "upstreamHeadword": "{{ar-verb|VIII.pass}} ''(reflexive, passive)''",
+      "upstreamLabels": [],
+      "upstreamVerbSpec": "VIII.pass"
+    },
+    {
+      "checksNeeded": [
+        "Arabic variety and register",
+        "meaning and sense boundaries",
+        "lemma and local transliteration",
+        "usage labels and prepositions",
+        "learning example not yet authored"
+      ],
+      "entry": "ktb-VIII",
+      "form": 8,
+      "gloss": "to copy something, to make a copy",
+      "id": "sense:wiktionary:ktb-VIII:70e4eff533b05d9f",
+      "lemma": "اِكْتَتَبَ",
+      "rawDefinition": "to [[copy]] something, to make a copy",
+      "reviewStatus": "needsReview",
+      "root": "كتب",
+      "sourceURL": "https://en.wiktionary.org/w/index.php?title=%D8%A7%D9%83%D8%AA%D8%AA%D8%A8&oldid=93321679",
+      "upstreamArgumentFrames": [],
+      "upstreamHeadword": "{{ar-verb|VIII.pass}} ''(reflexive, passive)''",
+      "upstreamLabels": [],
+      "upstreamVerbSpec": "VIII.pass"
+    },
+    {
+      "checksNeeded": [
+        "Arabic variety and register",
+        "meaning and sense boundaries",
+        "lemma and local transliteration",
+        "usage labels and prepositions",
+        "learning example not yet authored"
+      ],
+      "entry": "ktb-VIII",
+      "form": 8,
+      "gloss": "to enter one’s name",
+      "id": "sense:wiktionary:ktb-VIII:4cc15688ffd4d3fa",
+      "lemma": "اِكْتَتَبَ",
+      "rawDefinition": "to enter one’s name",
+      "reviewStatus": "needsReview",
+      "root": "كتب",
+      "sourceURL": "https://en.wiktionary.org/w/index.php?title=%D8%A7%D9%83%D8%AA%D8%AA%D8%A8&oldid=93321679",
+      "upstreamArgumentFrames": [],
+      "upstreamHeadword": "{{ar-verb|VIII.pass}} ''(reflexive, passive)''",
+      "upstreamLabels": [],
+      "upstreamVerbSpec": "VIII.pass"
+    },
+    {
+      "checksNeeded": [
+        "Arabic variety and register",
+        "meaning and sense boundaries",
+        "lemma and local transliteration",
+        "usage labels and prepositions",
+        "learning example not yet authored"
+      ],
+      "entry": "ktb-VIII",
+      "form": 8,
+      "gloss": "to subscribe",
+      "id": "sense:wiktionary:ktb-VIII:a9af12cd52ab0cba",
+      "lemma": "اِكْتَتَبَ",
+      "rawDefinition": "to [[subscribe]]",
+      "reviewStatus": "needsReview",
+      "root": "كتب",
+      "sourceURL": "https://en.wiktionary.org/w/index.php?title=%D8%A7%D9%83%D8%AA%D8%AA%D8%A8&oldid=93321679",
+      "upstreamArgumentFrames": [],
+      "upstreamHeadword": "{{ar-verb|VIII.pass}} ''(reflexive, passive)''",
+      "upstreamLabels": [],
+      "upstreamVerbSpec": "VIII.pass"
+    },
+    {
+      "checksNeeded": [
+        "Arabic variety and register",
+        "meaning and sense boundaries",
+        "lemma and local transliteration",
+        "usage labels and prepositions",
+        "learning example not yet authored"
+      ],
+      "entry": "ktb-VIII",
+      "form": 8,
+      "gloss": "to contribute (money)",
+      "id": "sense:wiktionary:ktb-VIII:1f19fd3f88e6368b",
+      "lemma": "اِكْتَتَبَ",
+      "rawDefinition": "to [[contribute]] (money)",
+      "reviewStatus": "needsReview",
+      "root": "كتب",
+      "sourceURL": "https://en.wiktionary.org/w/index.php?title=%D8%A7%D9%83%D8%AA%D8%AA%D8%A8&oldid=93321679",
+      "upstreamArgumentFrames": [],
+      "upstreamHeadword": "{{ar-verb|VIII.pass}} ''(reflexive, passive)''",
+      "upstreamLabels": [],
+      "upstreamVerbSpec": "VIII.pass"
+    },
+    {
+      "checksNeeded": [
+        "Arabic variety and register",
+        "meaning and sense boundaries",
+        "lemma and local transliteration",
+        "usage labels and prepositions",
+        "learning example not yet authored"
+      ],
+      "entry": "ktb-VIII",
+      "form": 8,
+      "gloss": "to be entered, recorded, registered",
+      "id": "sense:wiktionary:ktb-VIII:8c4663b701c77741",
+      "lemma": "اِكْتَتَبَ",
+      "rawDefinition": "to be entered, recorded, registered",
+      "reviewStatus": "needsReview",
+      "root": "كتب",
+      "sourceURL": "https://en.wiktionary.org/w/index.php?title=%D8%A7%D9%83%D8%AA%D8%AA%D8%A8&oldid=93321679",
+      "upstreamArgumentFrames": [],
+      "upstreamHeadword": "{{ar-verb|VIII.pass}} ''(reflexive, passive)''",
+      "upstreamLabels": [],
+      "upstreamVerbSpec": "VIII.pass"
+    },
+    {
+      "checksNeeded": [
+        "Arabic variety and register",
+        "meaning and sense boundaries",
+        "lemma and local transliteration",
+        "usage labels and prepositions",
+        "learning example not yet authored"
+      ],
+      "entry": "alm-I",
+      "form": 1,
+      "gloss": "to know, to have knowledge, to be cognizant, to be aware",
+      "id": "sense:wiktionary:alm-I:83859cb1adb9cccd",
+      "lemma": "عَلِمَ",
+      "rawDefinition": "{{lb|ar|transitive}} to [[know]], to have [[knowledge]], to be [[cognizant]], to be [[aware]]",
+      "reviewStatus": "needsReview",
+      "root": "علم",
+      "sourceURL": "https://en.wiktionary.org/w/index.php?title=%D8%B9%D9%84%D9%85&oldid=93508856",
+      "upstreamArgumentFrames": [],
+      "upstreamHeadword": "{{ar-verb|I/i~a.vn:عِلْم.ap:+}}",
+      "upstreamLabels": [
+        "transitive"
+      ],
+      "upstreamVerbSpec": "I/i~a.vn:عِلْم.ap:+"
+    },
+    {
+      "checksNeeded": [
+        "Arabic variety and register",
+        "meaning and sense boundaries",
+        "lemma and local transliteration",
+        "usage labels and prepositions",
+        "learning example not yet authored"
+      ],
+      "entry": "alm-I",
+      "form": 1,
+      "gloss": "to be informed, to be familiar, to be acquainted",
+      "id": "sense:wiktionary:alm-I:7195f2a27e79c9f7",
+      "lemma": "عَلِمَ",
+      "rawDefinition": "to be informed, to be familiar, to be acquainted",
+      "reviewStatus": "needsReview",
+      "root": "علم",
+      "sourceURL": "https://en.wiktionary.org/w/index.php?title=%D8%B9%D9%84%D9%85&oldid=93508856",
+      "upstreamArgumentFrames": [],
+      "upstreamHeadword": "{{ar-verb|I/i~a.vn:عِلْم.ap:+}}",
+      "upstreamLabels": [],
+      "upstreamVerbSpec": "I/i~a.vn:عِلْم.ap:+"
+    },
+    {
+      "checksNeeded": [
+        "Arabic variety and register",
+        "meaning and sense boundaries",
+        "lemma and local transliteration",
+        "usage labels and prepositions",
+        "learning example not yet authored"
+      ],
+      "entry": "alm-I",
+      "form": 1,
+      "gloss": "to perceive, to discern, to find out, to learn",
+      "id": "sense:wiktionary:alm-I:58aff59a36d96033",
+      "lemma": "عَلِمَ",
+      "rawDefinition": "to [[perceive]], to [[discern]], to find out, to [[learn]]",
+      "reviewStatus": "needsReview",
+      "root": "علم",
+      "sourceURL": "https://en.wiktionary.org/w/index.php?title=%D8%B9%D9%84%D9%85&oldid=93508856",
+      "upstreamArgumentFrames": [],
+      "upstreamHeadword": "{{ar-verb|I/i~a.vn:عِلْم.ap:+}}",
+      "upstreamLabels": [],
+      "upstreamVerbSpec": "I/i~a.vn:عِلْم.ap:+"
+    },
+    {
+      "checksNeeded": [
+        "Arabic variety and register",
+        "meaning and sense boundaries",
+        "lemma and local transliteration",
+        "usage labels and prepositions",
+        "learning example not yet authored"
+      ],
+      "entry": "qwl-I",
+      "form": 1,
+      "gloss": "to say",
+      "id": "sense:wiktionary:qwl-I:1967113c2dde405d",
+      "lemma": "قَالَ",
+      "rawDefinition": "to [[say]]",
+      "reviewStatus": "needsReview",
+      "root": "قول",
+      "sourceURL": "https://en.wiktionary.org/w/index.php?title=%D9%82%D8%A7%D9%84&oldid=93448276",
+      "upstreamArgumentFrames": [],
+      "upstreamHeadword": "{{ar-verb|I/a~u.pass.vn:قَوْل,مَقَال,مَقَالَة}}",
+      "upstreamLabels": [],
+      "upstreamVerbSpec": "I/a~u.pass.vn:قَوْل,مَقَال,مَقَالَة"
+    },
+    {
+      "checksNeeded": [
+        "Arabic variety and register",
+        "meaning and sense boundaries",
+        "lemma and local transliteration",
+        "usage labels and prepositions",
+        "learning example not yet authored"
+      ],
+      "entry": "qwl-I",
+      "form": 1,
+      "gloss": "to call (by name)",
+      "id": "sense:wiktionary:qwl-I:4cf22fb7bc8746dd",
+      "lemma": "قَالَ",
+      "rawDefinition": "to [[call]] (by name)",
+      "reviewStatus": "needsReview",
+      "root": "قول",
+      "sourceURL": "https://en.wiktionary.org/w/index.php?title=%D9%82%D8%A7%D9%84&oldid=93448276",
+      "upstreamArgumentFrames": [],
+      "upstreamHeadword": "{{ar-verb|I/a~u.pass.vn:قَوْل,مَقَال,مَقَالَة}}",
+      "upstreamLabels": [],
+      "upstreamVerbSpec": "I/a~u.pass.vn:قَوْل,مَقَال,مَقَالَة"
+    },
+    {
+      "checksNeeded": [
+        "Arabic variety and register",
+        "meaning and sense boundaries",
+        "lemma and local transliteration",
+        "usage labels and prepositions",
+        "learning example not yet authored"
+      ],
+      "entry": "qwl-I",
+      "form": 1,
+      "gloss": "to tell",
+      "id": "sense:wiktionary:qwl-I:fd2d86993368c8cb",
+      "lemma": "قَالَ",
+      "rawDefinition": "to [[tell]]",
+      "reviewStatus": "needsReview",
+      "root": "قول",
+      "sourceURL": "https://en.wiktionary.org/w/index.php?title=%D9%82%D8%A7%D9%84&oldid=93448276",
+      "upstreamArgumentFrames": [],
+      "upstreamHeadword": "{{ar-verb|I/a~u.pass.vn:قَوْل,مَقَال,مَقَالَة}}",
+      "upstreamLabels": [],
+      "upstreamVerbSpec": "I/a~u.pass.vn:قَوْل,مَقَال,مَقَالَة"
+    },
+    {
+      "checksNeeded": [
+        "Arabic variety and register",
+        "meaning and sense boundaries",
+        "lemma and local transliteration",
+        "usage labels and prepositions",
+        "learning example not yet authored"
+      ],
+      "entry": "qwl-I",
+      "form": 1,
+      "gloss": "to advocate, to propound, to root, to stand up for, to support",
+      "id": "sense:wiktionary:qwl-I:c4f2134495d9a182",
+      "lemma": "قَالَ",
+      "rawDefinition": "to [[advocate]], to [[propound]], to [[root]], to [[stand up]] for, to [[support]] {{+obj|ar|:بِ}}",
+      "reviewStatus": "needsReview",
+      "root": "قول",
+      "sourceURL": "https://en.wiktionary.org/w/index.php?title=%D9%82%D8%A7%D9%84&oldid=93448276",
+      "upstreamArgumentFrames": [
+        ":بِ"
+      ],
+      "upstreamHeadword": "{{ar-verb|I/a~u.pass.vn:قَوْل,مَقَال,مَقَالَة}}",
+      "upstreamLabels": [],
+      "upstreamVerbSpec": "I/a~u.pass.vn:قَوْل,مَقَال,مَقَالَة"
+    },
+    {
+      "checksNeeded": [
+        "Arabic variety and register",
+        "meaning and sense boundaries",
+        "lemma and local transliteration",
+        "usage labels and prepositions",
+        "learning example not yet authored"
+      ],
+      "entry": "wad-I",
+      "form": 1,
+      "gloss": "to promise (construed doubly transitive or someone بِ something)",
+      "id": "sense:wiktionary:wad-I:1b39da7d50794307",
+      "lemma": "وَعَدَ",
+      "rawDefinition": "{{lb|ar|ditransitive}} to [[promise]] {{qualifier|construed doubly transitive or someone {{m|ar|بِ}} something}}",
+      "reviewStatus": "needsReview",
+      "root": "وعد",
+      "sourceURL": "https://en.wiktionary.org/w/index.php?title=%D9%88%D8%B9%D8%AF&oldid=92981855",
+      "upstreamArgumentFrames": [],
+      "upstreamHeadword": "{{ar-verb|I/a~i.pass.vn:وَعْد,عِدَة,مَوْعِد,مَوْعِدَة}}",
+      "upstreamLabels": [
+        "ditransitive"
+      ],
+      "upstreamVerbSpec": "I/a~i.pass.vn:وَعْد,عِدَة,مَوْعِد,مَوْعِدَة"
+    },
+    {
+      "checksNeeded": [
+        "Arabic variety and register",
+        "meaning and sense boundaries",
+        "lemma and local transliteration",
+        "usage labels and prepositions",
+        "learning example not yet authored"
+      ],
+      "entry": "rmy-I",
+      "form": 1,
+      "gloss": "to throw, to toss",
+      "id": "sense:wiktionary:rmy-I:1b7648ebf2d8a8b7",
+      "lemma": "رَمَى",
+      "rawDefinition": "to [[throw]], to [[toss]] {{+obj|ar|acc<at whom> + :بِ<with what>}}",
+      "reviewStatus": "needsReview",
+      "root": "رمي",
+      "sourceURL": "https://en.wiktionary.org/w/index.php?title=%D8%B1%D9%85%D9%89&oldid=93326111",
+      "upstreamArgumentFrames": [
+        "acc<at whom> + :بِ<with what>"
+      ],
+      "upstreamHeadword": "{{ar-verb|I.pass.vn:رَمْي,رِمَايَة}}",
+      "upstreamLabels": [],
+      "upstreamVerbSpec": "I.pass.vn:رَمْي,رِمَايَة"
+    },
+    {
+      "checksNeeded": [
+        "Arabic variety and register",
+        "meaning and sense boundaries",
+        "lemma and local transliteration",
+        "usage labels and prepositions",
+        "learning example not yet authored"
+      ],
+      "entry": "rmy-I",
+      "form": 1,
+      "gloss": "to throw away, to throw out, to discard",
+      "id": "sense:wiktionary:rmy-I:b15abb6a77c1e042",
+      "lemma": "رَمَى",
+      "rawDefinition": "to [[throw away]], to [[throw out]], to [[discard]]",
+      "reviewStatus": "needsReview",
+      "root": "رمي",
+      "sourceURL": "https://en.wiktionary.org/w/index.php?title=%D8%B1%D9%85%D9%89&oldid=93326111",
+      "upstreamArgumentFrames": [],
+      "upstreamHeadword": "{{ar-verb|I.pass.vn:رَمْي,رِمَايَة}}",
+      "upstreamLabels": [],
+      "upstreamVerbSpec": "I.pass.vn:رَمْي,رِمَايَة"
+    },
+    {
+      "checksNeeded": [
+        "Arabic variety and register",
+        "meaning and sense boundaries",
+        "lemma and local transliteration",
+        "usage labels and prepositions",
+        "learning example not yet authored"
+      ],
+      "entry": "rmy-I",
+      "form": 1,
+      "gloss": "to shoot",
+      "id": "sense:wiktionary:rmy-I:9321da647e11969b",
+      "lemma": "رَمَى",
+      "rawDefinition": "to [[shoot]] {{+obj|ar|acc<at whom> + :بِ<with what>}}",
+      "reviewStatus": "needsReview",
+      "root": "رمي",
+      "sourceURL": "https://en.wiktionary.org/w/index.php?title=%D8%B1%D9%85%D9%89&oldid=93326111",
+      "upstreamArgumentFrames": [
+        "acc<at whom> + :بِ<with what>"
+      ],
+      "upstreamHeadword": "{{ar-verb|I.pass.vn:رَمْي,رِمَايَة}}",
+      "upstreamLabels": [],
+      "upstreamVerbSpec": "I.pass.vn:رَمْي,رِمَايَة"
+    },
+    {
+      "checksNeeded": [
+        "Arabic variety and register",
+        "meaning and sense boundaries",
+        "lemma and local transliteration",
+        "usage labels and prepositions",
+        "learning example not yet authored"
+      ],
+      "entry": "rmy-I",
+      "form": 1,
+      "gloss": "to baselessly accuse, to defame",
+      "id": "sense:wiktionary:rmy-I:f86fd64fa2ae0b3c",
+      "lemma": "رَمَى",
+      "rawDefinition": "to baselessly [[accuse]], to [[defame]]",
+      "reviewStatus": "needsReview",
+      "root": "رمي",
+      "sourceURL": "https://en.wiktionary.org/w/index.php?title=%D8%B1%D9%85%D9%89&oldid=93326111",
+      "upstreamArgumentFrames": [],
+      "upstreamHeadword": "{{ar-verb|I.pass.vn:رَمْي,رِمَايَة}}",
+      "upstreamLabels": [],
+      "upstreamVerbSpec": "I.pass.vn:رَمْي,رِمَايَة"
+    },
+    {
+      "checksNeeded": [
+        "Arabic variety and register",
+        "meaning and sense boundaries",
+        "lemma and local transliteration",
+        "usage labels and prepositions",
+        "learning example not yet authored"
+      ],
+      "entry": "akl-I",
+      "form": 1,
+      "gloss": "to eat; to consume (food)",
+      "id": "sense:wiktionary:akl-I:7c1277edf47afe3f",
+      "lemma": "أَكَلَ",
+      "rawDefinition": "to [[eat]]; to [[consume]] (food)",
+      "reviewStatus": "needsReview",
+      "root": "ءكل",
+      "sourceURL": "https://en.wiktionary.org/w/index.php?title=%D8%A3%D9%83%D9%84&oldid=92969028",
+      "upstreamArgumentFrames": [],
+      "upstreamHeadword": "{{ar-verb|I/a~u.vn:أَكْل,مَأْكَل}} {{tlb|ar|transitive}}",
+      "upstreamLabels": [
+        "transitive"
+      ],
+      "upstreamVerbSpec": "I/a~u.vn:أَكْل,مَأْكَل"
+    }
+  ]
+}

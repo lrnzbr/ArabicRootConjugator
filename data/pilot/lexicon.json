@@ -1,0 +1,2128 @@
+{
+  "datasetVersion": "wiktionary-pilot-0.1.0",
+  "examples": [],
+  "formAvailability": [
+    {
+      "citations": [],
+      "formNumber": 1,
+      "note": "Dictionary evidence has not received Arabic editorial review; omitted forms are not declared impossible.",
+      "review": {
+        "status": "needsReview"
+      },
+      "rootID": "root:كتب",
+      "status": "unknown"
+    },
+    {
+      "citations": [],
+      "formNumber": 2,
+      "note": "Dictionary evidence has not received Arabic editorial review; omitted forms are not declared impossible.",
+      "review": {
+        "status": "needsReview"
+      },
+      "rootID": "root:كتب",
+      "status": "unknown"
+    },
+    {
+      "citations": [],
+      "formNumber": 3,
+      "note": "Dictionary evidence has not received Arabic editorial review; omitted forms are not declared impossible.",
+      "review": {
+        "status": "needsReview"
+      },
+      "rootID": "root:كتب",
+      "status": "unknown"
+    },
+    {
+      "citations": [],
+      "formNumber": 4,
+      "note": "Dictionary evidence has not received Arabic editorial review; omitted forms are not declared impossible.",
+      "review": {
+        "status": "needsReview"
+      },
+      "rootID": "root:كتب",
+      "status": "unknown"
+    },
+    {
+      "citations": [],
+      "formNumber": 5,
+      "note": "Dictionary evidence has not received Arabic editorial review; omitted forms are not declared impossible.",
+      "review": {
+        "status": "needsReview"
+      },
+      "rootID": "root:كتب",
+      "status": "unknown"
+    },
+    {
+      "citations": [],
+      "formNumber": 6,
+      "note": "Dictionary evidence has not received Arabic editorial review; omitted forms are not declared impossible.",
+      "review": {
+        "status": "needsReview"
+      },
+      "rootID": "root:كتب",
+      "status": "unknown"
+    },
+    {
+      "citations": [],
+      "formNumber": 7,
+      "note": "Dictionary evidence has not received Arabic editorial review; omitted forms are not declared impossible.",
+      "review": {
+        "status": "needsReview"
+      },
+      "rootID": "root:كتب",
+      "status": "unknown"
+    },
+    {
+      "citations": [],
+      "formNumber": 8,
+      "note": "Dictionary evidence has not received Arabic editorial review; omitted forms are not declared impossible.",
+      "review": {
+        "status": "needsReview"
+      },
+      "rootID": "root:كتب",
+      "status": "unknown"
+    },
+    {
+      "citations": [],
+      "formNumber": 9,
+      "note": "Dictionary evidence has not received Arabic editorial review; omitted forms are not declared impossible.",
+      "review": {
+        "status": "needsReview"
+      },
+      "rootID": "root:كتب",
+      "status": "unknown"
+    },
+    {
+      "citations": [],
+      "formNumber": 10,
+      "note": "Dictionary evidence has not received Arabic editorial review; omitted forms are not declared impossible.",
+      "review": {
+        "status": "needsReview"
+      },
+      "rootID": "root:كتب",
+      "status": "unknown"
+    },
+    {
+      "citations": [],
+      "formNumber": 1,
+      "note": "Dictionary evidence has not received Arabic editorial review; omitted forms are not declared impossible.",
+      "review": {
+        "status": "needsReview"
+      },
+      "rootID": "root:علم",
+      "status": "unknown"
+    },
+    {
+      "citations": [],
+      "formNumber": 2,
+      "note": "Dictionary evidence has not received Arabic editorial review; omitted forms are not declared impossible.",
+      "review": {
+        "status": "needsReview"
+      },
+      "rootID": "root:علم",
+      "status": "unknown"
+    },
+    {
+      "citations": [],
+      "formNumber": 3,
+      "note": "Dictionary evidence has not received Arabic editorial review; omitted forms are not declared impossible.",
+      "review": {
+        "status": "needsReview"
+      },
+      "rootID": "root:علم",
+      "status": "unknown"
+    },
+    {
+      "citations": [],
+      "formNumber": 4,
+      "note": "Dictionary evidence has not received Arabic editorial review; omitted forms are not declared impossible.",
+      "review": {
+        "status": "needsReview"
+      },
+      "rootID": "root:علم",
+      "status": "unknown"
+    },
+    {
+      "citations": [],
+      "formNumber": 5,
+      "note": "Dictionary evidence has not received Arabic editorial review; omitted forms are not declared impossible.",
+      "review": {
+        "status": "needsReview"
+      },
+      "rootID": "root:علم",
+      "status": "unknown"
+    },
+    {
+      "citations": [],
+      "formNumber": 6,
+      "note": "Dictionary evidence has not received Arabic editorial review; omitted forms are not declared impossible.",
+      "review": {
+        "status": "needsReview"
+      },
+      "rootID": "root:علم",
+      "status": "unknown"
+    },
+    {
+      "citations": [],
+      "formNumber": 7,
+      "note": "Dictionary evidence has not received Arabic editorial review; omitted forms are not declared impossible.",
+      "review": {
+        "status": "needsReview"
+      },
+      "rootID": "root:علم",
+      "status": "unknown"
+    },
+    {
+      "citations": [],
+      "formNumber": 8,
+      "note": "Dictionary evidence has not received Arabic editorial review; omitted forms are not declared impossible.",
+      "review": {
+        "status": "needsReview"
+      },
+      "rootID": "root:علم",
+      "status": "unknown"
+    },
+    {
+      "citations": [],
+      "formNumber": 9,
+      "note": "Dictionary evidence has not received Arabic editorial review; omitted forms are not declared impossible.",
+      "review": {
+        "status": "needsReview"
+      },
+      "rootID": "root:علم",
+      "status": "unknown"
+    },
+    {
+      "citations": [],
+      "formNumber": 10,
+      "note": "Dictionary evidence has not received Arabic editorial review; omitted forms are not declared impossible.",
+      "review": {
+        "status": "needsReview"
+      },
+      "rootID": "root:علم",
+      "status": "unknown"
+    },
+    {
+      "citations": [],
+      "formNumber": 1,
+      "note": "Dictionary evidence has not received Arabic editorial review; omitted forms are not declared impossible.",
+      "review": {
+        "status": "needsReview"
+      },
+      "rootID": "root:قول",
+      "status": "unknown"
+    },
+    {
+      "citations": [],
+      "formNumber": 2,
+      "note": "Dictionary evidence has not received Arabic editorial review; omitted forms are not declared impossible.",
+      "review": {
+        "status": "needsReview"
+      },
+      "rootID": "root:قول",
+      "status": "unknown"
+    },
+    {
+      "citations": [],
+      "formNumber": 3,
+      "note": "Dictionary evidence has not received Arabic editorial review; omitted forms are not declared impossible.",
+      "review": {
+        "status": "needsReview"
+      },
+      "rootID": "root:قول",
+      "status": "unknown"
+    },
+    {
+      "citations": [],
+      "formNumber": 4,
+      "note": "Dictionary evidence has not received Arabic editorial review; omitted forms are not declared impossible.",
+      "review": {
+        "status": "needsReview"
+      },
+      "rootID": "root:قول",
+      "status": "unknown"
+    },
+    {
+      "citations": [],
+      "formNumber": 5,
+      "note": "Dictionary evidence has not received Arabic editorial review; omitted forms are not declared impossible.",
+      "review": {
+        "status": "needsReview"
+      },
+      "rootID": "root:قول",
+      "status": "unknown"
+    },
+    {
+      "citations": [],
+      "formNumber": 6,
+      "note": "Dictionary evidence has not received Arabic editorial review; omitted forms are not declared impossible.",
+      "review": {
+        "status": "needsReview"
+      },
+      "rootID": "root:قول",
+      "status": "unknown"
+    },
+    {
+      "citations": [],
+      "formNumber": 7,
+      "note": "Dictionary evidence has not received Arabic editorial review; omitted forms are not declared impossible.",
+      "review": {
+        "status": "needsReview"
+      },
+      "rootID": "root:قول",
+      "status": "unknown"
+    },
+    {
+      "citations": [],
+      "formNumber": 8,
+      "note": "Dictionary evidence has not received Arabic editorial review; omitted forms are not declared impossible.",
+      "review": {
+        "status": "needsReview"
+      },
+      "rootID": "root:قول",
+      "status": "unknown"
+    },
+    {
+      "citations": [],
+      "formNumber": 9,
+      "note": "Dictionary evidence has not received Arabic editorial review; omitted forms are not declared impossible.",
+      "review": {
+        "status": "needsReview"
+      },
+      "rootID": "root:قول",
+      "status": "unknown"
+    },
+    {
+      "citations": [],
+      "formNumber": 10,
+      "note": "Dictionary evidence has not received Arabic editorial review; omitted forms are not declared impossible.",
+      "review": {
+        "status": "needsReview"
+      },
+      "rootID": "root:قول",
+      "status": "unknown"
+    },
+    {
+      "citations": [],
+      "formNumber": 1,
+      "note": "Dictionary evidence has not received Arabic editorial review; omitted forms are not declared impossible.",
+      "review": {
+        "status": "needsReview"
+      },
+      "rootID": "root:وعد",
+      "status": "unknown"
+    },
+    {
+      "citations": [],
+      "formNumber": 2,
+      "note": "Dictionary evidence has not received Arabic editorial review; omitted forms are not declared impossible.",
+      "review": {
+        "status": "needsReview"
+      },
+      "rootID": "root:وعد",
+      "status": "unknown"
+    },
+    {
+      "citations": [],
+      "formNumber": 3,
+      "note": "Dictionary evidence has not received Arabic editorial review; omitted forms are not declared impossible.",
+      "review": {
+        "status": "needsReview"
+      },
+      "rootID": "root:وعد",
+      "status": "unknown"
+    },
+    {
+      "citations": [],
+      "formNumber": 4,
+      "note": "Dictionary evidence has not received Arabic editorial review; omitted forms are not declared impossible.",
+      "review": {
+        "status": "needsReview"
+      },
+      "rootID": "root:وعد",
+      "status": "unknown"
+    },
+    {
+      "citations": [],
+      "formNumber": 5,
+      "note": "Dictionary evidence has not received Arabic editorial review; omitted forms are not declared impossible.",
+      "review": {
+        "status": "needsReview"
+      },
+      "rootID": "root:وعد",
+      "status": "unknown"
+    },
+    {
+      "citations": [],
+      "formNumber": 6,
+      "note": "Dictionary evidence has not received Arabic editorial review; omitted forms are not declared impossible.",
+      "review": {
+        "status": "needsReview"
+      },
+      "rootID": "root:وعد",
+      "status": "unknown"
+    },
+    {
+      "citations": [],
+      "formNumber": 7,
+      "note": "Dictionary evidence has not received Arabic editorial review; omitted forms are not declared impossible.",
+      "review": {
+        "status": "needsReview"
+      },
+      "rootID": "root:وعد",
+      "status": "unknown"
+    },
+    {
+      "citations": [],
+      "formNumber": 8,
+      "note": "Dictionary evidence has not received Arabic editorial review; omitted forms are not declared impossible.",
+      "review": {
+        "status": "needsReview"
+      },
+      "rootID": "root:وعد",
+      "status": "unknown"
+    },
+    {
+      "citations": [],
+      "formNumber": 9,
+      "note": "Dictionary evidence has not received Arabic editorial review; omitted forms are not declared impossible.",
+      "review": {
+        "status": "needsReview"
+      },
+      "rootID": "root:وعد",
+      "status": "unknown"
+    },
+    {
+      "citations": [],
+      "formNumber": 10,
+      "note": "Dictionary evidence has not received Arabic editorial review; omitted forms are not declared impossible.",
+      "review": {
+        "status": "needsReview"
+      },
+      "rootID": "root:وعد",
+      "status": "unknown"
+    },
+    {
+      "citations": [],
+      "formNumber": 1,
+      "note": "Dictionary evidence has not received Arabic editorial review; omitted forms are not declared impossible.",
+      "review": {
+        "status": "needsReview"
+      },
+      "rootID": "root:رمي",
+      "status": "unknown"
+    },
+    {
+      "citations": [],
+      "formNumber": 2,
+      "note": "Dictionary evidence has not received Arabic editorial review; omitted forms are not declared impossible.",
+      "review": {
+        "status": "needsReview"
+      },
+      "rootID": "root:رمي",
+      "status": "unknown"
+    },
+    {
+      "citations": [],
+      "formNumber": 3,
+      "note": "Dictionary evidence has not received Arabic editorial review; omitted forms are not declared impossible.",
+      "review": {
+        "status": "needsReview"
+      },
+      "rootID": "root:رمي",
+      "status": "unknown"
+    },
+    {
+      "citations": [],
+      "formNumber": 4,
+      "note": "Dictionary evidence has not received Arabic editorial review; omitted forms are not declared impossible.",
+      "review": {
+        "status": "needsReview"
+      },
+      "rootID": "root:رمي",
+      "status": "unknown"
+    },
+    {
+      "citations": [],
+      "formNumber": 5,
+      "note": "Dictionary evidence has not received Arabic editorial review; omitted forms are not declared impossible.",
+      "review": {
+        "status": "needsReview"
+      },
+      "rootID": "root:رمي",
+      "status": "unknown"
+    },
+    {
+      "citations": [],
+      "formNumber": 6,
+      "note": "Dictionary evidence has not received Arabic editorial review; omitted forms are not declared impossible.",
+      "review": {
+        "status": "needsReview"
+      },
+      "rootID": "root:رمي",
+      "status": "unknown"
+    },
+    {
+      "citations": [],
+      "formNumber": 7,
+      "note": "Dictionary evidence has not received Arabic editorial review; omitted forms are not declared impossible.",
+      "review": {
+        "status": "needsReview"
+      },
+      "rootID": "root:رمي",
+      "status": "unknown"
+    },
+    {
+      "citations": [],
+      "formNumber": 8,
+      "note": "Dictionary evidence has not received Arabic editorial review; omitted forms are not declared impossible.",
+      "review": {
+        "status": "needsReview"
+      },
+      "rootID": "root:رمي",
+      "status": "unknown"
+    },
+    {
+      "citations": [],
+      "formNumber": 9,
+      "note": "Dictionary evidence has not received Arabic editorial review; omitted forms are not declared impossible.",
+      "review": {
+        "status": "needsReview"
+      },
+      "rootID": "root:رمي",
+      "status": "unknown"
+    },
+    {
+      "citations": [],
+      "formNumber": 10,
+      "note": "Dictionary evidence has not received Arabic editorial review; omitted forms are not declared impossible.",
+      "review": {
+        "status": "needsReview"
+      },
+      "rootID": "root:رمي",
+      "status": "unknown"
+    },
+    {
+      "citations": [],
+      "formNumber": 1,
+      "note": "Dictionary evidence has not received Arabic editorial review; omitted forms are not declared impossible.",
+      "review": {
+        "status": "needsReview"
+      },
+      "rootID": "root:ءكل",
+      "status": "unknown"
+    },
+    {
+      "citations": [],
+      "formNumber": 2,
+      "note": "Dictionary evidence has not received Arabic editorial review; omitted forms are not declared impossible.",
+      "review": {
+        "status": "needsReview"
+      },
+      "rootID": "root:ءكل",
+      "status": "unknown"
+    },
+    {
+      "citations": [],
+      "formNumber": 3,
+      "note": "Dictionary evidence has not received Arabic editorial review; omitted forms are not declared impossible.",
+      "review": {
+        "status": "needsReview"
+      },
+      "rootID": "root:ءكل",
+      "status": "unknown"
+    },
+    {
+      "citations": [],
+      "formNumber": 4,
+      "note": "Dictionary evidence has not received Arabic editorial review; omitted forms are not declared impossible.",
+      "review": {
+        "status": "needsReview"
+      },
+      "rootID": "root:ءكل",
+      "status": "unknown"
+    },
+    {
+      "citations": [],
+      "formNumber": 5,
+      "note": "Dictionary evidence has not received Arabic editorial review; omitted forms are not declared impossible.",
+      "review": {
+        "status": "needsReview"
+      },
+      "rootID": "root:ءكل",
+      "status": "unknown"
+    },
+    {
+      "citations": [],
+      "formNumber": 6,
+      "note": "Dictionary evidence has not received Arabic editorial review; omitted forms are not declared impossible.",
+      "review": {
+        "status": "needsReview"
+      },
+      "rootID": "root:ءكل",
+      "status": "unknown"
+    },
+    {
+      "citations": [],
+      "formNumber": 7,
+      "note": "Dictionary evidence has not received Arabic editorial review; omitted forms are not declared impossible.",
+      "review": {
+        "status": "needsReview"
+      },
+      "rootID": "root:ءكل",
+      "status": "unknown"
+    },
+    {
+      "citations": [],
+      "formNumber": 8,
+      "note": "Dictionary evidence has not received Arabic editorial review; omitted forms are not declared impossible.",
+      "review": {
+        "status": "needsReview"
+      },
+      "rootID": "root:ءكل",
+      "status": "unknown"
+    },
+    {
+      "citations": [],
+      "formNumber": 9,
+      "note": "Dictionary evidence has not received Arabic editorial review; omitted forms are not declared impossible.",
+      "review": {
+        "status": "needsReview"
+      },
+      "rootID": "root:ءكل",
+      "status": "unknown"
+    },
+    {
+      "citations": [],
+      "formNumber": 10,
+      "note": "Dictionary evidence has not received Arabic editorial review; omitted forms are not declared impossible.",
+      "review": {
+        "status": "needsReview"
+      },
+      "rootID": "root:ءكل",
+      "status": "unknown"
+    }
+  ],
+  "inflectedForms": [
+    {
+      "citations": [
+        {
+          "accessedAt": "2026-10-19",
+          "coverage": "inflection",
+          "locator": "Arabic / dictionary citation lemma",
+          "note": "Pinned Arabic verb section; evidence supplied for review, not editorial approval.",
+          "sourceID": "source:wiktionary:250722:92727926"
+        }
+      ],
+      "features": {
+        "aspect": "perfect",
+        "gender": "masculine",
+        "mood": "notApplicable",
+        "number": "singular",
+        "person": "third",
+        "voice": "active"
+      },
+      "id": "inflection:wiktionary:ktb-I:past-3ms",
+      "lexemeID": "lexeme:wiktionary:ktb-I",
+      "origin": "imported",
+      "review": {
+        "status": "needsReview"
+      },
+      "status": "available",
+      "variants": [
+        {
+          "text": "كَتَبَ"
+        }
+      ]
+    },
+    {
+      "citations": [],
+      "features": {
+        "aspect": "imperfect",
+        "gender": "masculine",
+        "mood": "indicative",
+        "number": "singular",
+        "person": "third",
+        "voice": "active"
+      },
+      "id": "inflection:wiktionary:ktb-I:present-3ms",
+      "lexemeID": "lexeme:wiktionary:ktb-I",
+      "origin": "imported",
+      "reason": "Paradigm not imported; no surface inferred from a template.",
+      "review": {
+        "status": "needsReview"
+      },
+      "status": "notRecorded",
+      "variants": []
+    },
+    {
+      "citations": [],
+      "features": {
+        "aspect": "imperative",
+        "gender": "masculine",
+        "mood": "notApplicable",
+        "number": "singular",
+        "person": "second",
+        "voice": "active"
+      },
+      "id": "inflection:wiktionary:ktb-I:imperative-2ms",
+      "lexemeID": "lexeme:wiktionary:ktb-I",
+      "origin": "imported",
+      "reason": "Paradigm not imported; no surface inferred from a template.",
+      "review": {
+        "status": "needsReview"
+      },
+      "status": "notRecorded",
+      "variants": []
+    },
+    {
+      "citations": [
+        {
+          "accessedAt": "2026-10-19",
+          "coverage": "inflection",
+          "locator": "Arabic / dictionary citation lemma",
+          "note": "Pinned Arabic verb section; evidence supplied for review, not editorial approval.",
+          "sourceID": "source:wiktionary:1142808:92999325"
+        }
+      ],
+      "features": {
+        "aspect": "perfect",
+        "gender": "masculine",
+        "mood": "notApplicable",
+        "number": "singular",
+        "person": "third",
+        "voice": "active"
+      },
+      "id": "inflection:wiktionary:ktb-III:past-3ms",
+      "lexemeID": "lexeme:wiktionary:ktb-III",
+      "origin": "imported",
+      "review": {
+        "status": "needsReview"
+      },
+      "status": "available",
+      "variants": [
+        {
+          "text": "كَاتَبَ"
+        }
+      ]
+    },
+    {
+      "citations": [],
+      "features": {
+        "aspect": "imperfect",
+        "gender": "masculine",
+        "mood": "indicative",
+        "number": "singular",
+        "person": "third",
+        "voice": "active"
+      },
+      "id": "inflection:wiktionary:ktb-III:present-3ms",
+      "lexemeID": "lexeme:wiktionary:ktb-III",
+      "origin": "imported",
+      "reason": "Paradigm not imported; no surface inferred from a template.",
+      "review": {
+        "status": "needsReview"
+      },
+      "status": "notRecorded",
+      "variants": []
+    },
+    {
+      "citations": [],
+      "features": {
+        "aspect": "imperative",
+        "gender": "masculine",
+        "mood": "notApplicable",
+        "number": "singular",
+        "person": "second",
+        "voice": "active"
+      },
+      "id": "inflection:wiktionary:ktb-III:imperative-2ms",
+      "lexemeID": "lexeme:wiktionary:ktb-III",
+      "origin": "imported",
+      "reason": "Paradigm not imported; no surface inferred from a template.",
+      "review": {
+        "status": "needsReview"
+      },
+      "status": "notRecorded",
+      "variants": []
+    },
+    {
+      "citations": [
+        {
+          "accessedAt": "2026-10-19",
+          "coverage": "inflection",
+          "locator": "Arabic / dictionary citation lemma",
+          "note": "Pinned Arabic verb section; evidence supplied for review, not editorial approval.",
+          "sourceID": "source:wiktionary:3314476:93321679"
+        }
+      ],
+      "features": {
+        "aspect": "perfect",
+        "gender": "masculine",
+        "mood": "notApplicable",
+        "number": "singular",
+        "person": "third",
+        "voice": "active"
+      },
+      "id": "inflection:wiktionary:ktb-VIII:past-3ms",
+      "lexemeID": "lexeme:wiktionary:ktb-VIII",
+      "origin": "imported",
+      "review": {
+        "status": "needsReview"
+      },
+      "status": "available",
+      "variants": [
+        {
+          "text": "اِكْتَتَبَ"
+        }
+      ]
+    },
+    {
+      "citations": [],
+      "features": {
+        "aspect": "imperfect",
+        "gender": "masculine",
+        "mood": "indicative",
+        "number": "singular",
+        "person": "third",
+        "voice": "active"
+      },
+      "id": "inflection:wiktionary:ktb-VIII:present-3ms",
+      "lexemeID": "lexeme:wiktionary:ktb-VIII",
+      "origin": "imported",
+      "reason": "Paradigm not imported; no surface inferred from a template.",
+      "review": {
+        "status": "needsReview"
+      },
+      "status": "notRecorded",
+      "variants": []
+    },
+    {
+      "citations": [],
+      "features": {
+        "aspect": "imperative",
+        "gender": "masculine",
+        "mood": "notApplicable",
+        "number": "singular",
+        "person": "second",
+        "voice": "active"
+      },
+      "id": "inflection:wiktionary:ktb-VIII:imperative-2ms",
+      "lexemeID": "lexeme:wiktionary:ktb-VIII",
+      "origin": "imported",
+      "reason": "Paradigm not imported; no surface inferred from a template.",
+      "review": {
+        "status": "needsReview"
+      },
+      "status": "notRecorded",
+      "variants": []
+    },
+    {
+      "citations": [
+        {
+          "accessedAt": "2026-10-19",
+          "coverage": "inflection",
+          "locator": "Arabic / dictionary citation lemma",
+          "note": "Pinned Arabic verb section; evidence supplied for review, not editorial approval.",
+          "sourceID": "source:wiktionary:326892:93508856"
+        }
+      ],
+      "features": {
+        "aspect": "perfect",
+        "gender": "masculine",
+        "mood": "notApplicable",
+        "number": "singular",
+        "person": "third",
+        "voice": "active"
+      },
+      "id": "inflection:wiktionary:alm-I:past-3ms",
+      "lexemeID": "lexeme:wiktionary:alm-I",
+      "origin": "imported",
+      "review": {
+        "status": "needsReview"
+      },
+      "status": "available",
+      "variants": [
+        {
+          "text": "عَلِمَ"
+        }
+      ]
+    },
+    {
+      "citations": [],
+      "features": {
+        "aspect": "imperfect",
+        "gender": "masculine",
+        "mood": "indicative",
+        "number": "singular",
+        "person": "third",
+        "voice": "active"
+      },
+      "id": "inflection:wiktionary:alm-I:present-3ms",
+      "lexemeID": "lexeme:wiktionary:alm-I",
+      "origin": "imported",
+      "reason": "Paradigm not imported; no surface inferred from a template.",
+      "review": {
+        "status": "needsReview"
+      },
+      "status": "notRecorded",
+      "variants": []
+    },
+    {
+      "citations": [],
+      "features": {
+        "aspect": "imperative",
+        "gender": "masculine",
+        "mood": "notApplicable",
+        "number": "singular",
+        "person": "second",
+        "voice": "active"
+      },
+      "id": "inflection:wiktionary:alm-I:imperative-2ms",
+      "lexemeID": "lexeme:wiktionary:alm-I",
+      "origin": "imported",
+      "reason": "Paradigm not imported; no surface inferred from a template.",
+      "review": {
+        "status": "needsReview"
+      },
+      "status": "notRecorded",
+      "variants": []
+    },
+    {
+      "citations": [
+        {
+          "accessedAt": "2026-10-19",
+          "coverage": "inflection",
+          "locator": "Arabic / dictionary citation lemma",
+          "note": "Pinned Arabic verb section; evidence supplied for review, not editorial approval.",
+          "sourceID": "source:wiktionary:1120524:93448276"
+        }
+      ],
+      "features": {
+        "aspect": "perfect",
+        "gender": "masculine",
+        "mood": "notApplicable",
+        "number": "singular",
+        "person": "third",
+        "voice": "active"
+      },
+      "id": "inflection:wiktionary:qwl-I:past-3ms",
+      "lexemeID": "lexeme:wiktionary:qwl-I",
+      "origin": "imported",
+      "review": {
+        "status": "needsReview"
+      },
+      "status": "available",
+      "variants": [
+        {
+          "text": "قَالَ"
+        }
+      ]
+    },
+    {
+      "citations": [],
+      "features": {
+        "aspect": "imperfect",
+        "gender": "masculine",
+        "mood": "indicative",
+        "number": "singular",
+        "person": "third",
+        "voice": "active"
+      },
+      "id": "inflection:wiktionary:qwl-I:present-3ms",
+      "lexemeID": "lexeme:wiktionary:qwl-I",
+      "origin": "imported",
+      "reason": "Paradigm not imported; no surface inferred from a template.",
+      "review": {
+        "status": "needsReview"
+      },
+      "status": "notRecorded",
+      "variants": []
+    },
+    {
+      "citations": [],
+      "features": {
+        "aspect": "imperative",
+        "gender": "masculine",
+        "mood": "notApplicable",
+        "number": "singular",
+        "person": "second",
+        "voice": "active"
+      },
+      "id": "inflection:wiktionary:qwl-I:imperative-2ms",
+      "lexemeID": "lexeme:wiktionary:qwl-I",
+      "origin": "imported",
+      "reason": "Paradigm not imported; no surface inferred from a template.",
+      "review": {
+        "status": "needsReview"
+      },
+      "status": "notRecorded",
+      "variants": []
+    },
+    {
+      "citations": [
+        {
+          "accessedAt": "2026-10-19",
+          "coverage": "inflection",
+          "locator": "Arabic / dictionary citation lemma",
+          "note": "Pinned Arabic verb section; evidence supplied for review, not editorial approval.",
+          "sourceID": "source:wiktionary:4538042:92981855"
+        }
+      ],
+      "features": {
+        "aspect": "perfect",
+        "gender": "masculine",
+        "mood": "notApplicable",
+        "number": "singular",
+        "person": "third",
+        "voice": "active"
+      },
+      "id": "inflection:wiktionary:wad-I:past-3ms",
+      "lexemeID": "lexeme:wiktionary:wad-I",
+      "origin": "imported",
+      "review": {
+        "status": "needsReview"
+      },
+      "status": "available",
+      "variants": [
+        {
+          "text": "وَعَدَ"
+        }
+      ]
+    },
+    {
+      "citations": [],
+      "features": {
+        "aspect": "imperfect",
+        "gender": "masculine",
+        "mood": "indicative",
+        "number": "singular",
+        "person": "third",
+        "voice": "active"
+      },
+      "id": "inflection:wiktionary:wad-I:present-3ms",
+      "lexemeID": "lexeme:wiktionary:wad-I",
+      "origin": "imported",
+      "reason": "Paradigm not imported; no surface inferred from a template.",
+      "review": {
+        "status": "needsReview"
+      },
+      "status": "notRecorded",
+      "variants": []
+    },
+    {
+      "citations": [],
+      "features": {
+        "aspect": "imperative",
+        "gender": "masculine",
+        "mood": "notApplicable",
+        "number": "singular",
+        "person": "second",
+        "voice": "active"
+      },
+      "id": "inflection:wiktionary:wad-I:imperative-2ms",
+      "lexemeID": "lexeme:wiktionary:wad-I",
+      "origin": "imported",
+      "reason": "Paradigm not imported; no surface inferred from a template.",
+      "review": {
+        "status": "needsReview"
+      },
+      "status": "notRecorded",
+      "variants": []
+    },
+    {
+      "citations": [
+        {
+          "accessedAt": "2026-10-19",
+          "coverage": "inflection",
+          "locator": "Arabic / dictionary citation lemma",
+          "note": "Pinned Arabic verb section; evidence supplied for review, not editorial approval.",
+          "sourceID": "source:wiktionary:3377942:93326111"
+        }
+      ],
+      "features": {
+        "aspect": "perfect",
+        "gender": "masculine",
+        "mood": "notApplicable",
+        "number": "singular",
+        "person": "third",
+        "voice": "active"
+      },
+      "id": "inflection:wiktionary:rmy-I:past-3ms",
+      "lexemeID": "lexeme:wiktionary:rmy-I",
+      "origin": "imported",
+      "review": {
+        "status": "needsReview"
+      },
+      "status": "available",
+      "variants": [
+        {
+          "text": "رَمَى"
+        }
+      ]
+    },
+    {
+      "citations": [],
+      "features": {
+        "aspect": "imperfect",
+        "gender": "masculine",
+        "mood": "indicative",
+        "number": "singular",
+        "person": "third",
+        "voice": "active"
+      },
+      "id": "inflection:wiktionary:rmy-I:present-3ms",
+      "lexemeID": "lexeme:wiktionary:rmy-I",
+      "origin": "imported",
+      "reason": "Paradigm not imported; no surface inferred from a template.",
+      "review": {
+        "status": "needsReview"
+      },
+      "status": "notRecorded",
+      "variants": []
+    },
+    {
+      "citations": [],
+      "features": {
+        "aspect": "imperative",
+        "gender": "masculine",
+        "mood": "notApplicable",
+        "number": "singular",
+        "person": "second",
+        "voice": "active"
+      },
+      "id": "inflection:wiktionary:rmy-I:imperative-2ms",
+      "lexemeID": "lexeme:wiktionary:rmy-I",
+      "origin": "imported",
+      "reason": "Paradigm not imported; no surface inferred from a template.",
+      "review": {
+        "status": "needsReview"
+      },
+      "status": "notRecorded",
+      "variants": []
+    },
+    {
+      "citations": [
+        {
+          "accessedAt": "2026-10-19",
+          "coverage": "inflection",
+          "locator": "Arabic / dictionary citation lemma",
+          "note": "Pinned Arabic verb section; evidence supplied for review, not editorial approval.",
+          "sourceID": "source:wiktionary:1023329:92969028"
+        }
+      ],
+      "features": {
+        "aspect": "perfect",
+        "gender": "masculine",
+        "mood": "notApplicable",
+        "number": "singular",
+        "person": "third",
+        "voice": "active"
+      },
+      "id": "inflection:wiktionary:akl-I:past-3ms",
+      "lexemeID": "lexeme:wiktionary:akl-I",
+      "origin": "imported",
+      "review": {
+        "status": "needsReview"
+      },
+      "status": "available",
+      "variants": [
+        {
+          "text": "أَكَلَ"
+        }
+      ]
+    },
+    {
+      "citations": [],
+      "features": {
+        "aspect": "imperfect",
+        "gender": "masculine",
+        "mood": "indicative",
+        "number": "singular",
+        "person": "third",
+        "voice": "active"
+      },
+      "id": "inflection:wiktionary:akl-I:present-3ms",
+      "lexemeID": "lexeme:wiktionary:akl-I",
+      "origin": "imported",
+      "reason": "Paradigm not imported; no surface inferred from a template.",
+      "review": {
+        "status": "needsReview"
+      },
+      "status": "notRecorded",
+      "variants": []
+    },
+    {
+      "citations": [],
+      "features": {
+        "aspect": "imperative",
+        "gender": "masculine",
+        "mood": "notApplicable",
+        "number": "singular",
+        "person": "second",
+        "voice": "active"
+      },
+      "id": "inflection:wiktionary:akl-I:imperative-2ms",
+      "lexemeID": "lexeme:wiktionary:akl-I",
+      "origin": "imported",
+      "reason": "Paradigm not imported; no surface inferred from a template.",
+      "review": {
+        "status": "needsReview"
+      },
+      "status": "notRecorded",
+      "variants": []
+    }
+  ],
+  "lexemes": [
+    {
+      "attestation": "unverified",
+      "citations": [
+        {
+          "accessedAt": "2026-10-19",
+          "coverage": "lexeme",
+          "locator": "Etymology 1 / Arabic verb headword",
+          "note": "Pinned Arabic verb section; evidence supplied for review, not editorial approval.",
+          "sourceID": "source:wiktionary:250722:92727926"
+        }
+      ],
+      "formNumber": 1,
+      "id": "lexeme:wiktionary:ktb-I",
+      "lemma": "كَتَبَ",
+      "note": "Imported from a pinned Wiktionary Arabic verb section. Definitions are adapted; local transliteration, language variety and usage require editorial review. Inflection tables have not been imported.",
+      "review": {
+        "status": "needsReview"
+      },
+      "rootID": "root:كتب",
+      "transliteration": "kataba",
+      "vowelClass": {
+        "imperfect": "u",
+        "perfect": "a"
+      }
+    },
+    {
+      "attestation": "unverified",
+      "citations": [
+        {
+          "accessedAt": "2026-10-19",
+          "coverage": "lexeme",
+          "locator": "Etymology 1 / Arabic verb headword",
+          "note": "Pinned Arabic verb section; evidence supplied for review, not editorial approval.",
+          "sourceID": "source:wiktionary:1142808:92999325"
+        }
+      ],
+      "formNumber": 3,
+      "id": "lexeme:wiktionary:ktb-III",
+      "lemma": "كَاتَبَ",
+      "note": "Imported from a pinned Wiktionary Arabic verb section. Definitions are adapted; local transliteration, language variety and usage require editorial review. Inflection tables have not been imported.",
+      "review": {
+        "status": "needsReview"
+      },
+      "rootID": "root:كتب",
+      "transliteration": "kātaba"
+    },
+    {
+      "attestation": "unverified",
+      "citations": [
+        {
+          "accessedAt": "2026-10-19",
+          "coverage": "lexeme",
+          "locator": " / Arabic verb headword",
+          "note": "Pinned Arabic verb section; evidence supplied for review, not editorial approval.",
+          "sourceID": "source:wiktionary:3314476:93321679"
+        }
+      ],
+      "formNumber": 8,
+      "id": "lexeme:wiktionary:ktb-VIII",
+      "lemma": "اِكْتَتَبَ",
+      "note": "Imported from a pinned Wiktionary Arabic verb section. Definitions are adapted; local transliteration, language variety and usage require editorial review. Inflection tables have not been imported.",
+      "review": {
+        "status": "needsReview"
+      },
+      "rootID": "root:كتب",
+      "transliteration": "iktataba"
+    },
+    {
+      "attestation": "unverified",
+      "citations": [
+        {
+          "accessedAt": "2026-10-19",
+          "coverage": "lexeme",
+          "locator": "Etymology 1 / Arabic verb headword",
+          "note": "Pinned Arabic verb section; evidence supplied for review, not editorial approval.",
+          "sourceID": "source:wiktionary:326892:93508856"
+        }
+      ],
+      "formNumber": 1,
+      "id": "lexeme:wiktionary:alm-I",
+      "lemma": "عَلِمَ",
+      "note": "Imported from a pinned Wiktionary Arabic verb section. Definitions are adapted; local transliteration, language variety and usage require editorial review. Inflection tables have not been imported.",
+      "review": {
+        "status": "needsReview"
+      },
+      "rootID": "root:علم",
+      "transliteration": "ʿalima",
+      "vowelClass": {
+        "imperfect": "a",
+        "perfect": "i"
+      }
+    },
+    {
+      "attestation": "unverified",
+      "citations": [
+        {
+          "accessedAt": "2026-10-19",
+          "coverage": "lexeme",
+          "locator": "Etymology 1 / Arabic verb headword",
+          "note": "Pinned Arabic verb section; evidence supplied for review, not editorial approval.",
+          "sourceID": "source:wiktionary:1120524:93448276"
+        }
+      ],
+      "formNumber": 1,
+      "id": "lexeme:wiktionary:qwl-I",
+      "lemma": "قَالَ",
+      "note": "Imported from a pinned Wiktionary Arabic verb section. Definitions are adapted; local transliteration, language variety and usage require editorial review. Inflection tables have not been imported.",
+      "review": {
+        "status": "needsReview"
+      },
+      "rootID": "root:قول",
+      "transliteration": "qāla",
+      "vowelClass": {
+        "imperfect": "u",
+        "perfect": "a"
+      }
+    },
+    {
+      "attestation": "unverified",
+      "citations": [
+        {
+          "accessedAt": "2026-10-19",
+          "coverage": "lexeme",
+          "locator": "Etymology 1.1 / Arabic verb headword",
+          "note": "Pinned Arabic verb section; evidence supplied for review, not editorial approval.",
+          "sourceID": "source:wiktionary:4538042:92981855"
+        }
+      ],
+      "formNumber": 1,
+      "id": "lexeme:wiktionary:wad-I",
+      "lemma": "وَعَدَ",
+      "note": "Imported from a pinned Wiktionary Arabic verb section. Definitions are adapted; local transliteration, language variety and usage require editorial review. Inflection tables have not been imported.",
+      "review": {
+        "status": "needsReview"
+      },
+      "rootID": "root:وعد",
+      "transliteration": "waʿada",
+      "vowelClass": {
+        "imperfect": "i",
+        "perfect": "a"
+      }
+    },
+    {
+      "attestation": "unverified",
+      "citations": [
+        {
+          "accessedAt": "2026-10-19",
+          "coverage": "lexeme",
+          "locator": "Etymology / Arabic verb headword",
+          "note": "Pinned Arabic verb section; evidence supplied for review, not editorial approval.",
+          "sourceID": "source:wiktionary:3377942:93326111"
+        }
+      ],
+      "formNumber": 1,
+      "id": "lexeme:wiktionary:rmy-I",
+      "lemma": "رَمَى",
+      "note": "Imported from a pinned Wiktionary Arabic verb section. Definitions are adapted; local transliteration, language variety and usage require editorial review. Inflection tables have not been imported.",
+      "review": {
+        "status": "needsReview"
+      },
+      "rootID": "root:رمي",
+      "transliteration": "ramā"
+    },
+    {
+      "attestation": "unverified",
+      "citations": [
+        {
+          "accessedAt": "2026-10-19",
+          "coverage": "lexeme",
+          "locator": "Etymology 1.1 / Arabic verb headword",
+          "note": "Pinned Arabic verb section; evidence supplied for review, not editorial approval.",
+          "sourceID": "source:wiktionary:1023329:92969028"
+        }
+      ],
+      "formNumber": 1,
+      "id": "lexeme:wiktionary:akl-I",
+      "lemma": "أَكَلَ",
+      "note": "Imported from a pinned Wiktionary Arabic verb section. Definitions are adapted; local transliteration, language variety and usage require editorial review. Inflection tables have not been imported.",
+      "review": {
+        "status": "needsReview"
+      },
+      "rootID": "root:ءكل",
+      "transliteration": "ʾakala",
+      "vowelClass": {
+        "imperfect": "u",
+        "perfect": "a"
+      }
+    }
+  ],
+  "proposals": [],
+  "roots": [
+    {
+      "aliases": [],
+      "citations": [
+        {
+          "accessedAt": "2026-10-19",
+          "coverage": "root",
+          "locator": "Arabic / ar-rootbox",
+          "note": "Pinned Arabic verb section; evidence supplied for review, not editorial approval.",
+          "sourceID": "source:wiktionary:250722:92727926"
+        },
+        {
+          "accessedAt": "2026-10-19",
+          "coverage": "root",
+          "locator": "Arabic / ar-rootbox",
+          "note": "Pinned Arabic verb section; evidence supplied for review, not editorial approval.",
+          "sourceID": "source:wiktionary:1142808:92999325"
+        },
+        {
+          "accessedAt": "2026-10-19",
+          "coverage": "root",
+          "locator": "Arabic / ar-rootbox",
+          "note": "Pinned Arabic verb section; evidence supplied for review, not editorial approval.",
+          "sourceID": "source:wiktionary:3314476:93321679"
+        }
+      ],
+      "consonants": [
+        "ك",
+        "ت",
+        "ب"
+      ],
+      "id": "root:كتب",
+      "note": "Imported dictionary pilot. Root title and transliteration are local drafts; Arabic variety and content review remain pending.",
+      "review": {
+        "status": "needsReview"
+      },
+      "title": "Writing and written things",
+      "transliteration": "k · t · b"
+    },
+    {
+      "aliases": [],
+      "citations": [
+        {
+          "accessedAt": "2026-10-19",
+          "coverage": "root",
+          "locator": "Arabic / ar-rootbox",
+          "note": "Pinned Arabic verb section; evidence supplied for review, not editorial approval.",
+          "sourceID": "source:wiktionary:326892:93508856"
+        }
+      ],
+      "consonants": [
+        "ع",
+        "ل",
+        "م"
+      ],
+      "id": "root:علم",
+      "note": "Imported dictionary pilot. Root title and transliteration are local drafts; Arabic variety and content review remain pending.",
+      "review": {
+        "status": "needsReview"
+      },
+      "title": "Knowing and learning",
+      "transliteration": "ʿ · l · m"
+    },
+    {
+      "aliases": [],
+      "citations": [
+        {
+          "accessedAt": "2026-10-19",
+          "coverage": "root",
+          "locator": "Arabic / ar-rootbox",
+          "note": "Pinned Arabic verb section; evidence supplied for review, not editorial approval.",
+          "sourceID": "source:wiktionary:1120524:93448276"
+        }
+      ],
+      "consonants": [
+        "ق",
+        "و",
+        "ل"
+      ],
+      "id": "root:قول",
+      "note": "Imported dictionary pilot. Root title and transliteration are local drafts; Arabic variety and content review remain pending.",
+      "review": {
+        "status": "needsReview"
+      },
+      "title": "Saying and speaking",
+      "transliteration": "q · w · l"
+    },
+    {
+      "aliases": [],
+      "citations": [
+        {
+          "accessedAt": "2026-10-19",
+          "coverage": "root",
+          "locator": "Arabic / ar-rootbox",
+          "note": "Pinned Arabic verb section; evidence supplied for review, not editorial approval.",
+          "sourceID": "source:wiktionary:4538042:92981855"
+        }
+      ],
+      "consonants": [
+        "و",
+        "ع",
+        "د"
+      ],
+      "id": "root:وعد",
+      "note": "Imported dictionary pilot. Root title and transliteration are local drafts; Arabic variety and content review remain pending.",
+      "review": {
+        "status": "needsReview"
+      },
+      "title": "Promising",
+      "transliteration": "w · ʿ · d"
+    },
+    {
+      "aliases": [],
+      "citations": [
+        {
+          "accessedAt": "2026-10-19",
+          "coverage": "root",
+          "locator": "Arabic / ar-rootbox",
+          "note": "Pinned Arabic verb section; evidence supplied for review, not editorial approval.",
+          "sourceID": "source:wiktionary:3377942:93326111"
+        }
+      ],
+      "consonants": [
+        "ر",
+        "م",
+        "ي"
+      ],
+      "id": "root:رمي",
+      "note": "Imported dictionary pilot. Root title and transliteration are local drafts; Arabic variety and content review remain pending.",
+      "review": {
+        "status": "needsReview"
+      },
+      "title": "Throwing",
+      "transliteration": "r · m · y"
+    },
+    {
+      "aliases": [
+        "أكل"
+      ],
+      "citations": [
+        {
+          "accessedAt": "2026-10-19",
+          "coverage": "root",
+          "locator": "Arabic / ar-rootbox",
+          "note": "Pinned Arabic verb section; evidence supplied for review, not editorial approval.",
+          "sourceID": "source:wiktionary:1023329:92969028"
+        }
+      ],
+      "consonants": [
+        "ء",
+        "ك",
+        "ل"
+      ],
+      "id": "root:ءكل",
+      "note": "Imported dictionary pilot. Root title and transliteration are local drafts; Arabic variety and content review remain pending.",
+      "review": {
+        "status": "needsReview"
+      },
+      "title": "Eating",
+      "transliteration": "ʾ · k · l"
+    }
+  ],
+  "schemaVersion": 2,
+  "senses": [
+    {
+      "citations": [
+        {
+          "accessedAt": "2026-10-19",
+          "coverage": "sense",
+          "locator": "Arabic / selected verb / to [[mark]] (symbols, shapes, graphs, glyphs, letters, and the like) on a [[surface]], to [[write]], to [[inscribe]]",
+          "note": "Pinned Arabic verb section; evidence supplied for review, not editorial approval.",
+          "sourceID": "source:wiktionary:250722:92727926"
+        }
+      ],
+      "gloss": "to mark (symbols, shapes, graphs, glyphs, letters, and the like) on a surface, to write, to inscribe",
+      "id": "sense:wiktionary:ktb-I:7a1bab5461a3710d",
+      "language": "en",
+      "lexemeID": "lexeme:wiktionary:ktb-I",
+      "prepositions": [],
+      "register": "unspecified",
+      "review": {
+        "status": "needsReview"
+      },
+      "revision": 1,
+      "variety": "arabicUnspecified"
+    },
+    {
+      "citations": [
+        {
+          "accessedAt": "2026-10-19",
+          "coverage": "sense",
+          "locator": "Arabic / selected verb / to [[produce]] or [[generate]] by [[writing]]",
+          "note": "Pinned Arabic verb section; evidence supplied for review, not editorial approval.",
+          "sourceID": "source:wiktionary:250722:92727926"
+        }
+      ],
+      "gloss": "to produce or generate by writing",
+      "id": "sense:wiktionary:ktb-I:075edce38638540a",
+      "language": "en",
+      "lexemeID": "lexeme:wiktionary:ktb-I",
+      "prepositions": [],
+      "register": "unspecified",
+      "review": {
+        "status": "needsReview"
+      },
+      "revision": 1,
+      "variety": "arabicUnspecified"
+    },
+    {
+      "citations": [
+        {
+          "accessedAt": "2026-10-19",
+          "coverage": "sense",
+          "locator": "Arabic / selected verb / to [[put down]] in [[writing]], to [[write down]]; to [[record]]; to [[register]]; to [[track]]",
+          "note": "Pinned Arabic verb section; evidence supplied for review, not editorial approval.",
+          "sourceID": "source:wiktionary:250722:92727926"
+        }
+      ],
+      "gloss": "to put down in writing, to write down; to record; to register; to track",
+      "id": "sense:wiktionary:ktb-I:9176fbfe25678ff5",
+      "language": "en",
+      "lexemeID": "lexeme:wiktionary:ktb-I",
+      "prepositions": [],
+      "register": "unspecified",
+      "review": {
+        "status": "needsReview"
+      },
+      "revision": 1,
+      "variety": "arabicUnspecified"
+    },
+    {
+      "citations": [
+        {
+          "accessedAt": "2026-10-19",
+          "coverage": "sense",
+          "locator": "Arabic / selected verb / to keep up a [[correspondence]], to [[correspond]] with",
+          "note": "Pinned Arabic verb section; evidence supplied for review, not editorial approval.",
+          "sourceID": "source:wiktionary:1142808:92999325"
+        }
+      ],
+      "gloss": "to keep up a correspondence, to correspond with",
+      "id": "sense:wiktionary:ktb-III:65cfde016b070f67",
+      "language": "en",
+      "lexemeID": "lexeme:wiktionary:ktb-III",
+      "prepositions": [],
+      "register": "unspecified",
+      "review": {
+        "status": "needsReview"
+      },
+      "revision": 1,
+      "variety": "arabicUnspecified"
+    },
+    {
+      "citations": [
+        {
+          "accessedAt": "2026-10-19",
+          "coverage": "sense",
+          "locator": "Arabic / selected verb / to [[write]] something",
+          "note": "Pinned Arabic verb section; evidence supplied for review, not editorial approval.",
+          "sourceID": "source:wiktionary:3314476:93321679"
+        }
+      ],
+      "gloss": "to write something",
+      "id": "sense:wiktionary:ktb-VIII:5cbbadaac3d503bc",
+      "language": "en",
+      "lexemeID": "lexeme:wiktionary:ktb-VIII",
+      "prepositions": [],
+      "register": "unspecified",
+      "review": {
+        "status": "needsReview"
+      },
+      "revision": 1,
+      "variety": "arabicUnspecified"
+    },
+    {
+      "citations": [
+        {
+          "accessedAt": "2026-10-19",
+          "coverage": "sense",
+          "locator": "Arabic / selected verb / to [[copy]] something, to make a copy",
+          "note": "Pinned Arabic verb section; evidence supplied for review, not editorial approval.",
+          "sourceID": "source:wiktionary:3314476:93321679"
+        }
+      ],
+      "gloss": "to copy something, to make a copy",
+      "id": "sense:wiktionary:ktb-VIII:70e4eff533b05d9f",
+      "language": "en",
+      "lexemeID": "lexeme:wiktionary:ktb-VIII",
+      "prepositions": [],
+      "register": "unspecified",
+      "review": {
+        "status": "needsReview"
+      },
+      "revision": 1,
+      "variety": "arabicUnspecified"
+    },
+    {
+      "citations": [
+        {
+          "accessedAt": "2026-10-19",
+          "coverage": "sense",
+          "locator": "Arabic / selected verb / to enter one’s name",
+          "note": "Pinned Arabic verb section; evidence supplied for review, not editorial approval.",
+          "sourceID": "source:wiktionary:3314476:93321679"
+        }
+      ],
+      "gloss": "to enter one’s name",
+      "id": "sense:wiktionary:ktb-VIII:4cc15688ffd4d3fa",
+      "language": "en",
+      "lexemeID": "lexeme:wiktionary:ktb-VIII",
+      "prepositions": [],
+      "register": "unspecified",
+      "review": {
+        "status": "needsReview"
+      },
+      "revision": 1,
+      "variety": "arabicUnspecified"
+    },
+    {
+      "citations": [
+        {
+          "accessedAt": "2026-10-19",
+          "coverage": "sense",
+          "locator": "Arabic / selected verb / to [[subscribe]]",
+          "note": "Pinned Arabic verb section; evidence supplied for review, not editorial approval.",
+          "sourceID": "source:wiktionary:3314476:93321679"
+        }
+      ],
+      "gloss": "to subscribe",
+      "id": "sense:wiktionary:ktb-VIII:a9af12cd52ab0cba",
+      "language": "en",
+      "lexemeID": "lexeme:wiktionary:ktb-VIII",
+      "prepositions": [],
+      "register": "unspecified",
+      "review": {
+        "status": "needsReview"
+      },
+      "revision": 1,
+      "variety": "arabicUnspecified"
+    },
+    {
+      "citations": [
+        {
+          "accessedAt": "2026-10-19",
+          "coverage": "sense",
+          "locator": "Arabic / selected verb / to [[contribute]] (money)",
+          "note": "Pinned Arabic verb section; evidence supplied for review, not editorial approval.",
+          "sourceID": "source:wiktionary:3314476:93321679"
+        }
+      ],
+      "gloss": "to contribute (money)",
+      "id": "sense:wiktionary:ktb-VIII:1f19fd3f88e6368b",
+      "language": "en",
+      "lexemeID": "lexeme:wiktionary:ktb-VIII",
+      "prepositions": [],
+      "register": "unspecified",
+      "review": {
+        "status": "needsReview"
+      },
+      "revision": 1,
+      "variety": "arabicUnspecified"
+    },
+    {
+      "citations": [
+        {
+          "accessedAt": "2026-10-19",
+          "coverage": "sense",
+          "locator": "Arabic / selected verb / to be entered, recorded, registered",
+          "note": "Pinned Arabic verb section; evidence supplied for review, not editorial approval.",
+          "sourceID": "source:wiktionary:3314476:93321679"
+        }
+      ],
+      "gloss": "to be entered, recorded, registered",
+      "id": "sense:wiktionary:ktb-VIII:8c4663b701c77741",
+      "language": "en",
+      "lexemeID": "lexeme:wiktionary:ktb-VIII",
+      "prepositions": [],
+      "register": "unspecified",
+      "review": {
+        "status": "needsReview"
+      },
+      "revision": 1,
+      "variety": "arabicUnspecified"
+    },
+    {
+      "citations": [
+        {
+          "accessedAt": "2026-10-19",
+          "coverage": "sense",
+          "locator": "Arabic / selected verb / {{lb|ar|transitive}} to [[know]], to have [[knowledge]], to be [[cognizant]], to be [[aware]]",
+          "note": "Pinned Arabic verb section; evidence supplied for review, not editorial approval.",
+          "sourceID": "source:wiktionary:326892:93508856"
+        }
+      ],
+      "gloss": "to know, to have knowledge, to be cognizant, to be aware",
+      "id": "sense:wiktionary:alm-I:83859cb1adb9cccd",
+      "language": "en",
+      "lexemeID": "lexeme:wiktionary:alm-I",
+      "prepositions": [],
+      "register": "unspecified",
+      "review": {
+        "status": "needsReview"
+      },
+      "revision": 1,
+      "variety": "arabicUnspecified"
+    },
+    {
+      "citations": [
+        {
+          "accessedAt": "2026-10-19",
+          "coverage": "sense",
+          "locator": "Arabic / selected verb / to be informed, to be familiar, to be acquainted",
+          "note": "Pinned Arabic verb section; evidence supplied for review, not editorial approval.",
+          "sourceID": "source:wiktionary:326892:93508856"
+        }
+      ],
+      "gloss": "to be informed, to be familiar, to be acquainted",
+      "id": "sense:wiktionary:alm-I:7195f2a27e79c9f7",
+      "language": "en",
+      "lexemeID": "lexeme:wiktionary:alm-I",
+      "prepositions": [],
+      "register": "unspecified",
+      "review": {
+        "status": "needsReview"
+      },
+      "revision": 1,
+      "variety": "arabicUnspecified"
+    },
+    {
+      "citations": [
+        {
+          "accessedAt": "2026-10-19",
+          "coverage": "sense",
+          "locator": "Arabic / selected verb / to [[perceive]], to [[discern]], to find out, to [[learn]]",
+          "note": "Pinned Arabic verb section; evidence supplied for review, not editorial approval.",
+          "sourceID": "source:wiktionary:326892:93508856"
+        }
+      ],
+      "gloss": "to perceive, to discern, to find out, to learn",
+      "id": "sense:wiktionary:alm-I:58aff59a36d96033",
+      "language": "en",
+      "lexemeID": "lexeme:wiktionary:alm-I",
+      "prepositions": [],
+      "register": "unspecified",
+      "review": {
+        "status": "needsReview"
+      },
+      "revision": 1,
+      "variety": "arabicUnspecified"
+    },
+    {
+      "citations": [
+        {
+          "accessedAt": "2026-10-19",
+          "coverage": "sense",
+          "locator": "Arabic / selected verb / to [[say]]",
+          "note": "Pinned Arabic verb section; evidence supplied for review, not editorial approval.",
+          "sourceID": "source:wiktionary:1120524:93448276"
+        }
+      ],
+      "gloss": "to say",
+      "id": "sense:wiktionary:qwl-I:1967113c2dde405d",
+      "language": "en",
+      "lexemeID": "lexeme:wiktionary:qwl-I",
+      "prepositions": [],
+      "register": "unspecified",
+      "review": {
+        "status": "needsReview"
+      },
+      "revision": 1,
+      "variety": "arabicUnspecified"
+    },
+    {
+      "citations": [
+        {
+          "accessedAt": "2026-10-19",
+          "coverage": "sense",
+          "locator": "Arabic / selected verb / to [[call]] (by name)",
+          "note": "Pinned Arabic verb section; evidence supplied for review, not editorial approval.",
+          "sourceID": "source:wiktionary:1120524:93448276"
+        }
+      ],
+      "gloss": "to call (by name)",
+      "id": "sense:wiktionary:qwl-I:4cf22fb7bc8746dd",
+      "language": "en",
+      "lexemeID": "lexeme:wiktionary:qwl-I",
+      "prepositions": [],
+      "register": "unspecified",
+      "review": {
+        "status": "needsReview"
+      },
+      "revision": 1,
+      "variety": "arabicUnspecified"
+    },
+    {
+      "citations": [
+        {
+          "accessedAt": "2026-10-19",
+          "coverage": "sense",
+          "locator": "Arabic / selected verb / to [[tell]]",
+          "note": "Pinned Arabic verb section; evidence supplied for review, not editorial approval.",
+          "sourceID": "source:wiktionary:1120524:93448276"
+        }
+      ],
+      "gloss": "to tell",
+      "id": "sense:wiktionary:qwl-I:fd2d86993368c8cb",
+      "language": "en",
+      "lexemeID": "lexeme:wiktionary:qwl-I",
+      "prepositions": [],
+      "register": "unspecified",
+      "review": {
+        "status": "needsReview"
+      },
+      "revision": 1,
+      "variety": "arabicUnspecified"
+    },
+    {
+      "citations": [
+        {
+          "accessedAt": "2026-10-19",
+          "coverage": "sense",
+          "locator": "Arabic / selected verb / to [[advocate]], to [[propound]], to [[root]], to [[stand up]] for, to [[support]] {{+obj|ar|:بِ}}",
+          "note": "Pinned Arabic verb section; evidence supplied for review, not editorial approval.",
+          "sourceID": "source:wiktionary:1120524:93448276"
+        }
+      ],
+      "gloss": "to advocate, to propound, to root, to stand up for, to support",
+      "id": "sense:wiktionary:qwl-I:c4f2134495d9a182",
+      "language": "en",
+      "lexemeID": "lexeme:wiktionary:qwl-I",
+      "prepositions": [],
+      "register": "unspecified",
+      "review": {
+        "status": "needsReview"
+      },
+      "revision": 1,
+      "variety": "arabicUnspecified"
+    },
+    {
+      "citations": [
+        {
+          "accessedAt": "2026-10-19",
+          "coverage": "sense",
+          "locator": "Arabic / selected verb / {{lb|ar|ditransitive}} to [[promise]] {{qualifier|construed doubly transitive or someone {{m|ar|بِ}} something}}",
+          "note": "Pinned Arabic verb section; evidence supplied for review, not editorial approval.",
+          "sourceID": "source:wiktionary:4538042:92981855"
+        }
+      ],
+      "gloss": "to promise (construed doubly transitive or someone بِ something)",
+      "id": "sense:wiktionary:wad-I:1b39da7d50794307",
+      "language": "en",
+      "lexemeID": "lexeme:wiktionary:wad-I",
+      "prepositions": [],
+      "register": "unspecified",
+      "review": {
+        "status": "needsReview"
+      },
+      "revision": 1,
+      "variety": "arabicUnspecified"
+    },
+    {
+      "citations": [
+        {
+          "accessedAt": "2026-10-19",
+          "coverage": "sense",
+          "locator": "Arabic / selected verb / to [[throw]], to [[toss]] {{+obj|ar|acc<at whom> + :بِ<with what>}}",
+          "note": "Pinned Arabic verb section; evidence supplied for review, not editorial approval.",
+          "sourceID": "source:wiktionary:3377942:93326111"
+        }
+      ],
+      "gloss": "to throw, to toss",
+      "id": "sense:wiktionary:rmy-I:1b7648ebf2d8a8b7",
+      "language": "en",
+      "lexemeID": "lexeme:wiktionary:rmy-I",
+      "prepositions": [],
+      "register": "unspecified",
+      "review": {
+        "status": "needsReview"
+      },
+      "revision": 1,
+      "variety": "arabicUnspecified"
+    },
+    {
+      "citations": [
+        {
+          "accessedAt": "2026-10-19",
+          "coverage": "sense",
+          "locator": "Arabic / selected verb / to [[throw away]], to [[throw out]], to [[discard]]",
+          "note": "Pinned Arabic verb section; evidence supplied for review, not editorial approval.",
+          "sourceID": "source:wiktionary:3377942:93326111"
+        }
+      ],
+      "gloss": "to throw away, to throw out, to discard",
+      "id": "sense:wiktionary:rmy-I:b15abb6a77c1e042",
+      "language": "en",
+      "lexemeID": "lexeme:wiktionary:rmy-I",
+      "prepositions": [],
+      "register": "unspecified",
+      "review": {
+        "status": "needsReview"
+      },
+      "revision": 1,
+      "variety": "arabicUnspecified"
+    },
+    {
+      "citations": [
+        {
+          "accessedAt": "2026-10-19",
+          "coverage": "sense",
+          "locator": "Arabic / selected verb / to [[shoot]] {{+obj|ar|acc<at whom> + :بِ<with what>}}",
+          "note": "Pinned Arabic verb section; evidence supplied for review, not editorial approval.",
+          "sourceID": "source:wiktionary:3377942:93326111"
+        }
+      ],
+      "gloss": "to shoot",
+      "id": "sense:wiktionary:rmy-I:9321da647e11969b",
+      "language": "en",
+      "lexemeID": "lexeme:wiktionary:rmy-I",
+      "prepositions": [],
+      "register": "unspecified",
+      "review": {
+        "status": "needsReview"
+      },
+      "revision": 1,
+      "variety": "arabicUnspecified"
+    },
+    {
+      "citations": [
+        {
+          "accessedAt": "2026-10-19",
+          "coverage": "sense",
+          "locator": "Arabic / selected verb / to baselessly [[accuse]], to [[defame]]",
+          "note": "Pinned Arabic verb section; evidence supplied for review, not editorial approval.",
+          "sourceID": "source:wiktionary:3377942:93326111"
+        }
+      ],
+      "gloss": "to baselessly accuse, to defame",
+      "id": "sense:wiktionary:rmy-I:f86fd64fa2ae0b3c",
+      "language": "en",
+      "lexemeID": "lexeme:wiktionary:rmy-I",
+      "prepositions": [],
+      "register": "unspecified",
+      "review": {
+        "status": "needsReview"
+      },
+      "revision": 1,
+      "variety": "arabicUnspecified"
+    },
+    {
+      "citations": [
+        {
+          "accessedAt": "2026-10-19",
+          "coverage": "sense",
+          "locator": "Arabic / selected verb / to [[eat]]; to [[consume]] (food)",
+          "note": "Pinned Arabic verb section; evidence supplied for review, not editorial approval.",
+          "sourceID": "source:wiktionary:1023329:92969028"
+        }
+      ],
+      "gloss": "to eat; to consume (food)",
+      "id": "sense:wiktionary:akl-I:7c1277edf47afe3f",
+      "language": "en",
+      "lexemeID": "lexeme:wiktionary:akl-I",
+      "prepositions": [],
+      "register": "unspecified",
+      "review": {
+        "status": "needsReview"
+      },
+      "revision": 1,
+      "variety": "arabicUnspecified"
+    }
+  ],
+  "sources": [
+    {
+      "attribution": "Wiktionary contributors, كتب, revision 92727926",
+      "id": "source:wiktionary:250722:92727926",
+      "licenseIdentifier": "CC-BY-SA-4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "note": "Adapted Arabic verb definitions: wiki links and display markup removed; usage labels and argument frames retained in review.json. Transliteration is a local draft. Quotations, audio and generated tables excluded.",
+      "reuseStatus": "licensedWithConditions",
+      "snapshot": "92727926",
+      "title": "Wiktionary contributors, كتب, revision 92727926",
+      "url": "https://en.wiktionary.org/w/index.php?title=%D9%83%D8%AA%D8%A8&oldid=92727926"
+    },
+    {
+      "attribution": "Wiktionary contributors, كاتب, revision 92999325",
+      "id": "source:wiktionary:1142808:92999325",
+      "licenseIdentifier": "CC-BY-SA-4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "note": "Adapted Arabic verb definitions: wiki links and display markup removed; usage labels and argument frames retained in review.json. Transliteration is a local draft. Quotations, audio and generated tables excluded.",
+      "reuseStatus": "licensedWithConditions",
+      "snapshot": "92999325",
+      "title": "Wiktionary contributors, كاتب, revision 92999325",
+      "url": "https://en.wiktionary.org/w/index.php?title=%D9%83%D8%A7%D8%AA%D8%A8&oldid=92999325"
+    },
+    {
+      "attribution": "Wiktionary contributors, اكتتب, revision 93321679",
+      "id": "source:wiktionary:3314476:93321679",
+      "licenseIdentifier": "CC-BY-SA-4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "note": "Adapted Arabic verb definitions: wiki links and display markup removed; usage labels and argument frames retained in review.json. Transliteration is a local draft. Quotations, audio and generated tables excluded.",
+      "reuseStatus": "licensedWithConditions",
+      "snapshot": "93321679",
+      "title": "Wiktionary contributors, اكتتب, revision 93321679",
+      "url": "https://en.wiktionary.org/w/index.php?title=%D8%A7%D9%83%D8%AA%D8%AA%D8%A8&oldid=93321679"
+    },
+    {
+      "attribution": "Wiktionary contributors, علم, revision 93508856",
+      "id": "source:wiktionary:326892:93508856",
+      "licenseIdentifier": "CC-BY-SA-4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "note": "Adapted Arabic verb definitions: wiki links and display markup removed; usage labels and argument frames retained in review.json. Transliteration is a local draft. Quotations, audio and generated tables excluded.",
+      "reuseStatus": "licensedWithConditions",
+      "snapshot": "93508856",
+      "title": "Wiktionary contributors, علم, revision 93508856",
+      "url": "https://en.wiktionary.org/w/index.php?title=%D8%B9%D9%84%D9%85&oldid=93508856"
+    },
+    {
+      "attribution": "Wiktionary contributors, قال, revision 93448276",
+      "id": "source:wiktionary:1120524:93448276",
+      "licenseIdentifier": "CC-BY-SA-4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "note": "Adapted Arabic verb definitions: wiki links and display markup removed; usage labels and argument frames retained in review.json. Transliteration is a local draft. Quotations, audio and generated tables excluded.",
+      "reuseStatus": "licensedWithConditions",
+      "snapshot": "93448276",
+      "title": "Wiktionary contributors, قال, revision 93448276",
+      "url": "https://en.wiktionary.org/w/index.php?title=%D9%82%D8%A7%D9%84&oldid=93448276"
+    },
+    {
+      "attribution": "Wiktionary contributors, وعد, revision 92981855",
+      "id": "source:wiktionary:4538042:92981855",
+      "licenseIdentifier": "CC-BY-SA-4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "note": "Adapted Arabic verb definitions: wiki links and display markup removed; usage labels and argument frames retained in review.json. Transliteration is a local draft. Quotations, audio and generated tables excluded.",
+      "reuseStatus": "licensedWithConditions",
+      "snapshot": "92981855",
+      "title": "Wiktionary contributors, وعد, revision 92981855",
+      "url": "https://en.wiktionary.org/w/index.php?title=%D9%88%D8%B9%D8%AF&oldid=92981855"
+    },
+    {
+      "attribution": "Wiktionary contributors, رمى, revision 93326111",
+      "id": "source:wiktionary:3377942:93326111",
+      "licenseIdentifier": "CC-BY-SA-4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "note": "Adapted Arabic verb definitions: wiki links and display markup removed; usage labels and argument frames retained in review.json. Transliteration is a local draft. Quotations, audio and generated tables excluded.",
+      "reuseStatus": "licensedWithConditions",
+      "snapshot": "93326111",
+      "title": "Wiktionary contributors, رمى, revision 93326111",
+      "url": "https://en.wiktionary.org/w/index.php?title=%D8%B1%D9%85%D9%89&oldid=93326111"
+    },
+    {
+      "attribution": "Wiktionary contributors, أكل, revision 92969028",
+      "id": "source:wiktionary:1023329:92969028",
+      "licenseIdentifier": "CC-BY-SA-4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "note": "Adapted Arabic verb definitions: wiki links and display markup removed; usage labels and argument frames retained in review.json. Transliteration is a local draft. Quotations, audio and generated tables excluded.",
+      "reuseStatus": "licensedWithConditions",
+      "snapshot": "92969028",
+      "title": "Wiktionary contributors, أكل, revision 92969028",
+      "url": "https://en.wiktionary.org/w/index.php?title=%D8%A3%D9%83%D9%84&oldid=92969028"
+    }
+  ]
+}
