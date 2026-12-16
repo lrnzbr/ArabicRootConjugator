@@ -179,10 +179,10 @@ struct TranslationSuggestionView: View {
     var body: some View {
         Form {
             Section("Your translation") {
-                TextField("Three root consonants", text: $root)
-                TextField("Arabic word", text: $lemma)
-                TextField("English translation", text: $translation, axis: .vertical)
-                TextField("Source, usage example or explanation", text: $evidence, axis: .vertical)
+                TextField("Three root consonants", text: $root).accessibilityLabel("Three root consonants").textInputAutocapitalization(.never).autocorrectionDisabled()
+                TextField("Arabic word", text: $lemma).accessibilityLabel("Arabic word").textInputAutocapitalization(.never).autocorrectionDisabled()
+                TextField("English translation", text: $translation, axis: .vertical).accessibilityLabel("English translation")
+                TextField("Source, usage example or explanation", text: $evidence, axis: .vertical).accessibilityLabel("Source, usage example or explanation")
             }.disabled(sending || sent)
             Section {
                 Text("A trusted expert will review your suggestion before it is published. Keep source details specific enough to check.")
@@ -194,7 +194,7 @@ struct TranslationSuggestionView: View {
                         do {
                             try await Self.service.submitTranslation(id: submissionID, root: RootInput.normalize(root), lemma: lemma, translation: translation, evidence: evidence)
                             sent = true; message = "Thank you. Your translation is awaiting expert review."
-                        } catch { message = "Could not confirm delivery. Keep this screen open and retry the same suggestion when connected." }
+                        } catch { message = ((error as? FeedbackError)?.errorDescription ?? "Could not confirm delivery. Keep this screen open and retry the same suggestion when connected.").replacingOccurrences(of: "report", with: "suggestion") }
                     }
                 }.disabled(sending || sent || translation.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty || evidence.count < 3 || !RootInput.isRoot(RootInput.normalize(root)) || lemma.isEmpty)
             }

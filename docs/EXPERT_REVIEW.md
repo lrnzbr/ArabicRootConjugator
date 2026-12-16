@@ -43,3 +43,13 @@ Public dictionary browsing uses `search_published_translations` for literal, par
 
 
 The extraction validator now preserves a printed Arabic entry when the source omits Latin transliteration. Missing transcription stays empty and the detail UI says “Transliteration not recorded”; no Latin form is invented. Saved quarantined model results can be revalidated against the corrected rules without paying for another extraction. The first recovery restored five candidates, which entered the same expert-review queue. Future worker SIGTERM requests finish the active page and its submission sync before stopping, so upgrades can resume cleanly.
+
+
+## Native runtime verification
+
+The iPhone 17e simulator's Community screen and new-translation navigation were exercised through accessibility-driven controls. Root and lemma accepted Arabic text, missing evidence kept Send disabled, and a sourced جلس / “To sit” suggestion reached “Sent for expert review” after filling every required field. The native form now gives each field an explicit accessibility label and shows the actual category of connection/authentication error rather than one generic failure message.
+
+Use a signed simulator build for authentication/Keychain runtime tests. `scripts/build-ios.sh` remains an unsigned compile baseline; its artifact is not proof that authentication works. A fresh `xcodebuild` simulator build with `CODE_SIGNING_ALLOWED=YES CODE_SIGN_IDENTITY=-` was installed for the successful runtime test. Do not add device-only entitlements to a simulator app. No Keychain data or earlier reports were deleted for the test.
+
+
+Live native receipt: `ecf40346-afb7-458c-84b8-1aecf742c849`, root/lemma جلس, English translation “To sit”, status pending. A pre-test query found zero matches for the unique evidence marker; the later query found exactly one. It is absent from the public table. This confirms native submission, not expert approval or publication. No production content was approved merely for testing.
