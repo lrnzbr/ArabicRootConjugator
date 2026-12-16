@@ -94,3 +94,12 @@ Native archive tests pass 11 persistence/recovery checks; portal tests cover imm
 The native persistence test also ran on a signed iPhone 17e simulator: the app was terminated immediately after saving suggestion `cb7de08d-ae6a-4913-ae92-0e71e6e43fe7`, while its submitted flag was false. After relaunch the inbox showed the original جلس / “To sit down” suggestion waiting to send. Retrying retained that ID; exactly one matching hosted pending row was verified, it remained absent from public translations, and confirmed delivery persisted in the native archive. This is a simulator result, not a TestFlight installation test.
 
 Production Auth settings were checked read-only: email signup and anonymous signup are enabled, email confirmation is required, and signup is not disabled. Actual confirmation-email delivery remains unverified; no email was sent merely to claim that check passed.
+
+
+## Homographs and incomplete morphology
+
+The local candidate store preserves separate printed occurrences/readings of the same unvocalized lemma, including numbered homographs. New variants are linked to their earlier candidate instead of replacing it; exact replays remain idempotent, while inconsistent reruns of the same occurrence stay quarantined. Optional extracted vowel pairs outside the six supported regular Form I classes do not discard an otherwise sourced word: the regular class stays unset and the original proposal is retained as an explicit expert-review warning. This never enables regular conjugation from an unsupported class.
+
+New review payloads include the printed-headword quote, extraction notes, related occurrence and morphology warnings. A per-candidate format ledger retains the original payload/UUID scheme for previously submitted candidates, so this additional context does not duplicate or silently replace existing submissions. Older submissions keep their original evidence.
+
+Revalidating saved results recovered four candidates (three distinct source occurrences plus one with unsupported optional morphology). A separate literal quote-spacing correction recovered another candidate after comparing PDF page 49 and its text layer; the raw model output was retained and the repair recorded in the local audit. All recovered meanings entered pending expert review rather than public publication.

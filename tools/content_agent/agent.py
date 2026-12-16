@@ -5,6 +5,7 @@ from __future__ import annotations
 import argparse
 import base64
 import contextlib
+import copy
 import datetime as dt
 import fcntl
 import hashlib
@@ -134,6 +135,12 @@ class Store:
             payload text not null, search_text text not null,
             decision text not null default 'pending' check(decision in ('pending','accepted','rejected')),
             reviewer text, reviewed_at text, review_note text);
+        create table if not exists candidate_relations(
+            candidate_id text primary key references candidates(id),
+            related_candidate_id text not null references candidates(id), reason text not null);
+        create table if not exists candidate_warnings(
+            candidate_id text not null references candidates(id), field text not null,
+            proposal text not null, reason text not null, primary key(candidate_id,field,proposal));
         create table if not exists metadata_packages(
             id text primary key, payload text not null, created_at text not null);
         create table if not exists audit(
@@ -202,24 +209,40 @@ class Store:
         valid, rejected = [], []
         for index, entry in enumerate(result["entries"]):
             try:
+                entry, warnings = prepare_review_entry(entry)
                 validate_entry(entry, pages, job["page"])
-                valid.append(entry)
+                valid.append((entry, warnings))
             except (AgentError, TypeError, KeyError, ValueError) as e:
                 rejected.append({"index": index, "reason": str(e)})
         with self.db:
-            for entry in valid:
-                # Same source/root/lemma/vowels/form = one lexical candidate. An
-                # inconsistent rerun is quarantined, never silently overwritten.
+            for entry, warnings in valid:
+                # Keep legacy identities, but distinguish separately printed
+                # homographs without overwriting an earlier extraction.
                 identity = {k: entry[k] for k in ("root", "lemma", "formNumber", "vowelClass")}
+                if warnings: identity["reviewWarnings"] = warnings
                 cid = "candidate:" + digest(job["source_id"] + packed(identity))[:28]
                 payload = packed(entry)
-                old = self.db.execute("select payload from candidates where id=?", (cid,)).fetchone()
+                old = self.db.execute("select payload,page from candidates where id=?", (cid,)).fetchone()
+                related = None
                 if old and old["payload"] != payload:
-                    rejected.append({"candidateID": cid, "reason": "Conflicting extraction of an existing candidate; retained original"})
-                    continue
+                    previous = json.loads(old["payload"])
+                    occurrence = lambda page, item: [page, normalized(item["headwordQuote"]), normalized(item["transliteration"])]
+                    if occurrence(old["page"], previous) == occurrence(job["page"], entry):
+                        rejected.append({"candidateID": cid, "reason": "Conflicting extraction of an existing candidate; retained original"})
+                        continue
+                    related = cid
+                    cid = "candidate:" + digest(job["source_id"] + packed(identity) + packed(occurrence(job["page"], entry)))[:28]
+                    variant = self.db.execute("select payload from candidates where id=?", (cid,)).fetchone()
+                    if variant and variant["payload"] != payload:
+                        rejected.append({"candidateID": cid, "reason": "Conflicting extraction of a source occurrence; retained original"})
+                        continue
                 self.db.execute("insert or ignore into candidates(id,job_id,source_id,page,root,lemma,form,payload,search_text) values(?,?,?,?,?,?,?,?,?)",
                     (cid, job["id"], job["source_id"], job["page"], entry["root"], entry["lemma"], entry["formNumber"], payload,
                      " ".join([entry["root"], entry["lemma"], *[s["gloss"] for s in entry["senses"]]])))
+                if related:
+                    self.db.execute("insert or ignore into candidate_relations values(?,?,?)",(cid,related,"Distinct printed headword occurrence or reading"))
+                for warning in warnings:
+                    self.db.execute("insert or ignore into candidate_warnings values(?,?,?,?)",(cid,warning["field"],packed(warning["proposal"]),warning["reason"]))
             self.db.execute("update jobs set status='completed',finished_at=?,rejections=?,result_sha256=?,error=null where id=?",
                 (now(), packed(rejected), digest(packed(result)), job["id"]))
             self.audit("job_completed", {"jobID": job["id"], "validEntries": len(valid), "rejections": rejected, "skipped": result["skipped"]})
@@ -425,6 +448,18 @@ def evidence(page, quote, pages):
     text(quote, "evidence quote")
     if normalized(quote) not in normalized(pages[page]):
         raise AgentError("Evidence quote is absent from the registered source text")
+
+
+def prepare_review_entry(value):
+    """Preserve lexical evidence when optional morphology needs human review."""
+    if not isinstance(value, dict): return value, []
+    vowels=value.get("vowelClass")
+    if (value.get("formNumber")==1 and isinstance(vowels,dict) and set(vowels)=={"perfect","imperfect"}
+        and all(isinstance(v,str) and v in {"a","i","u"} for v in vowels.values())
+        and (vowels["perfect"],vowels["imperfect"]) not in {("a","u"),("a","i"),("a","a"),("i","a"),("i","i"),("u","u")}):
+        entry=copy.deepcopy(value);entry["vowelClass"]=None
+        return entry,[{"field":"vowelClass","proposal":vowels,"reason":"Extracted pair does not fit supported regular Form I classes; expert review required. No regular class assigned."}]
+    return value,[]
 
 
 def validate_entry(entry, pages, target):

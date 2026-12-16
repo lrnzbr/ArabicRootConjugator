@@ -37,6 +37,19 @@ class ReviewSyncTests(unittest.TestCase):
    self.assertEqual(self.store.db.execute('select count(*) from review_receipts').fetchone()[0],0)
    self.sync.sync()
   self.assertEqual(len(self.remote),1);self.assertEqual(self.calls[0],self.calls[1])
+ def test_new_candidates_include_context_without_changing_legacy_payloads(self):
+  e=fixtures.entry();e.update(root='جلس',lemma='جلس',transliteration='jalasa',headwordQuote='جلس jalasa i to sit',vowelClass={'perfect':'a','imperfect':'i'},notes='Synthetic uncertainty for expert review')
+  e['senses'][0].update(gloss='to sit',evidenceQuote='to sit')
+  with self.store.db:self.store.db.execute('update pages set text=text||? where page=1',(' '+e['headwordQuote'],))
+  job=self.store.db.execute('select * from jobs limit 1').fetchone();self.store.finish(job,{'entries':[e],'skipped':[]})
+  with patch.object(self.sync,'request',side_effect=self.request):self.sync.sync()
+  payloads=[body['p_payload'] for path,body in self.calls]
+  legacy=next(p for p in payloads if p['root']=='درس');new=next(p for p in payloads if p['root']=='جلس')
+  self.assertNotIn('headwordEvidence',legacy)
+  self.assertEqual(new['headwordEvidence'],e['headwordQuote']);self.assertEqual(new['extractionNotes'],e['notes'])
+  again=ReviewSync(self.store);again.token=lambda:'synthetic-session-token'
+  with patch.object(again,'request') as request:again.sync();request.assert_not_called()
+
  def test_wrong_receipt_is_not_recorded(self):
   with patch.object(self.sync,'request',return_value='wrong-id'):
    with self.assertRaises(AgentError):self.sync.sync()

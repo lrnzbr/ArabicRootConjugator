@@ -150,6 +150,26 @@ class ContentAgentTests(unittest.TestCase):
         lexeme=next(l for l in draft['lexemes'] if 'candidate:' in l['id'])
         self.assertEqual(lexeme['transliteration'],'')
 
+    def test_distinct_headword_occurrences_preserve_homographs_and_replay(self):
+        original=entry();self.complete(original)
+        second=entry();second['headwordQuote']=ROOT+' darasa u to learn';second['senses'][0]['gloss']='to learn';second['senses'][0]['evidenceQuote']='to learn'
+        with self.store.db:self.store.db.execute('update pages set text=text||? where page=1',(' '+second['headwordQuote'],))
+        self.assertEqual(self.complete(second)['rejections'],[])
+        self.assertEqual(self.complete(second)['rejections'],[])
+        self.assertEqual(self.store.db.execute('select count(*) from candidates').fetchone()[0],2)
+        self.assertEqual(self.store.db.execute('select count(*) from candidate_relations').fetchone()[0],1)
+        glosses=[json.loads(r[0])['senses'][0]['gloss'] for r in self.store.db.execute('select payload from candidates')]
+        self.assertCountEqual(glosses,['to study','to learn'])
+
+    def test_unsupported_optional_vowels_preserve_word_without_regular_class(self):
+        x=entry();x['vowelClass']={'perfect':'u','imperfect':'a'}
+        self.assertEqual(self.complete(x)['rejections'],[])
+        stored=json.loads(self.store.db.execute('select payload from candidates').fetchone()[0])
+        self.assertIsNone(stored['vowelClass'])
+        warning=self.store.db.execute('select field,proposal from candidate_warnings').fetchone()
+        self.assertEqual(warning['field'],'vowelClass');self.assertEqual(json.loads(warning['proposal']),x['vowelClass'])
+        self.assertEqual(x['vowelClass'],{'perfect':'u','imperfect':'a'})
+
     def test_json_and_page_ranges(self):
         self.assertEqual(agent.parse_pages('1,3-5'),[1,3,4,5])
         with self.assertRaises(agent.AgentError):agent.parse_pages('5-3')

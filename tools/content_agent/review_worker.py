@@ -11,6 +11,12 @@ class ReviewSync:
   self.store=store;self.config=json.loads((REPO/'config/feedback-config.json').read_text());self.path=store.state/'review-session.json'
   self.session=json.loads(self.path.read_text()) if self.path.exists() else None
   store.db.execute('create table if not exists review_receipts(submission_id text primary key,candidate_id text not null,received_at text not null default current_timestamp)')
+  store.db.execute('create table if not exists review_candidate_formats(candidate_id text primary key references candidates(id),format integer not null check(format in (1,2)))')
+  store.db.execute('create table if not exists review_settings(key text primary key,value text not null)')
+  with store.db:
+   if not store.db.execute("select 1 from review_settings where key='candidate-formats-initialized'").fetchone():
+    store.db.execute('insert or ignore into review_candidate_formats select id,1 from candidates')
+    store.db.execute("insert into review_settings values('candidate-formats-initialized','2')")
  def request(self,path,body=None,token=None):
   h={'apikey':self.config['publishableKey'],'Content-Type':'application/json'}
   if token:h['Authorization']='Bearer '+token
@@ -35,6 +41,14 @@ class ReviewSync:
      evidence=f"{source['title']}; PDF page {sense['evidencePage']}; SHA256 {source['sha256']}; "+sense['evidenceQuote'],
      formNumber=data['formNumber'],transliteration=data['transliteration'],vowelClass=data['vowelClass'],
      metadata=sense['tags'],sourceSHA256=source['sha256'],pdfPage=sense['evidencePage'],candidateID=row['id'])
+    with self.store.db:self.store.db.execute('insert or ignore into review_candidate_formats values(?,2)',(row['id'],))
+    version=self.store.db.execute('select format from review_candidate_formats where candidate_id=?',(row['id'],)).fetchone()[0]
+    if version==2:
+     payload.update(headwordEvidence=data['headwordQuote'],extractionNotes=data['notes'])
+     relation=self.store.db.execute('select related_candidate_id,reason from candidate_relations where candidate_id=?',(row['id'],)).fetchone()
+     if relation:payload['sourceOccurrence']={'relatedCandidateID':relation[0],'reason':relation[1]}
+     warnings=self.store.db.execute('select field,proposal,reason from candidate_warnings where candidate_id=?',(row['id'],)).fetchall()
+     if warnings:payload['extractionWarnings']=[{'field':w[0],'proposal':json.loads(w[1]),'reason':w[2]} for w in warnings]
     sid=str(uuid.uuid5(uuid.NAMESPACE_URL,self.config['projectURL']+row['id']+json.dumps(payload,sort_keys=True,ensure_ascii=False)))
     if self.store.db.execute('select 1 from review_receipts where submission_id=?',(sid,)).fetchone():continue
     result=self.request('rest/v1/rpc/submit_translation',{'p_id':sid,'p_payload':payload},self.token())
