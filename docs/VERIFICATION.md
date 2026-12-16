@@ -190,3 +190,13 @@ The organizer confirms creating the two test reports separately and that this is
 - `bash scripts/build-ios.sh` succeeds for arm64 and x86_64 simulator targets with the new root catalog and metadata views.
 - Applied `private_lexical_content_catalog` through Supabase Vydrio to Juthoor `jxdwebvhkcvlicskwykx`. Imported the matching snapshot: 75 lexical records, 13 terms, zero assertions. Owner query confirmed all three existing feedback reports remain; all client roles lack schema usage. Catalog RLS-without-policy informational advisories are intentional. Existing anonymous-feedback and leaked-password advisories remain outside this change. Optional vectors SQL has not been applied; no semantic-search feature or model has been enabled.
 - No new TestFlight archive/upload or physical-device verification was performed for this content milestone. The first source-derived batch remains pending Arabic review.
+
+
+## Main consolidation and TestFlight 1.0 (5) — December 15, 2026
+
+- Fetched remote branches; there was only master, with no open PRs, other worktrees or stashes. Committed the outstanding app, content-agent, backend, test and documentation work. Renamed to main, pushed, changed the GitHub default to main, then removed master after verifying its tip was an ancestor. Full history is retained.
+- Incremented both configurations to build 5. Full check.sh, 23 PostgreSQL content catalog checks, feedback RLS/ownership/idempotency checks and concurrent daily-quota test pass. Tester CSV line endings were normalized before release.
+- Signed generic-device Release archive and local distribution export succeeded. Packaged version/build, bundle ID, 9-root/19-sense dictionary, privacy manifest, and configured Supabase URL were checked. The IPA resource equals the committed canonical resource byte-for-byte.
+- Uploaded from app-source commit df30d9a7394e5081a13e31e645ead039d9374b04. Xcode reported Uploaded package is processing, Upload succeeded, Uploaded ArabicRootTranslator, EXPORT SUCCEEDED. Final Apple processing and assignment to the existing tester group are unverified because the browser session is signed out. No new invitations/groups were created.
+- Live backend is ACTIVE_HEALTHY with anonymous sign-ins enabled. Existing three reports and owner-scoped RLS policies are intact; catalog snapshot matches the app. There are no required backend changes for this private beta.
+- Release commands, source-commit record and artifact locations are documented in RELEASE_STOPPING_POINT.md. Signed output/logs are ignored under .release-artifacts/1.0-5/; all reproducible source and scripts are committed in the repository.

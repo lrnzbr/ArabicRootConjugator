@@ -8,7 +8,7 @@ The name **Awzaan** comes from أوزان, patterns or measures, reflecting the 
 
 ## Local content agent
 
-The [local content agent](docs/CONTENT_AGENT.md) uses your existing Codex sign-in to extract bounded PDF page batches, validate evidence, retain review history and publish offline resources. The first real batch adds six draft roots and twelve meanings: the app now contains **9 roots, 13 lexemes and 19 senses**. Browse all roots in the native app or browser. New content remains pending Arabic review; this is a local source update, not a new TestFlight release.
+The [local content agent](docs/CONTENT_AGENT.md) uses your existing Codex sign-in to extract bounded PDF page batches, validate evidence, retain review history and publish offline resources. The first real batch adds six draft roots and twelve meanings: the app now contains **9 roots, 13 lexemes and 19 senses**. Browse all roots in the native app or browser. New content remains pending Arabic review and is included in the uploaded build 1.0 (5).
 
 Metadata supports independently sourced domain, register, region, variety, frequency and future custom dimensions, with nested JSON details. PostgreSQL stores the versioned private catalog in Supabase; vectors remain an optional future semantic index. See the workflow for extraction, review, metadata packages, backups and next tasks.
 
@@ -28,7 +28,7 @@ Type an Arabic root or use the wheels. Typed lookup accepts vowel marks, tatweel
 
 Flags beside meanings and forms open an issue report. Reports are saved before sending, with an outbox for retry or keeping an unsent report on-device. The friends-beta Supabase project, RLS schema, anonymous authentication, live Data API isolation/quota checks and signed native delivery/relaunch retry are verified. See [feedback beta setup](docs/FEEDBACK_BETA.md).
 
-The native app uses the Awzaan display name, first-run learner onboarding, an in-app support/privacy explanation, an Apple privacy manifest and an export-compliance declaration. CAPTCHA is deferred for the invitation-only beta. Awzaan 1.0 build 4 is installed through TestFlight and has passed the user’s selector spacing, VoiceOver and held-report/resume checks. New content-agent changes have not been distributed. See [learner beta release](docs/BETA_RELEASE.md).
+The native app uses the Awzaan display name, first-run learner onboarding, an in-app support/privacy explanation, an Apple privacy manifest and an export-compliance declaration. CAPTCHA is deferred for the invitation-only beta. Awzaan 1.0 build 5 has been signed, exported and uploaded successfully to App Store Connect; Apple reported processing at upload completion. Build 4 remains the last physical-device-tested version. See the [testing handoff](docs/RELEASE_STOPPING_POINT.md) for the release result and remaining installation/group check. See [learner beta release](docs/BETA_RELEASE.md).
 
 Choose **Imported pilot** in the dataset selector, or open [the pilot preview](http://127.0.0.1:8766/prototype/?dataset=pilot), to explore 6 roots, 8 verbs and 23 draft English senses imported from pinned Wiktionary revisions. Missing paradigms remain visibly unrecorded. The [review worksheet](data/pilot/review.csv), [credits](data/pilot/credits.html) and [import guide](docs/PILOT_IMPORT.md) are included. All pilot content awaits Arabic editorial review; the native app uses the seed plus the separate PDF-derived draft batch.
 

@@ -37,3 +37,8 @@ The prototype's local votes are a demonstration only. The native app still uses 
 The local content agent is implemented and has processed two real PDF page jobs using the existing Codex account. Native and default browser resources now include nine roots, thirteen lexemes and nineteen pending senses. The original seed remains in `data/seed/lexicon.json`; the Wiktionary pilot remains separate. Open metadata claims support domain, register, region, variety, frequency and future dimensions. The private Supabase catalog has the matching snapshot, without granting app accounts catalog access.
 
 Start with [CONTENT_AGENT.md](CONTENT_AGENT.md) for source registration, bounded runs, queue recovery, candidate review, metadata packages, safe publication and catalog sync. Local `.content-agent/` state is ignored by git; copy it separately to retain jobs and review history on another machine. No new TestFlight build was distributed for this milestone. Full checks, database constraints/isolation checks and simulator builds pass; new Arabic content still needs editorial review.
+
+
+## Testing stopping point — December 15, 2026
+
+`main` is the only local and GitHub branch and the GitHub default. No other worktrees or stashes remain. All source/tooling changes are committed and pushed. Version 1.0 (5) has passed the complete checks, both backend database suites, signed Release archive, distribution export and App Store Connect upload. Apple reported processing at completion. The browser Apple session is signed out, so final processing/tester-group availability is not independently verified. No backend setup is needed for the private beta. Follow [RELEASE_STOPPING_POINT.md](RELEASE_STOPPING_POINT.md) to install the uploaded build and run the next tests.

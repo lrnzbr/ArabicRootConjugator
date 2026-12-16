@@ -41,4 +41,17 @@ The existing anonymous-access notice reflects intended owner-scoped reports. Pri
 
 ## Release outcome
 
-Pending the archive, export and upload checks in this session. Any required manual Apple-account or tester-group step will be recorded here without claiming successful distribution.
+- Full application/data checks and both isolated backend suites passed.
+- Signed Release archive and App Store Connect distribution export passed for 1.0 (5), bundle `dev.lorenzobrown.ArabicRootTranslator`, team `L63W9QSW59`.
+- Uploaded successfully on December 15, 2026. Xcode reported **Uploaded package is processing**, **Upload succeeded**, and **EXPORT SUCCEEDED**. Apple processing completion and group availability have not been independently verified.
+- App-source commit: `df30d9a7394e5081a13e31e645ead039d9374b04`. Subsequent handoff edits affect release documentation only.
+- Exported IPA SHA-256: `3dd014e90752196009fa858df46ed94b9b2defe9599db1b4d4e8804255981260` (4,728,518 bytes). Its bundled dictionary matches the committed resource exactly.
+- Repository check: only local/remote `main`, GitHub default `main`, one worktree, no stashes, full earlier history retained. All source/tooling is committed; private state and signed artifacts remain ignored.
+- Live backend check: Juthoor ACTIVE_HEALTHY, anonymous sign-ins enabled, feedback RLS/ownership policies present, three existing reports retained, and the nine-root/nineteen-sense catalog snapshot matches the bundled dictionary. App roles have no private-catalog access.
+- The browser App Store Connect session is signed out. No new Apple invitations, groups, review submissions or tester-access changes were made. The successful upload used the existing Xcode account.
+
+### Remaining actions for the organizer
+
+- Wait for Apple to finish processing build **1.0 (5)**, then install it from TestFlight.
+- If it is not offered to your existing tester enrollment, sign in to App Store Connect → Awzaan → TestFlight and add build 5 to your existing group. Resolve any processing/compliance prompt Apple displays for this build; no such prompt was observed in the upload.
+- No Supabase migrations, keys, account reconnection or other backend setup are required for this private testing round.

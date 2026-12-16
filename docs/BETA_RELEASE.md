@@ -1,6 +1,12 @@
 # Learner beta release
 
-## Current status
+## Latest release — 1.0 (5)
+
+December 15, 2026: all source and tooling are consolidated on the sole `main` branch and pushed to GitHub. Full checks and both backend suites pass. Build 5 archived and exported successfully, and Xcode confirmed successful App Store Connect upload. Apple reported the package as processing. Tester-group availability remains unverified because the browser Apple session is signed out; no group or invitation was modified. See [release stopping point](RELEASE_STOPPING_POINT.md) for source revision, artifact fingerprint and the short organizer action list.
+
+The remainder records the earlier beta history; build 4 is the last user-tested physical-device version.
+
+## Historical status
 
 The native project is prepared for a private TestFlight build under the **Awzaan** display name. It has a 1024px opaque app icon, first-run learner onboarding, an in-app support and privacy explanation, an Apple privacy manifest, and an export-compliance declaration for its use of Apple-provided HTTPS encryption. The App Store Connect record uses the name **Awzaan** with the subtitle **Arabic Root Dictionary**. A fresh Release archive for Awzaan 1.0 build 3 succeeded on October 26, 2026 and passed Xcode's store-oriented bundle validation. Xcode exported a local 4.4 MB IPA with a Cloud Managed Apple Distribution certificate, the App Store provisioning profile for `dev.lorenzobrown.ArabicRootTranslator`, `beta-reports-active = true`, and symbols enabled. The same candidate was uploaded successfully and completed Apple processing with TestFlight status **Ready to Submit**, expiring in 90 days. Changing the bundle identifier would create a different App Store app and must be an explicit release decision.
 
