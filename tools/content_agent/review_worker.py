@@ -2,7 +2,7 @@
 """Extract queued PDF pages and submit through the same authenticated learner RPC.
 No service key, role-grant capability or publication endpoint is used here.
 """
-import argparse,json,os,sqlite3,sys,time,uuid,urllib.request,urllib.error
+import argparse,json,os,signal,sqlite3,sys,time,uuid,urllib.request,urllib.error
 from pathlib import Path
 from agent import Store,AgentError,REPO,atomic_json
 
@@ -43,7 +43,14 @@ class ReviewSync:
     sent+=1
   print(json.dumps({'submittedForExpertReview':sent}),flush=True)
 
+STOP_REQUESTED=False
+def request_stop(signum,frame):
+ global STOP_REQUESTED
+ STOP_REQUESTED=True
+ print(json.dumps({"stoppingAfterCurrentPage":True}),flush=True)
+
 def main():
+ signal.signal(signal.SIGTERM,request_stop)
  p=argparse.ArgumentParser(description=__doc__);p.add_argument('--state',type=Path,default=REPO/'.content-agent');p.add_argument('--extract',action='store_true');p.add_argument('--max-pages',type=int,default=941);p.add_argument('--identity',action='store_true');a=p.parse_args()
  store=Store(a.state);sync=ReviewSync(store)
  if a.identity:
@@ -52,6 +59,7 @@ def main():
  if a.extract:
   errors=0
   for _ in range(a.max_pages):
+   if STOP_REQUESTED:break
    if not store.db.execute("select 1 from jobs where status in ('queued','running') limit 1").fetchone():break
    try:store.run(1,timeout=300);sync.sync();errors=0
    except Exception as e:

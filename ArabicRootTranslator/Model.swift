@@ -564,7 +564,7 @@ enum LexiconImporter {
         }
         for lexeme in d.lexemes {
             require(rootIDs.contains(lexeme.rootID) && (1...10).contains(lexeme.formNumber), "lexeme \(lexeme.id): unknown root or invalid form")
-            require(nonempty(lexeme.lemma) && nonempty(lexeme.transliteration), "lexeme \(lexeme.id): lemma and transliteration required")
+            require(nonempty(lexeme.lemma), "lexeme \(lexeme.id): lemma required")
             if lexeme.attestation == .attested {
                 require(lexeme.citations.contains { $0.coverage == .lexeme } && lexeme.review.status == .approved, "lexeme \(lexeme.id): attestation needs lexical evidence and approved review")
             }

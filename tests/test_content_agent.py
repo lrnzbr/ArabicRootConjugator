@@ -143,6 +143,13 @@ class ContentAgentTests(unittest.TestCase):
         self.assertEqual(a.read_bytes(),b'original canonical')
         self.assertEqual(b.read_bytes(),b'original projection')
 
+    def test_missing_transliteration_does_not_discard_sourced_meaning(self):
+        x=entry();x['transliteration']=''
+        self.assertEqual(self.complete(x)['rejections'],[])
+        draft=self.store.document(json.loads((REPO/'data/seed/lexicon.json').read_text()),True)
+        lexeme=next(l for l in draft['lexemes'] if 'candidate:' in l['id'])
+        self.assertEqual(lexeme['transliteration'],'')
+
     def test_json_and_page_ranges(self):
         self.assertEqual(agent.parse_pages('1,3-5'),[1,3,4,5])
         with self.assertRaises(agent.AgentError):agent.parse_pages('5-3')

@@ -432,8 +432,10 @@ def validate_entry(entry, pages, target):
     root = entry["root"]
     if not isinstance(root, str) or len(root) != 3 or not set(root) <= RADICALS:
         raise AgentError("Not a canonical triliteral root")
-    for name in ("lemma", "transliteration", "headwordQuote"):
+    for name in ("lemma", "headwordQuote"):
         text(entry[name], name)
+    if not isinstance(entry["transliteration"], str) or len(entry["transliteration"]) > 4000:
+        raise AgentError("Invalid transliteration")
     if type(entry["formNumber"]) is not int or not 1 <= entry["formNumber"] <= 10:
         raise AgentError("Invalid verb form")
     evidence(target, entry["headwordQuote"], pages)

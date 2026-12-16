@@ -13,7 +13,7 @@ struct VerbTensesView: View {
             VStack(alignment: .leading, spacing: 25) {
                 Eyebrow(text: "\(entry.displayRoot) / Form \(form.roman)")
                 Text(form.arabic).font(.system(size: 66)).frame(maxWidth: .infinity).padding(.top, 15)
-                Text(form.transliteration).font(.subheadline.monospaced()).foregroundStyle(Palette.muted).frame(maxWidth: .infinity)
+                Text(form.transliteration.isEmpty ? "Transliteration not recorded" : form.transliteration).font(.subheadline.monospaced()).foregroundStyle(Palette.muted).frame(maxWidth: .infinity)
                 Text(form.meaning).font(.system(size: 38, design: .serif))
                 Button { reportContext = .meaning(entry: entry, form: form) } label: { Label("Report this meaning", systemImage: "flag") }.font(.footnote)
                 if let metadata = form.metadata, !metadata.isEmpty {
