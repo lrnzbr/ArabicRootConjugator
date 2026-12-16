@@ -16,6 +16,7 @@ def call(verb,*args,stdin=None):
  d=json.loads(r.stdout)
  if not d.get('ok'):raise RuntimeError(d)
  steps+=1
+ if steps%20==0:print(json.dumps({'browserActionsCompleted':steps}),flush=True)
  return d['result']
 def fill(selector,value):return call('fill','--selector',selector,'--value-stdin',stdin=value)
 def click(selector):return call('click','--selector',selector)
@@ -31,6 +32,7 @@ def suggest(text):
  for name,value in {'root':'درس','lemma':'درس','translation':text,'language':'en','evidence':'Synthetic local browser test only; not a production dictionary claim.'}.items():fill('#content form [name='+name+']',value)
  click('#content form button');wait('Sent for expert review.');assert_text(text)
 
+call('snapshot','--interactive')
 # Contributor submission and ownership-aware status.
 login('learner@review.test');suggest('Local QA study');assert_text('Awaiting expert review');logout()
 # Registration/confirmation/application (fake Auth, real application RPC and RLS).

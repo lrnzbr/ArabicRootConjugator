@@ -70,3 +70,13 @@ python3 scripts/check-review-browser.py --page BROWSER_PAGE_ID --port 8768
 ```
 
 The QA server binds only to 127.0.0.1, serves only the portal assets and a synthetic configuration, and uses a disposable network-isolated Docker PostgreSQL container. It never contacts Supabase or sends email. Synthetic accounts end in `@review.test`; their local-only password is printed at startup. Stop the server with Ctrl-C or SIGTERM to remove the container. Never point the browser test at the production portal; every input action includes a localhost URL guard.
+
+
+## Backend hardening
+
+Apply bootstrap SQL in this order for a fresh environment: `backend/review_schema.sql`, `backend/review_search.sql`, `backend/review_hardening.sql`. All three are deployed to Juthoor. The public review RPC signatures stay unchanged, but their wrappers are SECURITY INVOKER; guarded privileged implementations live in `review_private`. Both layers restrict execution to authenticated callers and private implementations continue to enforce UID, confirmed-account and trusted-role checks. RLS identity/role predicates use scalar subqueries so they can be evaluated once per query rather than once per row.
+
+The hardened schema passes 56 PostgreSQL checks, including absence of SECURITY DEFINER review functions in the public schema and denial of anonymous calls to public/private identity RPCs. Live checks confirm the PDF contributor retains agent-only access. Post-deployment advisors no longer report public privileged RPCs or per-row Auth initialization. Remaining generic anonymous-access notices reflect intended owner-scoped contributor reads or confirmed-role checks, not anonymous expert access; leaked-password protection is a separate Auth configuration notice. See [Supabase RLS advisor](https://supabase.com/docs/guides/database/database-advisors?queryGroups=lint&lint=0012_auth_allow_anonymous_sign_ins) and [password protection](https://supabase.com/docs/guides/auth/password-security#password-strength-and-leaked-password-protection).
+
+
+A fresh isolated browser regression against the hardened schema passed all 114 actions (the initial snapshot plus the full contributor/signup/admin/expert/public workflow). The QA server and disposable container were then stopped. Production email delivery and the organizer's first admin activation remain unverified and require the organizer's confirmed account.

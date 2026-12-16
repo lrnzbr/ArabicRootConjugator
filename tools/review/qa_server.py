@@ -108,7 +108,7 @@ def main():
   else:raise RuntimeError('QA PostgreSQL did not become ready')
   sql("create role anon;create role authenticated;create schema auth;create table auth.users(id uuid primary key,email text,email_confirmed_at timestamptz,is_anonymous boolean);create function auth.uid() returns uuid language sql as $$ select nullif(current_setting('request.jwt.claim.sub',true),'')::uuid $$;grant usage on schema auth to authenticated;grant execute on function auth.uid() to authenticated;")
   for email,uid in USERS.items():sql('insert into auth.users values('+literal(uid)+','+literal(email)+',now(),false);')
-  sql((REPO/'backend/review_schema.sql').read_text());sql((REPO/'backend/review_search.sql').read_text())
+  sql((REPO/'backend/review_schema.sql').read_text());sql((REPO/'backend/review_search.sql').read_text());sql((REPO/'backend/review_hardening.sql').read_text())
   sql('insert into review_private.members(user_id,role) values('+literal(USERS['admin@review.test'])+",'admin');")
   server=ThreadingHTTPServer(('127.0.0.1',a.port),Handler)
   def stop(signum,frame):raise KeyboardInterrupt()

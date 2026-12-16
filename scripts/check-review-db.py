@@ -20,6 +20,10 @@ try:
  for k,v in ids.items():sql(f"insert into auth.users values('{v}',now(),false);")
  sql((root/'backend/review_schema.sql').read_text())
  sql((root/'backend/review_search.sql').read_text())
+ sql((root/'backend/review_hardening.sql').read_text())
+ assert sql("select count(*) from pg_proc p join pg_namespace n on n.oid=p.pronamespace where n.nspname='public' and p.prosecdef;")=='0'
+ sql("select public.review_identity();",role='anon',ok=False)
+ sql("select review_private.review_identity();",role='anon',ok=False)
  sql(f"insert into review_private.members(user_id,role) values('{ids['admin']}','admin'),('{ids['agent']}','agent');")
  sql("select public.apply_as_expert('Test expert','Synthetic qualifications only');",actor='expert')
  sql(f"select public.manage_expert('{ids['expert']}','approved','Synthetic expert approval');",actor='learner',ok=False)
