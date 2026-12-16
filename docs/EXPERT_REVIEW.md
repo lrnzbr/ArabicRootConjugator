@@ -32,4 +32,4 @@ The background run's PID and log are `.content-agent/review-worker.pid` and `.co
 
 ## Remaining verification
 
-Portal hosting, browser signup/review/admin walkthroughs, bootstrap of the organizer's confirmed admin account, native runtime tests, complete PDF processing/skip accounting, and larger/concurrent moderation tests remain required. No completion of the full feature goal is claimed yet.
+The portal is deployed at https://lrnzbr.github.io/ArabicRootConjugator/portal/ and its public landing/account controls were checked in a browser. Authenticated signup/review/admin walkthroughs, bootstrap of the organizer's confirmed admin account, native runtime tests, complete PDF processing/skip accounting, and larger/concurrent moderation tests remain required. No completion of the full feature goal is claimed yet.
