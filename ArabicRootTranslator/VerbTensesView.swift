@@ -24,6 +24,7 @@ struct VerbTensesView: View {
                         }
                     }
                 }
+                NavigationLink("Suggest another translation") { TranslationSuggestionView(root: entry.id, lemma: form.arabic) }
                 Text(form.note).foregroundStyle(Palette.muted).lineSpacing(4)
                 Eyebrow(text: "Three ways to use it")
                 VStack(spacing: 0) {

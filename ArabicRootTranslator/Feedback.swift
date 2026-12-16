@@ -157,6 +157,17 @@ actor FeedbackService {
         guard (200...299).contains(response.1.statusCode) else { throw FeedbackError.service }
         guard let receipt = try? JSONDecoder().decode(String.self, from: response.0), receipt.lowercased() == report.id else { throw FeedbackError.wrongReceipt }
     }
+    func submitTranslation(id: String, root: String, lemma: String, translation: String, evidence: String) async throws {
+        guard configuration.isConfigured else { throw FeedbackError.notConfigured }
+        let payload = ["root": root, "lemma": lemma, "translation": translation, "evidence": evidence, "language": "en"]
+        let body = try JSONSerialization.data(withJSONObject: ["p_id": id, "p_payload": payload])
+        var response = try await request(path: "rest/v1/rpc/submit_translation", body: body, token: accessToken())
+        if response.1.statusCode == 401 {
+            response = try await request(path: "rest/v1/rpc/submit_translation", body: body, token: accessToken(refresh: true))
+        }
+        guard (200...299).contains(response.1.statusCode) else { throw FeedbackError.service }
+        guard let receipt = try? JSONDecoder().decode(String.self, from: response.0), receipt.lowercased() == id.lowercased() else { throw FeedbackError.wrongReceipt }
+    }
     private func accessToken(refresh: Bool = false) async throws -> String {
         if let authenticating { return try await authenticating.value.access_token }
         if session == nil, let data = try loadSession() { session = try JSONDecoder().decode(Session.self, from: data) }

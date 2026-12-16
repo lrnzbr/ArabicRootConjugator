@@ -22,6 +22,7 @@ swiftc -module-cache-path "$check_dir/modules" ArabicRootTranslator/Model.swift 
 cmp "$check_dir/preview-data.json" prototype/preview-data.json
 swiftc -frontend -parse ArabicRootTranslator/Model.swift ArabicRootTranslator/SoundFormIMorphology.swift ArabicRootTranslator/RootSearch.swift ArabicRootTranslator/ArabicRootTranslator/*.swift ArabicRootTranslator/*View.swift
 node --check prototype/app.js
+node --check portal/app.mjs
 PYTHONDONTWRITEBYTECODE=1 python3 -m unittest discover -s tests -p 'test_pilot_import.py'
 python3 scripts/import_wiktionary.py check
 "$check_dir/lexicon-tool" validate data/pilot/lexicon.json

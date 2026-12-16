@@ -1,0 +1,52 @@
+const $=s=>document.querySelector(s), content=$('#content'),status=$('#status');
+let config,session=JSON.parse(sessionStorage.getItem('awzaan.review.session')||'null'),identity={},view='public',busy=false;
+const el=(tag,text)=>Object.assign(document.createElement(tag),{textContent:text??''});
+function message(s){status.textContent=s;}
+async function request(path,body,authenticated=true,retry=true){
+ if(authenticated&&!session)throw Error('Sign in first.');
+ if(authenticated&&session.expires_at<Date.now()/1000+60)await refresh();
+ const r=await fetch(config.projectURL+'/'+path,{method:body===undefined?'GET':'POST',headers:{apikey:config.publishableKey,'Content-Type':'application/json',...(authenticated?{Authorization:'Bearer '+session.access_token}:{})},...(body===undefined?{}:{body:JSON.stringify(body)}),signal:AbortSignal.timeout(25000)});
+ if(r.status===401&&authenticated&&retry){await refresh();return request(path,body,true,false);}
+ const text=await r.text();let data;try{data=text?JSON.parse(text):null;}catch{throw Error('Unexpected server response.');}
+ if(!r.ok)throw Error(data?.message||data?.msg||data?.error_description||'Request could not be completed.');return data;
+}
+function save(s){session=s;if(s){s.expires_at??=Date.now()/1000+s.expires_in;sessionStorage.setItem('awzaan.review.session',JSON.stringify(s));}else sessionStorage.removeItem('awzaan.review.session');}
+async function refresh(){try{save(await request('auth/v1/token?grant_type=refresh_token',{refresh_token:session.refresh_token},false));}catch(e){save(null);throw Error('Please sign in again.');}}
+const rpc=(name,body={})=>request('rest/v1/rpc/'+name,body);
+async function account(){identity=session?await rpc('review_identity'):{};$('#identity').textContent=session?`Signed in · ${identity.admin?'Administrator':identity.expert?'Trusted expert':'Contributor'}`:'Browse publicly, or sign in to contribute.';$('#auth').hidden=!!session;$('#logout').hidden=!session;}
+async function action(fn){if(busy)return;busy=true;document.querySelectorAll('button').forEach(b=>b.disabled=true);message('Working…');try{await fn();}catch(e){message(e.message);}finally{busy=false;document.querySelectorAll('button').forEach(b=>b.disabled=false);}}
+function field(form,name,label,type='input'){const l=el('label',label),i=el(type);i.name=name;i.required=true;l.append(i);form.append(l);return i;}
+function button(parent,label,fn){const b=el('button',label);b.type='button';b.onclick=()=>action(fn);parent.append(b);return b;}
+function noteInput(parent){const label=el('label','Review explanation'),input=el('textarea');input.maxLength=4000;input.required=true;label.append(input);parent.append(label);return input;}
+async function render(){
+ document.querySelectorAll('[data-view]').forEach(b=>b.setAttribute('aria-current',String(b.dataset.view===view)));
+ content.replaceChildren();
+ if(view==='public'){
+ content.append(el('h2','Expert-approved meanings'));const search=el('input');search.placeholder='Filter by root or translation';search.setAttribute('aria-label','Filter published meanings');content.append(search);const list=el('div');content.append(list);
+ const rows=await request('rest/v1/published_translations?select=*&order=published_at.desc&limit=1000',undefined,false);
+ const draw=()=>{list.replaceChildren();const q=search.value.trim().toLocaleLowerCase();for(const r of rows.filter(r=>(r.root+' '+r.lemma+' '+r.translation).toLocaleLowerCase().includes(q))){const card=el('article');card.append(el('h3',r.root+' · '+r.lemma),el('p',r.translation),el('p','Expert approved · '+new Date(r.published_at).toLocaleDateString()));list.append(card);}if(!list.children.length)list.append(el('p','No matching approved translations yet. Drafts stay in the review queue.'));};search.oninput=draw;draw();return;
+ }
+ if(!session){content.append(el('p','Sign in above to continue. Expert applicants need a confirmed email account.'));return;}
+ if(view==='submit'){
+ content.append(el('h2','Suggest a translation'),el('p','Every suggestion is reviewed by a trusted expert before publication.'));
+ const f=el('form');field(f,'root','Three root consonants');field(f,'lemma','Arabic verb or word');field(f,'translation','Suggested translation','textarea');const lang=field(f,'language','Translation language');lang.value='en';field(f,'evidence','Source, usage example, or explanation','textarea');const id=crypto.randomUUID();const send=el('button','Send for expert review');f.append(send);f.onsubmit=e=>{e.preventDefault();action(async()=>{const d=Object.fromEntries(new FormData(f));d.root=d.root.replace(/[\sـ\u064b-\u065f\u0670]/g,'');await rpc('submit_translation',{p_id:id,p_payload:d});message('Sent for expert review.');f.reset();await render();});};content.append(f);
+ const rows=await request('rest/v1/translation_submissions?select=*&submitter_id=eq.'+identity.userID+'&order=created_at.desc&limit=100');content.append(el('h3','Your submissions'));for(const r of rows){const c=el('article');c.append(el('h3',r.payload.root+' · '+r.payload.translation),el('p',r.status),el('p',r.review_note||'Awaiting expert review'));content.append(c);}return;
+ }
+ if(view==='apply'){
+ content.append(el('h2','Apply as an Arabic expert'));const rows=await request('rest/v1/expert_applications?select=*&user_id=eq.'+identity.userID);if(rows.length){content.append(el('p','Application status: '+rows[0].status),el('p',rows[0].decision_note||'An administrator will review your qualifications.'));return;}
+ const f=el('form');field(f,'name','Your name');field(f,'qualifications','Arabic expertise, dialects, qualifications and relevant experience','textarea');f.append(el('button','Submit expert application'));f.onsubmit=e=>{e.preventDefault();action(async()=>{const d=Object.fromEntries(new FormData(f));await rpc('apply_as_expert',{p_name:d.name,p_qualifications:d.qualifications});message('Application sent. Admin approval is required.');await render();});};content.append(f);return;
+ }
+ if(view==='expert'||view==='admin'){
+ if(!(view==='admin'?identity.admin:identity.expert)){content.append(el('p',view==='admin'?'Administrator access required.':'Trusted expert access required. Apply using Become an expert.'));return;}
+ if(view==='admin'){
+ content.append(el('h2','Expert onboarding & access'));const apps=await request('rest/v1/expert_applications?select=*&order=created_at.asc&limit=1000');for(const a of apps){const c=el('article');c.append(el('h3',a.name+' · '+a.status),el('p',a.qualifications),el('p',a.user_id));const note=noteInput(c);for(const [label,d] of [['Approve expert','approved'],['Reject application','rejected'],['Suspend access','suspended']])button(c,label,async()=>{await rpc('manage_expert',{p_user_id:a.user_id,p_decision:d,p_note:note.value});message('Expert access updated.');await render();});content.append(c);}
+ }
+ content.append(el('h2',view==='admin'?'Manage submissions':'Expert review queue'));const rows=await request('rest/v1/translation_submissions?select=*&'+(view==='expert'?'status=eq.pending&':'')+'order=created_at.asc&limit=1000');
+ for(const r of rows){const c=el('article');c.append(el('h3',r.payload.root+' · '+r.payload.lemma),el('p',r.payload.translation),el('p','Status: '+r.status),el('pre',JSON.stringify(r.payload,null,2)));if(r.submitter_id===identity.userID)c.append(el('p','Another expert must review your submission.'));else{const note=noteInput(c);for(const [label,d] of [['Approve & publish','approved'],['Reject','rejected'],...(identity.admin?[['Unpublish','withdrawn']]:[])])button(c,label,async()=>{await rpc('review_translation',{p_id:r.id,p_version:r.version,p_decision:d,p_note:note.value});message('Decision saved.');await render();});}content.append(c);}if(!rows.length)content.append(el('p','The review queue is empty.'));
+ if(view==='admin'){content.append(el('h2','Audit history'));for(const a of await request('rest/v1/review_audit?select=*&order=created_at.desc&limit=100'))content.append(el('p',a.created_at+' · '+a.action+' · '+a.target_id+' · '+JSON.stringify(a.details)));}
+ }
+}
+$('#auth').onsubmit=e=>{e.preventDefault();const mode=e.submitter.value;action(async()=>{const d=Object.fromEntries(new FormData(e.target));const r=await request(mode==='signup'?'auth/v1/signup':'auth/v1/token?grant_type=password',d,false);e.target.password.value='';if(r.access_token){save(r);await account();await render();message('Signed in.');}else message('Check your email to confirm your account, then sign in here.');});};
+$('#logout').onclick=()=>action(async()=>{try{await request('auth/v1/logout',{});}finally{save(null);identity={};await account();await render();message('Signed out.');}});
+for(const b of document.querySelectorAll('[data-view]'))b.onclick=()=>action(async()=>{view=b.dataset.view;await render();message('');});
+try{const r=await fetch('../config/feedback-config.json');if(!r.ok)throw Error('Configuration unavailable.');config=await r.json();await account();await render();}catch(e){message(e.message);}

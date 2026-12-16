@@ -122,6 +122,7 @@ struct ContentView: View {
                     }.padding(24)
                 }.background(Palette.paper).navigationTitle("Saved roots")
             }.tabItem { Label("Saved", systemImage: "bookmark") }
+            NavigationStack { CommunityTranslationsView() }.tabItem { Label("Community", systemImage: "person.2") }
             NavigationStack { GuideView() }.tabItem { Label("Field notes", systemImage: "book.closed") }
         }.tint(Palette.green).foregroundStyle(Palette.green)
     }

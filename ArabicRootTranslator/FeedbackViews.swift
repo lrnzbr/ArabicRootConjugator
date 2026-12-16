@@ -159,3 +159,83 @@ struct FeedbackInboxView: View {
         }.navigationTitle("Your reports").task { await store.flush() }
     }
 }
+
+
+struct TranslationSuggestionView: View {
+    @State var root: String = ""
+    @State var lemma: String = ""
+    @State private var translation = ""
+    @State private var evidence = ""
+    @State private var submissionID = UUID().uuidString.lowercased()
+    @State private var sending = false
+    @State private var sent = false
+    @State private var message = ""
+    private static let service: FeedbackService = {
+        let c = FeedbackConfiguration.bundled
+        return FeedbackService(configuration: c,
+            loadSession: { try FeedbackKeychain.read(account: c.projectURL) },
+            saveSession: { try FeedbackKeychain.write($0, account: c.projectURL) })
+    }()
+    var body: some View {
+        Form {
+            Section("Your translation") {
+                TextField("Three root consonants", text: $root)
+                TextField("Arabic word", text: $lemma)
+                TextField("English translation", text: $translation, axis: .vertical)
+                TextField("Source, usage example or explanation", text: $evidence, axis: .vertical)
+            }.disabled(sending || sent)
+            Section {
+                Text("A trusted expert will review your suggestion before it is published. Keep source details specific enough to check.")
+                if !message.isEmpty { Text(message).accessibilityAddTraits(.updatesFrequently) }
+                Button(sending ? "Sending…" : sent ? "Sent for expert review" : "Send for expert review") {
+                    sending = true
+                    Task {
+                        defer { sending = false }
+                        do {
+                            try await Self.service.submitTranslation(id: submissionID, root: RootInput.normalize(root), lemma: lemma, translation: translation, evidence: evidence)
+                            sent = true; message = "Thank you. Your translation is awaiting expert review."
+                        } catch { message = "Could not confirm delivery. Keep this screen open and retry the same suggestion when connected." }
+                    }
+                }.disabled(sending || sent || translation.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty || evidence.count < 3 || !RootInput.isRoot(RootInput.normalize(root)) || lemma.isEmpty)
+            }
+        }.navigationTitle("Suggest a translation")
+    }
+}
+
+struct CommunityTranslationsView: View {
+    struct Published: Decodable, Identifiable {
+        var submission_id: String; var root: String; var lemma: String; var translation: String
+        var id: String { submission_id }
+    }
+    @State private var entries: [Published] = []
+    @State private var message = ""
+    @State private var query = ""
+    var body: some View {
+        List {
+            Section {
+                NavigationLink("Suggest a new translation") { TranslationSuggestionView() }
+                Link("Become an expert · Expert & admin portal", destination: URL(string: "https://lrnzbr.github.io/ArabicRootConjugator/portal/")!)
+            }
+            Section("Expert-approved community meanings") {
+                if entries.isEmpty { Text(message.isEmpty ? "No approved community meanings yet." : message) }
+                ForEach(entries.filter { query.isEmpty || ($0.root + $0.lemma + $0.translation).localizedCaseInsensitiveContains(query) }) { item in
+                    VStack(alignment: .leading, spacing: 8) {
+                        Text(item.root + " · " + item.lemma).font(.title2)
+                        Text(item.translation)
+                        Text("Approved by a trusted expert").font(.caption)
+                    }
+                }
+            }
+        }.navigationTitle("Community").searchable(text: $query).task { await load() }.refreshable { await load() }
+    }
+    private func load() async {
+        let c = FeedbackConfiguration.bundled
+        guard let url = URL(string: c.projectURL + "/rest/v1/published_translations?select=submission_id,root,lemma,translation&order=published_at.desc&limit=1000") else { return }
+        var request = URLRequest(url: url); request.setValue(c.publishableKey, forHTTPHeaderField: "apikey")
+        do {
+            let (data, response) = try await URLSession.shared.data(for: request)
+            guard let http = response as? HTTPURLResponse, http.statusCode == 200 else { throw FeedbackError.service }
+            entries = try JSONDecoder().decode([Published].self, from: data); message = ""
+        } catch { message = "Community meanings need a connection. Your bundled dictionary is available offline." }
+    }
+}
