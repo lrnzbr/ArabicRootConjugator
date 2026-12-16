@@ -53,3 +53,20 @@ Use a signed simulator build for authentication/Keychain runtime tests. `scripts
 
 
 Live native receipt: `ecf40346-afb7-458c-84b8-1aecf742c849`, root/lemma جلس, English translation “To sit”, status pending. A pre-test query found zero matches for the unique evidence marker; the later query found exactly one. It is absent from the public table. This confirms native submission, not expert approval or publication. No production content was approved merely for testing.
+
+
+## Authenticated browser workflow verification (isolated)
+
+The actual portal passed 113 browser actions against a disposable PostgreSQL database containing the production review schemas and RLS rules. Covered: contributor submission and pending status; signup/confirmation UI; expert application; denied expert access before approval; admin onboarding; expert approval and public appearance; rejection without publication; admin withdrawal; expert suspension and subsequent loss of review access; audit visibility. The final isolated database contained two submissions, zero published translations after withdrawal/rejection, one suspended expert application, and five audit events.
+
+Auth is synthetic in this harness: it verifies UI contracts and real database permissions but does not verify production confirmation-email delivery. No production roles, applications or approvals were created by this test. The organizer's confirmed account and first admin bootstrap remain required for production expert onboarding.
+
+To reproduce from a fresh fixture:
+
+```sh
+python3 tools/review/qa_server.py --port 8768
+# In another terminal, create an Orca browser tab for http://127.0.0.1:8768/portal/.
+python3 scripts/check-review-browser.py --page BROWSER_PAGE_ID --port 8768
+```
+
+The QA server binds only to 127.0.0.1, serves only the portal assets and a synthetic configuration, and uses a disposable network-isolated Docker PostgreSQL container. It never contacts Supabase or sends email. Synthetic accounts end in `@review.test`; their local-only password is printed at startup. Stop the server with Ctrl-C or SIGTERM to remove the container. Never point the browser test at the production portal; every input action includes a localhost URL guard.
