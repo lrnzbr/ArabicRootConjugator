@@ -33,3 +33,10 @@ The background run's PID and log are `.content-agent/review-worker.pid` and `.co
 ## Remaining verification
 
 The portal is deployed at https://lrnzbr.github.io/ArabicRootConjugator/portal/ and its public landing/account controls were checked in a browser. Authenticated signup/review/admin walkthroughs, bootstrap of the organizer's confirmed admin account, native runtime tests, complete PDF processing/skip accounting, and larger/concurrent moderation tests remain required. No completion of the full feature goal is claimed yet.
+
+
+## Scale and recovery verification
+
+Public dictionary browsing uses `search_published_translations` for literal, parameterized search across the complete approved database. Portal and native community views use bounded pages rather than silently limiting the dictionary to the first 1,000 records. Portal expert/application/submission queues also paginate with stable sort order. `portal/data.mjs` and its Node tests cover crossing page boundaries, ownership-filter preservation and malformed browser session recovery.
+
+`tests/test_review_sync.py` verifies that ambiguous network failures resend the same ID and source payload, completed receipts prevent duplicate sends, a wrong receipt is not recorded, and local rejection never invokes a publication/review endpoint. PostgreSQL tests additionally race two reviewers and two submissions for the final daily quota slot; only one decision or slot succeeds. Live Data API checks verify the agent has no expert/admin access and cannot apply for expertise through anonymous Auth. Public search is available without sign-in.

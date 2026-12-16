@@ -210,6 +210,10 @@ struct CommunityTranslationsView: View {
     @State private var entries: [Published] = []
     @State private var message = ""
     @State private var query = ""
+    @State private var offset = 0
+    @State private var hasNext = false
+    @State private var loading = false
+    @State private var requestID = UUID()
     var body: some View {
         List {
             Section {
@@ -218,7 +222,7 @@ struct CommunityTranslationsView: View {
             }
             Section("Expert-approved community meanings") {
                 if entries.isEmpty { Text(message.isEmpty ? "No approved community meanings yet." : message) }
-                ForEach(entries.filter { query.isEmpty || ($0.root + $0.lemma + $0.translation).localizedCaseInsensitiveContains(query) }) { item in
+                ForEach(entries) { item in
                     VStack(alignment: .leading, spacing: 8) {
                         Text(item.root + " · " + item.lemma).font(.title2)
                         Text(item.translation)
@@ -226,16 +230,39 @@ struct CommunityTranslationsView: View {
                     }
                 }
             }
-        }.navigationTitle("Community").searchable(text: $query).task { await load() }.refreshable { await load() }
+            Section {
+                HStack {
+                    Button("Previous page") { offset = max(0, offset - 50); Task { await load() } }.disabled(offset == 0 || loading)
+                    Spacer()
+                    Text("Page \(offset / 50 + 1)").font(.caption)
+                    Spacer()
+                    Button("Next page") { offset += 50; Task { await load() } }.disabled(!hasNext || loading)
+                }
+                if loading { ProgressView("Loading meanings") }
+            }
+        }.navigationTitle("Community").searchable(text: $query).task(id: query) { await load(reset: true) }.refreshable { await load(reset: true) }
     }
-    private func load() async {
+    private func load(reset: Bool = false) async {
+        if reset { offset = 0 }
+        let current = UUID(); requestID = current; loading = true
+        defer { if requestID == current { loading = false } }
         let c = FeedbackConfiguration.bundled
-        guard let url = URL(string: c.projectURL + "/rest/v1/published_translations?select=submission_id,root,lemma,translation&order=published_at.desc&limit=1000") else { return }
-        var request = URLRequest(url: url); request.setValue(c.publishableKey, forHTTPHeaderField: "apikey")
+        guard let url = URL(string: c.projectURL + "/rest/v1/rpc/search_published_translations") else { return }
+        var request = URLRequest(url: url)
+        request.httpMethod = "POST"
+        request.setValue(c.publishableKey, forHTTPHeaderField: "apikey")
+        request.setValue("application/json", forHTTPHeaderField: "Content-Type")
+        request.httpBody = try? JSONSerialization.data(withJSONObject: ["p_query": query, "p_offset": offset, "p_limit": 51])
         do {
             let (data, response) = try await URLSession.shared.data(for: request)
+            guard requestID == current else { return }
             guard let http = response as? HTTPURLResponse, http.statusCode == 200 else { throw FeedbackError.service }
-            entries = try JSONDecoder().decode([Published].self, from: data); message = ""
-        } catch { message = "Community meanings need a connection. Your bundled dictionary is available offline." }
+            let page = try JSONDecoder().decode([Published].self, from: data)
+            hasNext = page.count > 50; entries = Array(page.prefix(50)); message = ""
+        } catch {
+            guard requestID == current, !Task.isCancelled else { return }
+            entries = []; hasNext = false
+            message = "Community meanings need a connection. Your bundled dictionary is available offline."
+        }
     }
 }
