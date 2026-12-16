@@ -39,6 +39,33 @@ class ContentAgentTests(unittest.TestCase):
         job=self.store.db.execute("select * from jobs").fetchone()
         return self.store.finish(job,dict(entries=[value or entry()],skipped=[]))
 
+    def test_coverage_does_not_count_legacy_jobs_or_hide_unqueued_pages(self):
+        self.complete()
+        with self.store.db:
+            self.store.db.execute("insert into jobs(id,source_id,page,prompt_version,status) values(?,?,?,?,?)",
+                                  ('legacy-job', self.source, 2, 'old-prompt', 'completed'))
+        report=self.store.coverage();source=report['sources'][0]
+        self.assertEqual(source['currentPromptPages']['completed'],1)
+        self.assertEqual(source['missingPages'],[2])
+        self.assertFalse(source['extractionPassFinished'])
+        self.assertEqual(report['oldPromptJobCount'],1)
+        self.assertEqual(source['distinctRoots'],1)
+        self.assertEqual(report['localSubmissionReceiptCount'],0)
+
+    def test_finished_pass_still_reports_quarantines_skips_and_failed_retries(self):
+        bad=entry();bad['senses'][0]['evidenceQuote']='invented quotation'
+        self.complete(bad);self.store.enqueue(self.source,[2])
+        job=self.store.db.execute('select * from jobs where page=2').fetchone()
+        self.store.finish(job,{'entries':[],'skipped':['Synthetic noun-only page']})
+        report=self.store.coverage()['sources'][0]
+        self.assertTrue(report['extractionPassFinished'])
+        self.assertEqual(report['unresolvedPages'][0]['page'],1)
+        self.assertEqual(report['skippedMaterial'],[{'page':2,'reasons':['Synthetic noun-only page']}])
+        with self.store.db:self.store.db.execute("update jobs set status='failed',error='synthetic timeout' where page=2")
+        report=self.store.coverage()['sources'][0]
+        self.assertFalse(report['extractionPassFinished'])
+        self.assertEqual(report['unresolvedPages'][1]['error'],'synthetic timeout')
+
     def test_queue_and_candidate_replay_are_idempotent(self):
         self.assertEqual(self.store.enqueue(self.source,[1,1]),1)
         self.assertEqual(self.store.enqueue(self.source,[1]),0)

@@ -24,6 +24,7 @@ python3 tools/content_agent/review_worker.py --identity
 python3 tools/content_agent/review_worker.py          # sync extracted candidates only
 python3 tools/content_agent/review_worker.py --extract --max-pages 941
 bash scripts/content-agent.sh status
+bash scripts/content-agent.sh coverage --output .content-agent/coverage.json
 ```
 
 Every one of the 941 PDF pages is queued under the current extraction prompt. The process runs serially and submits each successfully extracted batch for review. Source page, PDF fingerprint, literal evidence and proposed metadata are preserved. Ambiguous OCR, noun-only/non-triliteral entries and unprinted derived verb headwords can be skipped; skips and rejected candidates remain in local job audit records. A completed page is not a claim of exhaustive dictionary coverage. Three consecutive extraction/sync failures stop the process for inspection. No local `publish` or expert review call is made by this worker.
@@ -32,7 +33,7 @@ The background run's PID and log are `.content-agent/review-worker.pid` and `.co
 
 ## Remaining verification
 
-The portal is deployed at https://lrnzbr.github.io/ArabicRootConjugator/portal/ and its public landing/account controls were checked in a browser. Authenticated signup/review/admin walkthroughs, bootstrap of the organizer's confirmed admin account, native runtime tests, complete PDF processing/skip accounting, and larger/concurrent moderation tests remain required. No completion of the full feature goal is claimed yet.
+The portal is deployed at https://lrnzbr.github.io/ArabicRootConjugator/portal/. Isolated authenticated browser workflows, signed native delivery/recovery, concurrent moderation and quota checks have passed as detailed below. Production confirmation-email delivery, the organizer's confirmed admin bootstrap, the full PDF pass with skip/quarantine accounting, and distribution of the native changes remain unfinished. The existing TestFlight 1.0 (5) predates these native features.
 
 
 ## Scale and recovery verification
@@ -103,3 +104,12 @@ The local candidate store preserves separate printed occurrences/readings of the
 New review payloads include the printed-headword quote, extraction notes, related occurrence and morphology warnings. A per-candidate format ledger retains the original payload/UUID scheme for previously submitted candidates, so this additional context does not duplicate or silently replace existing submissions. Older submissions keep their original evidence.
 
 Revalidating saved results recovered four candidates (three distinct source occurrences plus one with unsupported optional morphology). A separate literal quote-spacing correction recovered another candidate after comparing PDF page 49 and its text layer; the raw model output was retained and the repair recorded in the local audit. All recovered meanings entered pending expert review rather than public publication.
+
+
+## Coverage and organizer handoff
+
+`bash scripts/content-agent.sh coverage --output .content-agent/coverage.json` produces a consistent local snapshot. It counts pages only under the current prompt, separately identifies earlier jobs, lists unqueued/failed/quarantined pages, retains the latest skip reasons per page, and distinguishes local candidate decisions from hosted expert approval. Finishing the page queue does not certify exhaustive dictionary coverage. The report includes local receipt totals; verify live Supabase independently when auditing delivery. Keep the generated report with ignored private job artifacts.
+
+The organizer must register at the portal, follow the confirmation email, and provide the registered email address (never the password) so the confirmed Auth identity can be verified before first-admin activation. No backend key or GitHub integration change is needed for ordinary contributions. After activation, expert applicants register and submit qualifications through Become an expert; the organizer approves them through Admin.
+
+A second source-quote repair on PDF page 89 removed an extra tatweel after checking the rendered page and registered text. The unchanged raw extraction and repair audit were retained. The recovered meaning remains subject to expert review.

@@ -288,6 +288,43 @@ class Store:
                     print(packed({"jobID": job["id"], "error": str(e)}), flush=True)
         if failures: raise AgentError(f"{failures} page job(s) failed; inspect status and retry explicitly")
 
+    def coverage(self, prompt_version=PROMPT_REVISION):
+        """Snapshot coverage without counting old-prompt jobs as new-page work."""
+        with contextlib.closing(sqlite3.connect(self.state / "content.sqlite3")) as db:
+            db.row_factory = sqlite3.Row
+            db.execute("begin")
+            tables = {r[0] for r in db.execute("select name from sqlite_master where type='table'")}
+            skips = {}
+            for event in db.execute("select detail from audit where event='job_completed' order by id"):
+                detail = json.loads(event[0])
+                skips[detail['jobID']] = detail.get('skipped', [])
+            sources = []
+            for source in db.execute("select * from sources order by id"):
+                jobs = {r['page']: r for r in db.execute(
+                    "select * from jobs where source_id=? and prompt_version=?", (source['id'], prompt_version))}
+                counts = {status: sum(j['status'] == status for j in jobs.values())
+                          for status in ('completed', 'running', 'queued', 'failed')}
+                missing = sorted(set(range(1, source['page_count'] + 1)) - jobs.keys())
+                unresolved = [{'page': page, 'jobID': job['id'], 'error': job['error'],
+                               'rejections': json.loads(job['rejections'] or '[]')}
+                              for page, job in sorted(jobs.items())
+                              if job['status'] == 'failed' or json.loads(job['rejections'] or '[]')]
+                skipped = [{'page': page, 'reasons': skips[job['id']]}
+                           for page, job in sorted(jobs.items()) if skips.get(job['id'])]
+                candidates = list(db.execute("select * from candidates where source_id=?", (source['id'],)))
+                sources.append(dict(sourceID=source['id'], sourceSHA256=source['sha256'],
+                    registeredPages=source['page_count'], currentPromptPages=counts,
+                    missingPages=missing, extractionPassFinished=counts['completed'] == source['page_count'],
+                    unresolvedPages=unresolved, skippedMaterial=skipped,
+                    candidateCount=len(candidates), distinctRoots=len({r['root'] for r in candidates}),
+                    localDecisionCounts={d: sum(r['decision'] == d for r in candidates)
+                                         for d in ('pending', 'accepted', 'rejected')}))
+            receipts = db.execute('select count(*) from review_receipts').fetchone()[0] if 'review_receipts' in tables else 0
+            return dict(generatedAt=now(), promptVersion=prompt_version, sources=sources,
+                oldPromptJobCount=db.execute('select count(*) from jobs where prompt_version!=?', (prompt_version,)).fetchone()[0],
+                localSubmissionReceiptCount=receipts,
+                limits='Page completion does not establish exhaustive lexical coverage. Skips and unresolved items need inspection. Local receipts are not a live server audit; local candidate acceptance is not hosted expert approval.')
+
     def review(self, cid, decision, reviewer, note):
         if not reviewer.strip() or not note.strip():
             raise AgentError("Review requires reviewer identity and a note")
@@ -559,6 +596,7 @@ def main():
     p = sub.add_parser("add-metadata");p.add_argument("file",type=Path);p.add_argument("--base",type=Path,default=REPO/'data/seed/lexicon.json')
     p = sub.add_parser("candidates");p.add_argument("--root");p.add_argument("--term");p.add_argument("--limit", type=int, default=30)
     sub.add_parser("status")
+    p = sub.add_parser("coverage");p.add_argument("--output",type=Path)
     args = parser.parse_args()
     try:
         store = Store(args.state)
@@ -588,6 +626,10 @@ def main():
                 item=dict(row);item['payload']=json.loads(item['payload'])
                 if args.term and not any(t['termID']==args.term for s in item['payload']['senses'] for t in s['tags']):continue
                 print(packed(item))
+        elif args.action == "coverage":
+            report=store.coverage()
+            if args.output: atomic_json(args.output,report)
+            else: print(json.dumps(report,ensure_ascii=False,indent=2))
         elif args.action == "status":
             print(packed({"state":str(store.state),"sources":store.db.execute('select count(*) from sources').fetchone()[0],
                 "pages":store.db.execute('select count(*) from pages').fetchone()[0],
