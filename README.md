@@ -8,7 +8,7 @@ The name **Awzaan** comes from أوزان, patterns or measures, reflecting the 
 
 ## Community translations and expert review
 
-The [community portal](https://lrnzbr.github.io/ArabicRootConjugator/portal/) supports contributor suggestions, confirmed-email expert applications, trusted review and admin onboarding/suspension. Approved translations enter a public database; pending submissions remain private to their contributor and trusted reviewers. The native source includes a Community tab and a durable suggestions inbox. These native review features postdate the uploaded TestFlight 1.0 (5).
+The [community portal](https://lrnzbr.github.io/ArabicRootConjugator/portal/) supports contributor suggestions, confirmed-email expert applications, trusted review and admin onboarding/suspension. Approved translations enter a public database; pending submissions remain private to their contributor and trusted reviewers. The native source includes a Community tab and a durable suggestions inbox. These native review features are being prepared as version 1.0 (6); the prior verified upload is 1.0 (5). See the [community beta release](docs/COMMUNITY_BETA_RELEASE.md) for actual release outcomes and tester steps.
 
 The full PDF worker is processing the queued dictionary pages and submits extracted meanings through the same contributor API. It cannot approve or publish them. See [expert review setup and verification](docs/EXPERT_REVIEW.md) for role bootstrapping, persistence, test commands and the remaining production verification. The organizer's confirmed account is required before the first administrator can be activated.
 

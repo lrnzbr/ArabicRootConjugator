@@ -1,6 +1,6 @@
 # Community submissions and expert review
 
-Work in progress; this workflow is not yet a distributed TestFlight build.
+Work in progress; version 1.0 (6) is being prepared for TestFlight. Upload and tester availability require separate verification.
 
 ## Runtime
 

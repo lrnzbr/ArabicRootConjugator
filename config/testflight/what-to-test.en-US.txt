@@ -1,14 +1,12 @@
-Please try a short root-learning session:
+Build 1.0 (6): community translation suggestions and a persistent suggestions inbox.
 
-Build 1.0 (5): expanded draft dictionary, searchable root catalog, source/page notes, and flexible usage metadata.
+1. Open Community. The public list contains only expert-approved meanings; an empty list is expected before experts publish any suggestions.
+2. Choose Suggest a translation. Enter a three-consonant Arabic root, an Arabic word, an English translation, and source evidence. Use a comment such as TESTFLIGHT-B6-01 in the evidence so we can verify delivery. Send it and check for Sent for expert review.
+3. Open Community > Your suggestions and confirm the same suggestion appears once. Close and reopen the app and check its delivery state.
+4. For an offline retry test, turn off connectivity before sending a second clearly labeled suggestion. Relaunch, reconnect, and retry the saved suggestion from Your suggestions. Its original text and ID should remain unchanged; ask the organizer to verify exactly one hosted row.
+5. Follow the expert-review portal link to register and apply as an expert. Email confirmation and administrator approval are required; an application alone must not grant review access. Production email delivery and the first administrator are still being configured.
+6. Recheck the existing root wheels, typed lookup, conjugation, saved roots in airplane mode, issue reports, larger text and VoiceOver.
 
-1. Find كتب using both the three letter wheels and typed Arabic search. Explore Form I, compare its past/present forms and open the available conjugation sections.
-2. Scroll to Browse all 9 roots. Search for درس or an English meaning such as study. Open the draft meanings and check their source/page notes. Also explore علم and قول. Tell us if a meaning, vowel mark, example or missing-form explanation seems inconsistent.
-3. Save a root, close and reopen the app, then check it in airplane mode.
-4. Flag a meaning or conjugation. For a connectivity test, write TEST ONLY, turn off connectivity, save the report, then reconnect and retry it from Your reports. Check that it says Sent for review.
-5. Try larger text and VoiceOver if you use them. Check the order and names of the three root positions and whether Arabic vowel marks remain readable.
-6. Find Field notes > Beta support & privacy and Your reports.
+Suggestions stay pending until a trusted expert reviews them. They do not immediately change the bundled offline dictionary. Approved community meanings require an internet connection. No account is required to browse the bundled dictionary or submit an ordinary native suggestion.
 
-For problems, include your device, iOS version, build number, root/form, what you expected and what happened. The dictionary is a small draft collection; an unknown root does not mean the root does not exist. Suggestions go through review before dictionary corrections.
-
-Support: lorenzo@vydr.io
+Include your device, iOS version, build number, root, expected behavior and actual result when reporting a problem. Support: lorenzo@vydr.io

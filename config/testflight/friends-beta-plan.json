@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
-  "state": "hold_resume_and_meaning_context_passed_lookup_pending",
+  "state": "community_review_release_preparation",
   "appName": "Awzaan",
   "bundleID": "dev.lorenzobrown.ArabicRootTranslator",
   "appleTeamID": "L63W9QSW59",
   "candidate": {
     "marketingVersion": "1.0",
-    "buildNumber": "4",
-    "currentHostedStatus": "available_to_organizer_user_reported",
-    "localStatus": "signed_archive_and_distribution_export_passed",
-    "uploadEvidence": "Organizer confirmed successful App Store Connect upload after exiting full screen in Xcode Organizer on November 13, 2026"
+    "buildNumber": "6",
+    "currentHostedStatus": "not_uploaded",
+    "localStatus": "release_checks_passed_archive_pending",
+    "uploadEvidence": null
   },
   "externalGroup": {
     "name": "Awzaan Friends Beta",
@@ -25,8 +25,11 @@
   "locale": "en-US",
   "testerEmails": [],
   "pending": [
-    "Run typed vocalized-root, invalid-length and missing-entry lookup checks on build 4",
-    "Complete generated-cell reporting, remaining larger-text screens, support/privacy and additional-device cases"
+    "Sign, export and upload committed main as 1.0 (6)",
+    "Verify Apple processing and availability to the existing organizer enrollment",
+    "Configure/verify portal confirmation URL and SMTP, confirm organizer account, and activate first administrator",
+    "Run native suggestion delivery, offline/relaunch/retry and exactly-one-row verification on a physical device",
+    "Finish PDF pass and inspect coverage/skips/quarantines"
   ],
   "activeGroup": {
     "name": null,
@@ -61,8 +64,8 @@
   },
   "lastUploadedBuild": {
     "marketingVersion": "1.0",
-    "buildNumber": "4",
-    "evidence": "Organizer confirms upload and subsequent installation of build 1.0 (4)",
-    "reportedUploadDate": "2026-11-13"
+    "buildNumber": "5",
+    "evidence": "Signed Xcode upload succeeded; Apple reported processing. Installation and group availability not independently verified.",
+    "uploadDate": "2026-12-15"
   }
 }
