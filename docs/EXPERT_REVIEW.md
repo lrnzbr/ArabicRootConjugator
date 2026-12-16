@@ -113,3 +113,16 @@ Revalidating saved results recovered four candidates (three distinct source occu
 The organizer must register at the portal, follow the confirmation email, and provide the registered email address (never the password) so the confirmed Auth identity can be verified before first-admin activation. No backend key or GitHub integration change is needed for ordinary contributions. After activation, expert applicants register and submit qualifications through Become an expert; the organizer approves them through Admin.
 
 A second source-quote repair on PDF page 89 removed an extra tatweel after checking the rendered page and registered text. The unchanged raw extraction and repair audit were retained. The recovered meaning remains subject to expert review.
+
+
+### Auth delivery configuration still to verify
+
+The Supabase backend connector does not expose Auth URL/SMTP configuration. A dashboard inspection reached its sign-in page, so these settings have **not** been verified or changed:
+
+- In [Authentication → URL Configuration](https://supabase.com/dashboard/project/jxdwebvhkcvlicskwykx/auth/url-configuration), set the Site URL to `https://lrnzbr.github.io/ArabicRootConjugator/portal/` and allow that exact redirect URL. This is the confirmation-email destination for the current password signup flow.
+- In [Authentication → SMTP Settings](https://supabase.com/dashboard/project/jxdwebvhkcvlicskwykx/auth/smtp), verify a mail provider is configured before inviting experts outside the Supabase project team. The built-in mail service is restricted to team addresses; provider credentials belong in Supabase, never in this repository or chat.
+- Keep email confirmation enabled. Register the organizer through the portal, confirm the email, and sign in. Then verify actual delivery and destination before onboarding another expert.
+
+These requirements follow the current [Supabase redirect documentation](https://supabase.com/docs/guides/auth/redirect-urls) and [SMTP documentation](https://supabase.com/docs/guides/auth/auth-smtp). A fresh authenticated dashboard session lets the assistant inspect/change the URL settings; setting up a new mail provider may require the organizer's domain/provider access.
+
+The portal removes confirmation access/refresh tokens and error fragments from its address bar, then asks for normal password sign-in. It does not trust a session supplied through a URL fragment. Synthetic return-link tests verify URL cleanup and that untrusted error descriptions are not displayed.

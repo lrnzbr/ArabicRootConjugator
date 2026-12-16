@@ -1,10 +1,11 @@
 import {submissionKey,pendingSubmission,saveSubmission,confirmSubmission} from './submission.mjs';
-import {pageSize,pageQuery,splitPage,readSession} from './data.mjs';
+import {pageSize,pageQuery,splitPage,readSession,authReturn} from './data.mjs';
 const $=s=>document.querySelector(s), content=$('#content'),status=$('#status');
 let config,session=readSession(sessionStorage),identity={},view='public',busy=false;
 const offsets={};
 const el=(tag,text)=>Object.assign(document.createElement(tag),{textContent:text??''});
 function message(s){status.textContent=s;}
+const returned=authReturn(location.href);if(returned){history.replaceState(null,'',returned.cleanURL);message(returned.message);}
 async function request(path,body,authenticated=true,retry=true){
  if(authenticated&&!session)throw Error('Sign in first.');
  if(authenticated&&session.expires_at<Date.now()/1000+60)await refresh();

@@ -1,6 +1,6 @@
 import {test} from 'node:test';
 import assert from 'node:assert/strict';
-import {pageSize,pageQuery,splitPage,readSession} from '../portal/data.mjs';
+import {pageSize,pageQuery,splitPage,readSession,authReturn} from '../portal/data.mjs';
 test('pagination reaches records after the first server page without duplicating boundary rows',()=>{
  const source=Array.from({length:1205},(_,id)=>({id}));const seen=[];
  for(let offset=0;;offset+=pageSize){const page=splitPage(source.slice(offset,offset+pageSize+1));seen.push(...page.rows.map(r=>r.id));if(!page.hasNext)break;}
@@ -30,4 +30,17 @@ test('an ambiguous send survives reload and edits cannot change the retry body',
 test('corrupt queued suggestions are kept and do not get overwritten',()=>{
  let value='broken';const storage={getItem:()=>value,setItem:(k,v)=>{value=v;}};
  assert.throws(()=>saveSubmission(storage,'key',{}));assert.equal(value,'broken');
+});
+
+test('confirmation credentials leave the URL and cannot create a portal session',()=>{
+ const result=authReturn('https://portal.test/portal/?view=apply#access_token=synthetic&refresh_token=synthetic-refresh&type=signup');
+ assert.equal(result.cleanURL,'https://portal.test/portal/?view=apply');
+ assert.match(result.message,/Sign in/);
+ assert.deepEqual(Object.keys(result).sort(),['cleanURL','message']);
+ assert.equal(authReturn('https://portal.test/portal/#ordinary-anchor'),null);
+});
+test('confirmation errors are scrubbed without echoing untrusted descriptions',()=>{
+ const result=authReturn('https://portal.test/portal/#error=access_denied&error_description=%3Cscript%3Euntrusted%3C%2Fscript%3E');
+ assert.equal(result.cleanURL,'https://portal.test/portal/');
+ assert.match(result.message,/could not be completed/);assert.doesNotMatch(result.message,/untrusted|script/);
 });
