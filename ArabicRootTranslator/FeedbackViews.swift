@@ -11,10 +11,7 @@ final class FeedbackOutbox: ObservableObject {
     private var readable = true
 
     private init() {
-        let config = FeedbackConfiguration.bundled
-        service = FeedbackService(configuration: config,
-            loadSession: { try FeedbackKeychain.read(account: config.projectURL) },
-            saveSession: { try FeedbackKeychain.write($0, account: config.projectURL) })
+        service = FeedbackService.bundled
         file = FileManager.default.urls(for: .applicationSupportDirectory, in: .userDomainMask)[0]
             .appendingPathComponent("Juthoor/feedback.json")
         if FileManager.default.fileExists(atPath: file.path) {
@@ -161,21 +158,54 @@ struct FeedbackInboxView: View {
 }
 
 
+@MainActor
+final class TranslationOutbox: ObservableObject {
+    static let shared = TranslationOutbox()
+    @Published private(set) var suggestions: [TranslationSuggestion] = []
+    @Published private(set) var sendingID: String?
+    @Published private(set) var storageError: String?
+    private var readable = true
+    private let file: URL
+    private let service: FeedbackService
+    private init() {
+        service = FeedbackService.bundled
+        file = FileManager.default.urls(for: .applicationSupportDirectory, in: .userDomainMask)[0].appendingPathComponent("Juthoor/translations.json")
+        if FileManager.default.fileExists(atPath: file.path) {
+            do { suggestions = try TranslationArchive.load(from: file) }
+            catch { readable = false; storageError = "Earlier suggestions could not be loaded. They have been kept on this device." }
+        }
+    }
+    private func persist(_ values: [TranslationSuggestion]) throws {
+        guard readable else { throw FeedbackError.storage }
+        try TranslationArchive.save(values, to: file)
+        suggestions = values
+    }
+    func add(root: String, lemma: String, translation: String, evidence: String) throws -> String {
+        let item = TranslationSuggestion(root: root, lemma: lemma, translation: translation, evidence: evidence, destination: FeedbackConfiguration.bundled.projectURL)
+        try item.validate(); try persist(suggestions + [item]); return item.id
+    }
+    func send(_ id: String) async {
+        guard sendingID == nil, readable, var item = suggestions.first(where: { $0.id == id }), !item.submitted else { return }
+        sendingID = id; defer { sendingID = nil }
+        do {
+            guard item.destination == FeedbackConfiguration.bundled.projectURL else { throw FeedbackError.differentDestination }
+            try await service.submitTranslation(id: item.id, root: item.root, lemma: item.lemma, translation: item.translation, evidence: item.evidence)
+            item.submitted = true; item.lastError = nil
+        } catch { item.lastError = ((error as? FeedbackError)?.errorDescription ?? "Delivery was not confirmed. Retry this saved suggestion.").replacingOccurrences(of: "report", with: "suggestion") }
+        do { try persist(suggestions.map { $0.id == id ? item : $0 }) }
+        catch { storageError = "Could not save delivery status. Your saved suggestion can be retried safely." }
+    }
+}
+
 struct TranslationSuggestionView: View {
     @State var root: String = ""
     @State var lemma: String = ""
     @State private var translation = ""
     @State private var evidence = ""
-    @State private var submissionID = UUID().uuidString.lowercased()
-    @State private var sending = false
-    @State private var sent = false
+    @State private var savedID: String?
     @State private var message = ""
-    private static let service: FeedbackService = {
-        let c = FeedbackConfiguration.bundled
-        return FeedbackService(configuration: c,
-            loadSession: { try FeedbackKeychain.read(account: c.projectURL) },
-            saveSession: { try FeedbackKeychain.write($0, account: c.projectURL) })
-    }()
+    @ObservedObject private var store = TranslationOutbox.shared
+    private var saved: TranslationSuggestion? { store.suggestions.first { $0.id == savedID } }
     var body: some View {
         Form {
             Section("Your translation") {
@@ -183,22 +213,47 @@ struct TranslationSuggestionView: View {
                 TextField("Arabic word", text: $lemma).accessibilityLabel("Arabic word").textInputAutocapitalization(.never).autocorrectionDisabled()
                 TextField("English translation", text: $translation, axis: .vertical).accessibilityLabel("English translation")
                 TextField("Source, usage example or explanation", text: $evidence, axis: .vertical).accessibilityLabel("Source, usage example or explanation")
-            }.disabled(sending || sent)
+            }.disabled(savedID != nil)
             Section {
-                Text("A trusted expert will review your suggestion before it is published. Keep source details specific enough to check.")
-                if !message.isEmpty { Text(message).accessibilityAddTraits(.updatesFrequently) }
-                Button(sending ? "Sending…" : sent ? "Sent for expert review" : "Send for expert review") {
-                    sending = true
-                    Task {
-                        defer { sending = false }
+                Text("A trusted expert will review your suggestion before it is published. Suggestions are saved on this device before sending. Approved translations and source details are public.")
+                if let error = store.storageError { Text(error) }
+                if !message.isEmpty { Text(message) }
+                if let saved {
+                    Text(saved.submitted ? "Sent for expert review" : "Saved on this device · waiting to send")
+                    if let error = saved.lastError { Text(error) }
+                    if !saved.submitted { Button("Retry saved suggestion") { Task { await store.send(saved.id) } }.disabled(store.sendingID != nil) }
+                    NavigationLink("Your suggestions") { TranslationInboxView() }
+                } else {
+                    Button("Send for expert review") {
                         do {
-                            try await Self.service.submitTranslation(id: submissionID, root: RootInput.normalize(root), lemma: lemma, translation: translation, evidence: evidence)
-                            sent = true; message = "Thank you. Your translation is awaiting expert review."
-                        } catch { message = ((error as? FeedbackError)?.errorDescription ?? "Could not confirm delivery. Keep this screen open and retry the same suggestion when connected.").replacingOccurrences(of: "report", with: "suggestion") }
-                    }
-                }.disabled(sending || sent || translation.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty || evidence.count < 3 || !RootInput.isRoot(RootInput.normalize(root)) || lemma.isEmpty)
+                            let id = try store.add(root: RootInput.normalize(root), lemma: lemma, translation: translation, evidence: evidence)
+                            savedID = id; Task { await store.send(id) }
+                        } catch { message = "Could not save your suggestion. Check the field lengths and keep your text until it is saved." }
+                    }.disabled(store.sendingID != nil || translation.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty || evidence.count < 3 || !RootInput.isRoot(RootInput.normalize(root)) || lemma.isEmpty)
+                }
+                if store.sendingID != nil { ProgressView("Sending…") }
             }
         }.navigationTitle("Suggest a translation")
+    }
+}
+
+struct TranslationInboxView: View {
+    @ObservedObject private var store = TranslationOutbox.shared
+    var body: some View {
+        List {
+            if let error = store.storageError { Text(error) }
+            if store.suggestions.isEmpty { Text("Your saved translation suggestions will appear here.") }
+            ForEach(store.suggestions.reversed()) { item in
+                VStack(alignment: .leading, spacing: 8) {
+                    Text(item.root + " · " + item.lemma).font(.headline)
+                    Text(item.translation)
+                    Text(item.submitted ? "Sent for expert review" : "Waiting to send").font(.caption)
+                    if let error = item.lastError { Text(error).font(.caption) }
+                    if !item.submitted { Button("Retry saved suggestion") { Task { await store.send(item.id) } }.disabled(store.sendingID != nil) }
+                }.padding(.vertical, 6)
+            }
+            Text("Retries keep the original suggestion ID and text. Expert decisions remain on the review service.").font(.footnote)
+        }.navigationTitle("Your suggestions")
     }
 }
 
@@ -218,6 +273,7 @@ struct CommunityTranslationsView: View {
         List {
             Section {
                 NavigationLink("Suggest a new translation") { TranslationSuggestionView() }
+                NavigationLink("Your suggestions") { TranslationInboxView() }
                 Link("Become an expert · Expert & admin portal", destination: URL(string: "https://lrnzbr.github.io/ArabicRootConjugator/portal/")!)
             }
             Section("Expert-approved community meanings") {

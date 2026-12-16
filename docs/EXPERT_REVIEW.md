@@ -80,3 +80,17 @@ The hardened schema passes 56 PostgreSQL checks, including absence of SECURITY D
 
 
 A fresh isolated browser regression against the hardened schema passed all 114 actions (the initial snapshot plus the full contributor/signup/admin/expert/public workflow). The QA server and disposable container were then stopped. Production email delivery and the organizer's first admin activation remain unverified and require the organizer's confirmed account.
+
+
+## Submission durability
+
+Native suggestions are saved atomically before sending and remain in Community → Your suggestions across relaunches. Failed sends retry the original immutable ID/text; corrupt or duplicate-ID archives remain untouched for recovery. Confirmed receipt status is saved to the same archive. Report and translation outboxes share one authentication actor so competing refreshes cannot rotate the same saved session independently.
+
+The portal similarly keeps an account/project-scoped pending suggestion in local storage before sending. If a response is lost, navigating or reloading restores the locked original payload and retry control. The saved record clears only after a confirmed matching submission receipt. Expert application data is private to its applicant and administrators; approved translation/source details are public, as the UI explains.
+
+Native archive tests pass 11 persistence/recovery checks; portal tests cover immutable retry bodies and corrupt-storage preservation. An isolated 121-action browser regression deliberately returned an error after a real database commit, reloaded the page and retried: exactly one matching submission remained. The full signup/onboarding/approval/rejection/withdrawal/suspension workflow passed afterward. No production approval or expert role was used for these tests.
+
+
+The native persistence test also ran on a signed iPhone 17e simulator: the app was terminated immediately after saving suggestion `cb7de08d-ae6a-4913-ae92-0e71e6e43fe7`, while its submitted flag was false. After relaunch the inbox showed the original جلس / “To sit down” suggestion waiting to send. Retrying retained that ID; exactly one matching hosted pending row was verified, it remained absent from public translations, and confirmed delivery persisted in the native archive. This is a simulator result, not a TestFlight installation test.
+
+Production Auth settings were checked read-only: email signup and anonymous signup are enabled, email confirmation is required, and signup is not disabled. Actual confirmation-email delivery remains unverified; no email was sent merely to claim that check passed.

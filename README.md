@@ -6,6 +6,12 @@ Awzaan is a preliminary redesign of the original SwiftUI ArabicRootTranslator ap
 
 The name **Awzaan** comes from أوزان, patterns or measures, reflecting the app's focus on Arabic roots and morphological forms. The visual direction uses warm paper, forest green, large Arabic text, and a small botanical word-family illustration.
 
+## Community translations and expert review
+
+The [community portal](https://lrnzbr.github.io/ArabicRootConjugator/portal/) supports contributor suggestions, confirmed-email expert applications, trusted review and admin onboarding/suspension. Approved translations enter a public database; pending submissions remain private to their contributor and trusted reviewers. The native source includes a Community tab and a durable suggestions inbox. These native review features postdate the uploaded TestFlight 1.0 (5).
+
+The full PDF worker is processing the queued dictionary pages and submits extracted meanings through the same contributor API. It cannot approve or publish them. See [expert review setup and verification](docs/EXPERT_REVIEW.md) for role bootstrapping, persistence, test commands and the remaining production verification. The organizer's confirmed account is required before the first administrator can be activated.
+
 ## Local content agent
 
 The [local content agent](docs/CONTENT_AGENT.md) uses your existing Codex sign-in to extract bounded PDF page batches, validate evidence, retain review history and publish offline resources. The first real batch adds six draft roots and twelve meanings: the app now contains **9 roots, 13 lexemes and 19 senses**. Browse all roots in the native app or browser. New content remains pending Arabic review and is included in the uploaded build 1.0 (5).

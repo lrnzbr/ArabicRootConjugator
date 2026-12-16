@@ -1,3 +1,4 @@
+import {submissionKey,pendingSubmission,saveSubmission,confirmSubmission} from './submission.mjs';
 import {pageSize,pageQuery,splitPage,readSession} from './data.mjs';
 const $=s=>document.querySelector(s), content=$('#content'),status=$('#status');
 let config,session=readSession(sessionStorage),identity={},view='public',busy=false;
@@ -51,12 +52,21 @@ async function render(){
  }
  if(!session){content.append(el('p','Sign in above to continue. Expert applicants need a confirmed email account.'));return;}
  if(view==='submit'){
- content.append(el('h2','Suggest a translation'),el('p','Every suggestion is reviewed by a trusted expert before publication.'));
- const f=el('form');field(f,'root','Three root consonants');field(f,'lemma','Arabic verb or word');field(f,'translation','Suggested translation','textarea');const lang=field(f,'language','Translation language');lang.value='en';field(f,'evidence','Source, usage example, or explanation','textarea');const id=crypto.randomUUID();const send=el('button','Send for expert review');f.append(send);f.onsubmit=e=>{e.preventDefault();action(async()=>{const d=Object.fromEntries(new FormData(f));d.root=d.root.replace(/[\sـ\u064b-\u065f\u0670]/g,'');await rpc('submit_translation',{p_id:id,p_payload:d});message('Sent for expert review.');f.reset();await render();});};content.append(f);
+ content.append(el('h2','Suggest a translation'),el('p','Every suggestion is reviewed by a trusted expert before publication. Approved translations and source details are public.'));
+ const f=el('form');field(f,'root','Three root consonants');field(f,'lemma','Arabic verb or word');field(f,'translation','Suggested translation','textarea');const lang=field(f,'language','Translation language');lang.value='en';field(f,'evidence','Source, usage example, or explanation','textarea');const key=submissionKey(config.projectURL,identity.userID),saved=pendingSubmission(localStorage,key);
+ if(saved){for(const [name,value] of Object.entries(saved.payload)){const input=f.elements.namedItem(name);if(input){input.value=value;input.disabled=true;}}content.append(el('p','A saved suggestion is waiting for confirmation. Retry keeps its original ID and text.'));}
+ const send=el('button',saved?'Retry saved suggestion':'Send for expert review');f.append(send);
+ f.onsubmit=e=>{e.preventDefault();action(async()=>{
+  const d=Object.fromEntries(new FormData(f));if(d.root)d.root=d.root.replace(/[\sـ\u064b-\u065f\u0670]/g,'');
+  const draft=saveSubmission(localStorage,key,d);
+  for(const input of f.elements)if(input!==send)input.disabled=true;
+  send.textContent='Retry saved suggestion';
+  const receipt=await rpc('submit_translation',{p_id:draft.id,p_payload:draft.payload});if(receipt!==draft.id)throw Error('Delivery was not confirmed. Retry the saved suggestion.');confirmSubmission(localStorage,key,receipt);message('Sent for expert review.');await render();
+ });};content.append(f);
  const rows=await pagedRows('rest/v1/translation_submissions?select=*&submitter_id=eq.'+identity.userID+'&order=created_at.desc,id','own');content.append(el('h3','Your submissions'));for(const r of rows){const c=el('article');c.append(el('h3',r.payload.root+' · '+r.payload.translation),el('p',r.status),el('p',r.review_note||'Awaiting expert review'));content.append(c);}return;
  }
  if(view==='apply'){
- content.append(el('h2','Apply as an Arabic expert'));const rows=await request('rest/v1/expert_applications?select=*&user_id=eq.'+identity.userID);if(rows.length){content.append(el('p','Application status: '+rows[0].status),el('p',rows[0].decision_note||'An administrator will review your qualifications.'));return;}
+ content.append(el('h2','Apply as an Arabic expert'),el('p','Your application is visible only to you and administrators. Applying does not grant review access.'));const rows=await request('rest/v1/expert_applications?select=*&user_id=eq.'+identity.userID);if(rows.length){content.append(el('p','Application status: '+rows[0].status),el('p',rows[0].decision_note||'An administrator will review your qualifications.'));return;}
  const f=el('form');field(f,'name','Your name');field(f,'qualifications','Arabic expertise, dialects, qualifications and relevant experience','textarea');f.append(el('button','Submit expert application'));f.onsubmit=e=>{e.preventDefault();action(async()=>{const d=Object.fromEntries(new FormData(f));await rpc('apply_as_expert',{p_name:d.name,p_qualifications:d.qualifications});message('Application sent. Admin approval is required.');await render();});};content.append(f);return;
  }
  if(view==='expert'||view==='admin'){

@@ -42,7 +42,7 @@ struct OnboardingView: View {
                     detail: "Flag an inconsistency from a meaning or conjugation. Your report is saved before it is sent and never changes an entry automatically."
                 )
 
-                Text("Core browsing and saved roots work on-device. A network connection is used only for sending or retrying a report.")
+                Text("Core browsing and saved roots work on-device. A connection is used for Community meanings, review submissions and the expert portal.")
                     .font(.footnote)
                     .foregroundStyle(Palette.muted)
             }
@@ -97,7 +97,7 @@ struct SupportAndPrivacyView: View {
 
             Section("What stays on this device") {
                 Label("Saved roots and the onboarding choice", systemImage: "iphone")
-                Label("Reports that have not been sent", systemImage: "tray")
+                Label("Reports and translation suggestions that have not been sent", systemImage: "tray")
                 Text("The core dictionary is bundled with the app and does not require an account or analytics service.")
                     .font(.footnote)
                     .foregroundStyle(Palette.muted)
@@ -106,6 +106,12 @@ struct SupportAndPrivacyView: View {
             Section("What is sent when you report an issue") {
                 Text("Awzaan creates an anonymous Supabase identifier and sends your report text, optional correction, the exact root or conjugation cell, app data version, and delivery metadata needed to prevent duplicate submissions.")
                 Text("No name, email address, advertising identifier, contacts, location, or analytics events are requested. Reports are used only for beta support and editorial review; they are not advertising data and are not sold.")
+            }
+
+            Section("Community and expert applications") {
+                Text("Translation suggestions include your root, word, proposed meaning and source details. They are saved on this device before sending and remain pending until a trusted expert approves them. Approved translations and their source details are public.")
+                Text("Expert registration in the portal asks for an email address, name and qualifications. Your application is visible to you and administrators; applying does not grant review access.")
+                NavigationLink("Your translation suggestions") { TranslationInboxView() }
             }
 
             Section("Control and limits") {

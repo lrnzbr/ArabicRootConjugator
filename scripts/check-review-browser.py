@@ -27,14 +27,23 @@ def login(email):
  fill('#auth input[name=email]',email);fill('#auth input[name=password]','local-review-only');click('#auth button[value=login]');wait('Signed in')
 def logout():click('#logout');wait('Sign in')
 def view(name):click('[data-view='+name+']')
-def suggest(text):
+def suggest(text,simulate_lost_receipt=False):
  view('submit');wait('Your submissions')
  for name,value in {'root':'درس','lemma':'درس','translation':text,'language':'en','evidence':'Synthetic local browser test only; not a production dictionary claim.'}.items():fill('#content form [name='+name+']',value)
+ if simulate_lost_receipt:
+  req=urllib.request.Request(f'http://127.0.0.1:{a.port}/qa/fail-next-submission-response',data=b'{}',headers={'Content-Type':'application/json'})
+  with urllib.request.urlopen(req) as response:assert json.load(response)['armed']
+  click('#content form button');wait('Synthetic response loss after commit')
+  call('reload');wait('Signed in');view('submit');wait('A saved suggestion is waiting for confirmation')
+  assert_text(text)
  click('#content form button');wait('Sent for expert review.');assert_text(text)
+ if simulate_lost_receipt:
+  with urllib.request.urlopen(f'http://127.0.0.1:{a.port}/qa/state') as response:state=json.load(response)
+  assert [r['count'] for r in state if r['translation']==text]==[1],state
 
 call('snapshot','--interactive')
 # Contributor submission and ownership-aware status.
-login('learner@review.test');suggest('Local QA study');assert_text('Awaiting expert review');logout()
+login('learner@review.test');suggest('Local QA study',simulate_lost_receipt=True);assert_text('Awaiting expert review');logout()
 # Registration/confirmation/application (fake Auth, real application RPC and RLS).
 email='applicant@review.test'
 fill('#auth input[name=email]',email);fill('#auth input[name=password]','local-review-only');click('#auth button[value=signup]');wait('Check your email')
@@ -60,4 +69,4 @@ click('#content article:has(pre) button:nth-of-type(3)');wait('Status: withdrawn
 fill('#content article:not(:has(pre)) textarea','Suspend synthetic reviewer');click('#content article:not(:has(pre)) button:nth-of-type(3)');wait('Local QA Arabic reviewer · suspended')
 assert_text('translation.withdrawn');assert_text('expert.suspended');logout()
 login(email);view('expert');assert_text('Trusted expert access required');view('public');assert 'Local QA study' not in read()
-print(json.dumps({'passed':True,'browserActions':steps,'productionConnected':False,'covered':['contributor submission','registration confirmation UI','expert application','admin onboarding','expert approval','public publication','rejection','admin withdrawal','expert suspension','audit visibility']}))
+print(json.dumps({'passed':True,'browserActions':steps,'productionConnected':False,'covered':['contributor submission','lost response and reload retry','registration confirmation UI','expert application','admin onboarding','expert approval','public publication','rejection','admin withdrawal','expert suspension','audit visibility']}))

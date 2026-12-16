@@ -106,3 +106,18 @@ Finish app identity, icon, onboarding and support information. Test offline use,
 ## Decisions needed later
 
 The preliminary UI does not need these decisions to be reviewed. Before the corresponding implementation step, settle the content source and editor, the breadth of Modern Standard Arabic coverage, whether dialects are a later collection, and the online hosting and sign-in model. Awzaan is the selected product name and remains independent of the data model and stable internal identifiers.
+
+
+## Community-review workflow milestone (active)
+
+- [x] Native translation suggestions with save-before-send and a persistent retry inbox.
+- [x] Public, paginated expert-approved community meanings in native and browser clients.
+- [x] Hosted expert signup/application, review queue, admin onboarding/suspension/reversals and audit history.
+- [x] Deployed owner-scoped RLS and private guarded review implementations behind public invoker RPCs.
+- [x] PDF worker queues every page and submits through a contributor account without review permissions.
+- [x] Isolated end-to-end browser approval/rejection/publication/withdrawal tests, including a lost receipt and reload retry; native crash/relaunch/retry verified against a pending hosted submission.
+- [ ] Finish the full PDF pass and inspect failed/skipped/quarantined coverage.
+- [ ] Confirm organizer registration/email delivery, bootstrap the first admin and verify production expert onboarding.
+- [ ] Distribute the native changes after the workflow is ready for the next tester round.
+
+The full feature goal remains active while PDF processing and production identity setup are unfinished. See EXPERT_REVIEW.md for authoritative verification and limits.

@@ -40,11 +40,12 @@ def main():
   def do_GET(self):
    try:
     u=urlparse(self.path);params=parse_qs(u.query)
+    if u.path=='/qa/state':return self.reply(json.loads(sql("select coalesce(jsonb_agg(t),'[]'::jsonb) from (select payload->>'translation' as translation,count(*) as count from public.translation_submissions group by payload->>'translation') t;")))
     if u.path=='/config/feedback-config.json':return self.reply({'schemaVersion':1,'projectURL':f'http://127.0.0.1:{self.server.server_port}','publishableKey':'qa-local-only'})
     if u.path in ['/','/portal/','/portal/index.html']:
      html=(REPO/'portal/index.html').read_text().replace('<main>','<main><p><strong>LOCAL QA · disposable database · synthetic accounts only</strong></p>')
      return self.reply(html.encode(),mime='text/html; charset=utf-8')
-    if u.path in ['/portal/app.mjs','/portal/data.mjs','/portal/style.css']:
+    if u.path in ['/portal/app.mjs','/portal/data.mjs','/portal/submission.mjs','/portal/style.css']:
      return self.reply((REPO/u.path.lstrip('/')).read_bytes(),mime='text/css' if u.path.endswith('.css') else 'text/javascript')
     table=u.path.removeprefix('/rest/v1/')
     if table not in TABLES:return self.reply({'message':'Not found'},404)
@@ -67,6 +68,8 @@ def main():
     length=int(self.headers.get('Content-Length','0'))
     if length>40000:raise ValueError('Request too large')
     body=json.loads(self.rfile.read(length) or b'{}');u=urlparse(self.path)
+    if u.path=='/qa/fail-next-submission-response':
+     self.server.fail_next_submission=True;return self.reply({'armed':True})
     if u.path=='/auth/v1/signup':
      email=body['email'];uid=USERS.get(email)
      if uid is None:
@@ -98,6 +101,8 @@ def main():
      query='select coalesce(jsonb_agg(t),\'[]\'::jsonb) from public.'+name+'('+','.join(args)+') t;'
     else:query='select to_jsonb(public.'+name+'('+','.join(args)+'));'
     result=sql(query,user=uid,role=None if uid else 'anon')
+    if name=='submit_translation' and getattr(self.server,'fail_next_submission',False):
+     self.server.fail_next_submission=False;return self.reply({'message':'Synthetic response loss after commit'},500)
     return self.reply(json.loads(result) if result else None)
    except Exception as e:self.reply({'message':str(e)},400)
  try:

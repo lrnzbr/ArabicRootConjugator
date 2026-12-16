@@ -82,6 +82,40 @@ struct FeedbackReport: Codable, Identifiable, Equatable {
             p_comment: comment, p_suggestion: suggestedText, p_client_created_at: createdAt))
     }
 }
+struct TranslationSuggestion: Codable, Identifiable, Equatable {
+    var id = UUID().uuidString.lowercased()
+    var root: String
+    var lemma: String
+    var translation: String
+    var evidence: String
+    var destination: String
+    var submitted = false
+    var lastError: String?
+    func validate() throws {
+        guard UUID(uuidString: id) != nil, root.count == 3, root.allSatisfy({ RootLexicon.radicals.contains(String($0)) }),
+              (1...200).contains(lemma.trimmingCharacters(in: .whitespacesAndNewlines).count),
+              (1...2000).contains(translation.trimmingCharacters(in: .whitespacesAndNewlines).count),
+              (3...8000).contains(evidence.trimmingCharacters(in: .whitespacesAndNewlines).count) else { throw FeedbackError.invalidReport }
+    }
+}
+
+enum TranslationArchive {
+    static func validate(_ values: [TranslationSuggestion]) throws {
+        try values.forEach { try $0.validate() }
+        guard Set(values.map(\.id)).count == values.count else { throw FeedbackError.storage }
+    }
+    static func load(from url: URL) throws -> [TranslationSuggestion] {
+        let values = try JSONDecoder().decode([TranslationSuggestion].self, from: Data(contentsOf: url))
+        try validate(values); return values
+    }
+    static func save(_ values: [TranslationSuggestion], to url: URL) throws {
+        try validate(values)
+        let data = try JSONEncoder().encode(values)
+        try FileManager.default.createDirectory(at: url.deletingLastPathComponent(), withIntermediateDirectories: true)
+        try data.write(to: url, options: .atomic)
+    }
+}
+
 enum FeedbackError: Error, LocalizedError {
     case invalidReport, notConfigured, connection, authentication, service, wrongReceipt, differentDestination, credentials, storage, entryNeedsRefresh
     var errorDescription: String? {
@@ -121,6 +155,13 @@ struct FeedbackConfiguration: Codable {
 // The public key identifies the app. The user's anonymous JWT authorizes every
 // database request under RLS. No service/secret key belongs in this client.
 actor FeedbackService {
+    static let bundled: FeedbackService = {
+        let c = FeedbackConfiguration.bundled
+        return FeedbackService(configuration: c,
+            loadSession: { try FeedbackKeychain.read(account: c.projectURL) },
+            saveSession: { try FeedbackKeychain.write($0, account: c.projectURL) })
+    }()
+
     struct Session: Codable {
         var access_token: String
         var refresh_token: String

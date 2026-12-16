@@ -14,3 +14,20 @@ test('malformed or expired-storage shape does not prevent public browsing',()=>{
  for(const value of ['not json','{}','null','{"access_token":"x"}'])assert.equal(readSession({getItem:()=>value}),null);
  const session={access_token:'x',refresh_token:'y',expires_at:100};assert.deepEqual(readSession({getItem:()=>JSON.stringify(session)}),session);
 });
+
+import {submissionKey,pendingSubmission,saveSubmission,confirmSubmission} from '../portal/submission.mjs';
+test('an ambiguous send survives reload and edits cannot change the retry body',()=>{
+ const entries=new Map();const storage={getItem:k=>entries.get(k)??null,setItem:(k,v)=>entries.set(k,v),removeItem:k=>entries.delete(k)};
+ const key=submissionKey('https://project.test','user-1');
+ const payload={root:'درس',lemma:'درس',translation:'study',language:'en',evidence:'Synthetic source'};
+ const first=saveSubmission(storage,key,payload);payload.translation='edited';
+ assert.equal(pendingSubmission(storage,key).payload.translation,'study');
+ const retry=saveSubmission(storage,key,payload);assert.deepEqual(retry,first);
+ confirmSubmission(storage,key,'wrong-id');assert.deepEqual(pendingSubmission(storage,key),first);
+ confirmSubmission(storage,key,first.id);assert.equal(pendingSubmission(storage,key),null);
+ assert.notEqual(submissionKey('https://project.test','user-2'),key);
+});
+test('corrupt queued suggestions are kept and do not get overwritten',()=>{
+ let value='broken';const storage={getItem:()=>value,setItem:(k,v)=>{value=v;}};
+ assert.throws(()=>saveSubmission(storage,'key',{}));assert.equal(value,'broken');
+});

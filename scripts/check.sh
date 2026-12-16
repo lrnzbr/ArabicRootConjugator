@@ -16,6 +16,8 @@ PYTHONDONTWRITEBYTECODE=1 python3 -m unittest discover -s tests -p 'test_review_
 node scripts/check-search.mjs
 python3 scripts/export-morphology-review.py --check
 swiftc -module-cache-path "$check_dir/modules" ArabicRootTranslator/Model.swift ArabicRootTranslator/SoundFormIMorphology.swift ArabicRootTranslator/Feedback.swift scripts/check-feedback.swift -o "$check_dir/feedback-check"
+swiftc -module-cache-path "$check_dir/modules" ArabicRootTranslator/Model.swift ArabicRootTranslator/SoundFormIMorphology.swift ArabicRootTranslator/Feedback.swift scripts/check-translations.swift -o "$check_dir/translation-check"
+"$check_dir/translation-check"
 "$check_dir/feedback-check"
 node --test scripts/check-feedback.mjs
 swiftc -module-cache-path "$check_dir/modules" ArabicRootTranslator/Model.swift ArabicRootTranslator/SoundFormIMorphology.swift ArabicRootTranslator/RootSearch.swift scripts/lexicon-tool.swift -o "$check_dir/lexicon-tool"
