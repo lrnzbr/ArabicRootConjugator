@@ -1,0 +1,2 @@
+# Preserve the byte-pinned official license, including its final blank line.
+data/pilot/licenses/CC-BY-SA-4.0.txt -text whitespace=-blank-at-eof

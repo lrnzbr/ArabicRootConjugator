@@ -47,7 +47,7 @@ struct FormsMainView: View {
                             }
                         }.foregroundStyle(Palette.muted).padding(.top, 15)
                     }
-                    Text("Seed content · awaiting Arabic editorial review. Example sentences are original learning examples.")
+                    Text("Dictionary drafts · awaiting Arabic editorial review. Source details appear with each meaning. Recorded example sentences are original learning examples.")
                         .font(.caption).foregroundStyle(Palette.muted)
                     if let source = entry.source, let url = URL(string: source) {
                         Link("Root reference ↗", destination: url).font(.caption)

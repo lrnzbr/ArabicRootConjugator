@@ -62,8 +62,9 @@ struct ContentView: View {
                         }
                         VStack(alignment: .leading, spacing: 14) {
                             Eyebrow(text: "A few roots to get you started")
+                            NavigationLink("Browse all \(RootLexicon.entries.count) roots") { RootCatalogView() }
                             HStack(spacing: 10) {
-                                ForEach(RootLexicon.entries) { entry in
+                                ForEach(RootLexicon.entries.prefix(3)) { entry in
                                     Button {
                                         let letters = entry.id.map(String.init)
                                         first = letters[0]; second = letters[1]; third = letters[2]
@@ -91,7 +92,7 @@ struct ContentView: View {
                                     .background(Palette.green, in: RoundedRectangle(cornerRadius: 24)).foregroundStyle(Palette.paper)
                             }.buttonStyle(.plain)
                         }
-                        Text("A growing dictionary · 3 sample roots · MSA focus")
+                        Text("A growing dictionary · \(RootLexicon.entries.count) roots · review pending")
                             .font(.caption2).foregroundStyle(Palette.muted).frame(maxWidth: .infinity)
                     }.padding(24)
                 }
@@ -140,4 +141,34 @@ struct ContentView: View {
 
 struct ContentView_Previews: PreviewProvider {
     static var previews: some View { ContentView() }
+}
+
+
+struct RootCatalogView: View {
+    @State private var query = ""
+    private var filtered: [RootEntry] {
+        let text = query.trimmingCharacters(in: .whitespacesAndNewlines)
+        if text.isEmpty { return RootLexicon.entries }
+        let root = RootInput.normalize(text)
+        return RootLexicon.entries.filter { entry in
+            (!root.isEmpty && entry.id.contains(root)) || entry.forms.contains { form in
+                form.meaning.localizedCaseInsensitiveContains(text) ||
+                (form.metadata ?? []).contains { $0.label.localizedCaseInsensitiveContains(text) }
+            }
+        }
+    }
+    var body: some View {
+        List(filtered) { entry in
+            NavigationLink {
+                let letters = entry.id.map(String.init)
+                FormsMainView(rootLetters: RootConjugation(letter1: letters[0], letter2: letters[1], letter3: letters[2]))
+            } label: {
+                VStack(alignment: .leading, spacing: 8) {
+                    Text(entry.displayRoot).font(.title2)
+                    Text(entry.forms.map(\.meaning).joined(separator: "; ")).font(.subheadline)
+                    Text("Dictionary drafts · review pending").font(.caption).foregroundStyle(Palette.muted)
+                }.padding(.vertical, 8)
+            }
+        }.navigationTitle("All roots").searchable(text: $query, prompt: "Root, meaning or usage label")
+    }
 }

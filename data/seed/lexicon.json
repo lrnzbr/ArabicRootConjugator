@@ -1,0 +1,1295 @@
+{
+  "datasetVersion": "seed-2.0.0",
+  "examples": [
+    {
+      "arabic": "كَتَبَ الطَّالِبُ رِسَالَةً.",
+      "citations": [],
+      "id": "example:كتب:1:1",
+      "origin": "originalLearningExample",
+      "review": {
+        "status": "needsReview"
+      },
+      "senseID": "sense:كتب:1:1",
+      "translation": "The student wrote a letter.",
+      "translationLanguage": "en"
+    },
+    {
+      "arabic": "كَاتَبَ الطَّالِبُ صَدِيقَهُ.",
+      "citations": [],
+      "id": "example:كتب:3:1",
+      "origin": "originalLearningExample",
+      "review": {
+        "status": "needsReview"
+      },
+      "senseID": "sense:كتب:3:1",
+      "translation": "The student corresponded with his friend.",
+      "translationLanguage": "en"
+    },
+    {
+      "arabic": "اِكْتَتَبَ فِي الْمَجَلَّةِ.",
+      "citations": [],
+      "id": "example:كتب:8:1",
+      "origin": "originalLearningExample",
+      "review": {
+        "status": "needsReview"
+      },
+      "senseID": "sense:كتب:8:1",
+      "translation": "He subscribed to the magazine.",
+      "translationLanguage": "en"
+    },
+    {
+      "arabic": "عَلِمَ الطَّالِبُ الْجَوَابَ.",
+      "citations": [],
+      "id": "example:علم:1:1",
+      "origin": "originalLearningExample",
+      "review": {
+        "status": "needsReview"
+      },
+      "senseID": "sense:علم:1:1",
+      "translation": "The student knew the answer.",
+      "translationLanguage": "en"
+    },
+    {
+      "arabic": "عَلَّمَ الْمُدَرِّسُ الطَّالِبَ.",
+      "citations": [],
+      "id": "example:علم:2:1",
+      "origin": "originalLearningExample",
+      "review": {
+        "status": "needsReview"
+      },
+      "senseID": "sense:علم:2:1",
+      "translation": "The teacher taught the student.",
+      "translationLanguage": "en"
+    },
+    {
+      "arabic": "تَعَلَّمَ الطَّالِبُ الْعَرَبِيَّةَ.",
+      "citations": [],
+      "id": "example:علم:5:1",
+      "origin": "originalLearningExample",
+      "review": {
+        "status": "needsReview"
+      },
+      "senseID": "sense:علم:5:1",
+      "translation": "The student learned Arabic.",
+      "translationLanguage": "en"
+    },
+    {
+      "arabic": "قَالَ الطَّالِبُ شُكْرًا.",
+      "citations": [],
+      "id": "example:قول:1:1",
+      "origin": "originalLearningExample",
+      "review": {
+        "status": "needsReview"
+      },
+      "senseID": "sense:قول:1:1",
+      "translation": "The student said thank you.",
+      "translationLanguage": "en"
+    }
+  ],
+  "formAvailability": [
+    {
+      "citations": [],
+      "formNumber": 1,
+      "note": "Not yet assessed against a named dictionary. Seed entries are unreviewed.",
+      "review": {
+        "status": "needsReview"
+      },
+      "rootID": "root:كتب",
+      "status": "unknown"
+    },
+    {
+      "citations": [],
+      "formNumber": 2,
+      "note": "Not yet assessed against a named dictionary. Seed entries are unreviewed.",
+      "review": {
+        "status": "needsReview"
+      },
+      "rootID": "root:كتب",
+      "status": "unknown"
+    },
+    {
+      "citations": [],
+      "formNumber": 3,
+      "note": "Not yet assessed against a named dictionary. Seed entries are unreviewed.",
+      "review": {
+        "status": "needsReview"
+      },
+      "rootID": "root:كتب",
+      "status": "unknown"
+    },
+    {
+      "citations": [],
+      "formNumber": 4,
+      "note": "Not yet assessed against a named dictionary. Seed entries are unreviewed.",
+      "review": {
+        "status": "needsReview"
+      },
+      "rootID": "root:كتب",
+      "status": "unknown"
+    },
+    {
+      "citations": [],
+      "formNumber": 5,
+      "note": "Not yet assessed against a named dictionary. Seed entries are unreviewed.",
+      "review": {
+        "status": "needsReview"
+      },
+      "rootID": "root:كتب",
+      "status": "unknown"
+    },
+    {
+      "citations": [],
+      "formNumber": 6,
+      "note": "Not yet assessed against a named dictionary. Seed entries are unreviewed.",
+      "review": {
+        "status": "needsReview"
+      },
+      "rootID": "root:كتب",
+      "status": "unknown"
+    },
+    {
+      "citations": [],
+      "formNumber": 7,
+      "note": "Not yet assessed against a named dictionary. Seed entries are unreviewed.",
+      "review": {
+        "status": "needsReview"
+      },
+      "rootID": "root:كتب",
+      "status": "unknown"
+    },
+    {
+      "citations": [],
+      "formNumber": 8,
+      "note": "Not yet assessed against a named dictionary. Seed entries are unreviewed.",
+      "review": {
+        "status": "needsReview"
+      },
+      "rootID": "root:كتب",
+      "status": "unknown"
+    },
+    {
+      "citations": [],
+      "formNumber": 9,
+      "note": "Not yet assessed against a named dictionary. Seed entries are unreviewed.",
+      "review": {
+        "status": "needsReview"
+      },
+      "rootID": "root:كتب",
+      "status": "unknown"
+    },
+    {
+      "citations": [],
+      "formNumber": 10,
+      "note": "Not yet assessed against a named dictionary. Seed entries are unreviewed.",
+      "review": {
+        "status": "needsReview"
+      },
+      "rootID": "root:كتب",
+      "status": "unknown"
+    },
+    {
+      "citations": [],
+      "formNumber": 1,
+      "note": "Not yet assessed against a named dictionary. Seed entries are unreviewed.",
+      "review": {
+        "status": "needsReview"
+      },
+      "rootID": "root:علم",
+      "status": "unknown"
+    },
+    {
+      "citations": [],
+      "formNumber": 2,
+      "note": "Not yet assessed against a named dictionary. Seed entries are unreviewed.",
+      "review": {
+        "status": "needsReview"
+      },
+      "rootID": "root:علم",
+      "status": "unknown"
+    },
+    {
+      "citations": [],
+      "formNumber": 3,
+      "note": "Not yet assessed against a named dictionary. Seed entries are unreviewed.",
+      "review": {
+        "status": "needsReview"
+      },
+      "rootID": "root:علم",
+      "status": "unknown"
+    },
+    {
+      "citations": [],
+      "formNumber": 4,
+      "note": "Not yet assessed against a named dictionary. Seed entries are unreviewed.",
+      "review": {
+        "status": "needsReview"
+      },
+      "rootID": "root:علم",
+      "status": "unknown"
+    },
+    {
+      "citations": [],
+      "formNumber": 5,
+      "note": "Not yet assessed against a named dictionary. Seed entries are unreviewed.",
+      "review": {
+        "status": "needsReview"
+      },
+      "rootID": "root:علم",
+      "status": "unknown"
+    },
+    {
+      "citations": [],
+      "formNumber": 6,
+      "note": "Not yet assessed against a named dictionary. Seed entries are unreviewed.",
+      "review": {
+        "status": "needsReview"
+      },
+      "rootID": "root:علم",
+      "status": "unknown"
+    },
+    {
+      "citations": [],
+      "formNumber": 7,
+      "note": "Not yet assessed against a named dictionary. Seed entries are unreviewed.",
+      "review": {
+        "status": "needsReview"
+      },
+      "rootID": "root:علم",
+      "status": "unknown"
+    },
+    {
+      "citations": [],
+      "formNumber": 8,
+      "note": "Not yet assessed against a named dictionary. Seed entries are unreviewed.",
+      "review": {
+        "status": "needsReview"
+      },
+      "rootID": "root:علم",
+      "status": "unknown"
+    },
+    {
+      "citations": [],
+      "formNumber": 9,
+      "note": "Not yet assessed against a named dictionary. Seed entries are unreviewed.",
+      "review": {
+        "status": "needsReview"
+      },
+      "rootID": "root:علم",
+      "status": "unknown"
+    },
+    {
+      "citations": [],
+      "formNumber": 10,
+      "note": "Not yet assessed against a named dictionary. Seed entries are unreviewed.",
+      "review": {
+        "status": "needsReview"
+      },
+      "rootID": "root:علم",
+      "status": "unknown"
+    },
+    {
+      "citations": [],
+      "formNumber": 1,
+      "note": "Not yet assessed against a named dictionary. Seed entries are unreviewed.",
+      "review": {
+        "status": "needsReview"
+      },
+      "rootID": "root:قول",
+      "status": "unknown"
+    },
+    {
+      "citations": [],
+      "formNumber": 2,
+      "note": "Not yet assessed against a named dictionary. Seed entries are unreviewed.",
+      "review": {
+        "status": "needsReview"
+      },
+      "rootID": "root:قول",
+      "status": "unknown"
+    },
+    {
+      "citations": [],
+      "formNumber": 3,
+      "note": "Not yet assessed against a named dictionary. Seed entries are unreviewed.",
+      "review": {
+        "status": "needsReview"
+      },
+      "rootID": "root:قول",
+      "status": "unknown"
+    },
+    {
+      "citations": [],
+      "formNumber": 4,
+      "note": "Not yet assessed against a named dictionary. Seed entries are unreviewed.",
+      "review": {
+        "status": "needsReview"
+      },
+      "rootID": "root:قول",
+      "status": "unknown"
+    },
+    {
+      "citations": [],
+      "formNumber": 5,
+      "note": "Not yet assessed against a named dictionary. Seed entries are unreviewed.",
+      "review": {
+        "status": "needsReview"
+      },
+      "rootID": "root:قول",
+      "status": "unknown"
+    },
+    {
+      "citations": [],
+      "formNumber": 6,
+      "note": "Not yet assessed against a named dictionary. Seed entries are unreviewed.",
+      "review": {
+        "status": "needsReview"
+      },
+      "rootID": "root:قول",
+      "status": "unknown"
+    },
+    {
+      "citations": [],
+      "formNumber": 7,
+      "note": "Not yet assessed against a named dictionary. Seed entries are unreviewed.",
+      "review": {
+        "status": "needsReview"
+      },
+      "rootID": "root:قول",
+      "status": "unknown"
+    },
+    {
+      "citations": [],
+      "formNumber": 8,
+      "note": "Not yet assessed against a named dictionary. Seed entries are unreviewed.",
+      "review": {
+        "status": "needsReview"
+      },
+      "rootID": "root:قول",
+      "status": "unknown"
+    },
+    {
+      "citations": [],
+      "formNumber": 9,
+      "note": "Not yet assessed against a named dictionary. Seed entries are unreviewed.",
+      "review": {
+        "status": "needsReview"
+      },
+      "rootID": "root:قول",
+      "status": "unknown"
+    },
+    {
+      "citations": [],
+      "formNumber": 10,
+      "note": "Not yet assessed against a named dictionary. Seed entries are unreviewed.",
+      "review": {
+        "status": "needsReview"
+      },
+      "rootID": "root:قول",
+      "status": "unknown"
+    }
+  ],
+  "inflectedForms": [
+    {
+      "citations": [],
+      "features": {
+        "aspect": "perfect",
+        "gender": "masculine",
+        "mood": "notApplicable",
+        "number": "singular",
+        "person": "third",
+        "voice": "active"
+      },
+      "id": "inflection:كتب:1:past-3ms",
+      "lexemeID": "lexeme:كتب:1",
+      "origin": "lexicalOverride",
+      "review": {
+        "status": "needsReview"
+      },
+      "status": "available",
+      "variants": [
+        {
+          "text": "كَتَبَ"
+        }
+      ]
+    },
+    {
+      "citations": [],
+      "features": {
+        "aspect": "imperfect",
+        "gender": "masculine",
+        "mood": "indicative",
+        "number": "singular",
+        "person": "third",
+        "voice": "active"
+      },
+      "id": "inflection:كتب:1:present-3ms",
+      "lexemeID": "lexeme:كتب:1",
+      "origin": "lexicalOverride",
+      "review": {
+        "status": "needsReview"
+      },
+      "status": "available",
+      "variants": [
+        {
+          "text": "يَكْتُبُ"
+        }
+      ]
+    },
+    {
+      "citations": [],
+      "features": {
+        "aspect": "imperative",
+        "gender": "masculine",
+        "mood": "notApplicable",
+        "number": "singular",
+        "person": "second",
+        "voice": "active"
+      },
+      "id": "inflection:كتب:1:imperative-2ms",
+      "lexemeID": "lexeme:كتب:1",
+      "origin": "lexicalOverride",
+      "review": {
+        "status": "needsReview"
+      },
+      "status": "available",
+      "variants": [
+        {
+          "text": "اُكْتُبْ"
+        }
+      ]
+    },
+    {
+      "citations": [],
+      "features": {
+        "aspect": "perfect",
+        "gender": "masculine",
+        "mood": "notApplicable",
+        "number": "singular",
+        "person": "third",
+        "voice": "active"
+      },
+      "id": "inflection:كتب:3:past-3ms",
+      "lexemeID": "lexeme:كتب:3",
+      "origin": "lexicalOverride",
+      "review": {
+        "status": "needsReview"
+      },
+      "status": "available",
+      "variants": [
+        {
+          "text": "كَاتَبَ"
+        }
+      ]
+    },
+    {
+      "citations": [],
+      "features": {
+        "aspect": "imperfect",
+        "gender": "masculine",
+        "mood": "indicative",
+        "number": "singular",
+        "person": "third",
+        "voice": "active"
+      },
+      "id": "inflection:كتب:3:present-3ms",
+      "lexemeID": "lexeme:كتب:3",
+      "origin": "lexicalOverride",
+      "review": {
+        "status": "needsReview"
+      },
+      "status": "available",
+      "variants": [
+        {
+          "text": "يُكَاتِبُ"
+        }
+      ]
+    },
+    {
+      "citations": [],
+      "features": {
+        "aspect": "imperative",
+        "gender": "masculine",
+        "mood": "notApplicable",
+        "number": "singular",
+        "person": "second",
+        "voice": "active"
+      },
+      "id": "inflection:كتب:3:imperative-2ms",
+      "lexemeID": "lexeme:كتب:3",
+      "origin": "lexicalOverride",
+      "review": {
+        "status": "needsReview"
+      },
+      "status": "available",
+      "variants": [
+        {
+          "text": "كَاتِبْ"
+        }
+      ]
+    },
+    {
+      "citations": [],
+      "features": {
+        "aspect": "perfect",
+        "gender": "masculine",
+        "mood": "notApplicable",
+        "number": "singular",
+        "person": "third",
+        "voice": "active"
+      },
+      "id": "inflection:كتب:8:past-3ms",
+      "lexemeID": "lexeme:كتب:8",
+      "origin": "lexicalOverride",
+      "review": {
+        "status": "needsReview"
+      },
+      "status": "available",
+      "variants": [
+        {
+          "text": "اِكْتَتَبَ"
+        }
+      ]
+    },
+    {
+      "citations": [],
+      "features": {
+        "aspect": "imperfect",
+        "gender": "masculine",
+        "mood": "indicative",
+        "number": "singular",
+        "person": "third",
+        "voice": "active"
+      },
+      "id": "inflection:كتب:8:present-3ms",
+      "lexemeID": "lexeme:كتب:8",
+      "origin": "lexicalOverride",
+      "review": {
+        "status": "needsReview"
+      },
+      "status": "available",
+      "variants": [
+        {
+          "text": "يَكْتَتِبُ"
+        }
+      ]
+    },
+    {
+      "citations": [],
+      "features": {
+        "aspect": "imperative",
+        "gender": "masculine",
+        "mood": "notApplicable",
+        "number": "singular",
+        "person": "second",
+        "voice": "active"
+      },
+      "id": "inflection:كتب:8:imperative-2ms",
+      "lexemeID": "lexeme:كتب:8",
+      "origin": "lexicalOverride",
+      "review": {
+        "status": "needsReview"
+      },
+      "status": "available",
+      "variants": [
+        {
+          "text": "اِكْتَتِبْ"
+        }
+      ]
+    },
+    {
+      "citations": [],
+      "features": {
+        "aspect": "perfect",
+        "gender": "masculine",
+        "mood": "notApplicable",
+        "number": "singular",
+        "person": "third",
+        "voice": "active"
+      },
+      "id": "inflection:علم:1:past-3ms",
+      "lexemeID": "lexeme:علم:1",
+      "origin": "lexicalOverride",
+      "review": {
+        "status": "needsReview"
+      },
+      "status": "available",
+      "variants": [
+        {
+          "text": "عَلِمَ"
+        }
+      ]
+    },
+    {
+      "citations": [],
+      "features": {
+        "aspect": "imperfect",
+        "gender": "masculine",
+        "mood": "indicative",
+        "number": "singular",
+        "person": "third",
+        "voice": "active"
+      },
+      "id": "inflection:علم:1:present-3ms",
+      "lexemeID": "lexeme:علم:1",
+      "origin": "lexicalOverride",
+      "review": {
+        "status": "needsReview"
+      },
+      "status": "available",
+      "variants": [
+        {
+          "text": "يَعْلَمُ"
+        }
+      ]
+    },
+    {
+      "citations": [],
+      "features": {
+        "aspect": "imperative",
+        "gender": "masculine",
+        "mood": "notApplicable",
+        "number": "singular",
+        "person": "second",
+        "voice": "active"
+      },
+      "id": "inflection:علم:1:imperative-2ms",
+      "lexemeID": "lexeme:علم:1",
+      "origin": "lexicalOverride",
+      "review": {
+        "status": "needsReview"
+      },
+      "status": "available",
+      "variants": [
+        {
+          "text": "اِعْلَمْ"
+        }
+      ]
+    },
+    {
+      "citations": [],
+      "features": {
+        "aspect": "perfect",
+        "gender": "masculine",
+        "mood": "notApplicable",
+        "number": "singular",
+        "person": "third",
+        "voice": "active"
+      },
+      "id": "inflection:علم:2:past-3ms",
+      "lexemeID": "lexeme:علم:2",
+      "origin": "lexicalOverride",
+      "review": {
+        "status": "needsReview"
+      },
+      "status": "available",
+      "variants": [
+        {
+          "text": "عَلَّمَ"
+        }
+      ]
+    },
+    {
+      "citations": [],
+      "features": {
+        "aspect": "imperfect",
+        "gender": "masculine",
+        "mood": "indicative",
+        "number": "singular",
+        "person": "third",
+        "voice": "active"
+      },
+      "id": "inflection:علم:2:present-3ms",
+      "lexemeID": "lexeme:علم:2",
+      "origin": "lexicalOverride",
+      "review": {
+        "status": "needsReview"
+      },
+      "status": "available",
+      "variants": [
+        {
+          "text": "يُعَلِّمُ"
+        }
+      ]
+    },
+    {
+      "citations": [],
+      "features": {
+        "aspect": "imperative",
+        "gender": "masculine",
+        "mood": "notApplicable",
+        "number": "singular",
+        "person": "second",
+        "voice": "active"
+      },
+      "id": "inflection:علم:2:imperative-2ms",
+      "lexemeID": "lexeme:علم:2",
+      "origin": "lexicalOverride",
+      "review": {
+        "status": "needsReview"
+      },
+      "status": "available",
+      "variants": [
+        {
+          "text": "عَلِّمْ"
+        }
+      ]
+    },
+    {
+      "citations": [],
+      "features": {
+        "aspect": "perfect",
+        "gender": "masculine",
+        "mood": "notApplicable",
+        "number": "singular",
+        "person": "third",
+        "voice": "active"
+      },
+      "id": "inflection:علم:5:past-3ms",
+      "lexemeID": "lexeme:علم:5",
+      "origin": "lexicalOverride",
+      "review": {
+        "status": "needsReview"
+      },
+      "status": "available",
+      "variants": [
+        {
+          "text": "تَعَلَّمَ"
+        }
+      ]
+    },
+    {
+      "citations": [],
+      "features": {
+        "aspect": "imperfect",
+        "gender": "masculine",
+        "mood": "indicative",
+        "number": "singular",
+        "person": "third",
+        "voice": "active"
+      },
+      "id": "inflection:علم:5:present-3ms",
+      "lexemeID": "lexeme:علم:5",
+      "origin": "lexicalOverride",
+      "review": {
+        "status": "needsReview"
+      },
+      "status": "available",
+      "variants": [
+        {
+          "text": "يَتَعَلَّمُ"
+        }
+      ]
+    },
+    {
+      "citations": [],
+      "features": {
+        "aspect": "imperative",
+        "gender": "masculine",
+        "mood": "notApplicable",
+        "number": "singular",
+        "person": "second",
+        "voice": "active"
+      },
+      "id": "inflection:علم:5:imperative-2ms",
+      "lexemeID": "lexeme:علم:5",
+      "origin": "lexicalOverride",
+      "review": {
+        "status": "needsReview"
+      },
+      "status": "available",
+      "variants": [
+        {
+          "text": "تَعَلَّمْ"
+        }
+      ]
+    },
+    {
+      "citations": [],
+      "features": {
+        "aspect": "perfect",
+        "gender": "masculine",
+        "mood": "notApplicable",
+        "number": "singular",
+        "person": "third",
+        "voice": "active"
+      },
+      "id": "inflection:قول:1:past-3ms",
+      "lexemeID": "lexeme:قول:1",
+      "origin": "lexicalOverride",
+      "review": {
+        "status": "needsReview"
+      },
+      "status": "available",
+      "variants": [
+        {
+          "text": "قَالَ"
+        }
+      ]
+    },
+    {
+      "citations": [],
+      "features": {
+        "aspect": "imperfect",
+        "gender": "masculine",
+        "mood": "indicative",
+        "number": "singular",
+        "person": "third",
+        "voice": "active"
+      },
+      "id": "inflection:قول:1:present-3ms",
+      "lexemeID": "lexeme:قول:1",
+      "origin": "lexicalOverride",
+      "review": {
+        "status": "needsReview"
+      },
+      "status": "available",
+      "variants": [
+        {
+          "text": "يَقُولُ"
+        }
+      ]
+    },
+    {
+      "citations": [],
+      "features": {
+        "aspect": "imperative",
+        "gender": "masculine",
+        "mood": "notApplicable",
+        "number": "singular",
+        "person": "second",
+        "voice": "active"
+      },
+      "id": "inflection:قول:1:imperative-2ms",
+      "lexemeID": "lexeme:قول:1",
+      "origin": "lexicalOverride",
+      "review": {
+        "status": "needsReview"
+      },
+      "status": "available",
+      "variants": [
+        {
+          "text": "قُلْ"
+        }
+      ]
+    }
+  ],
+  "lexemes": [
+    {
+      "attestation": "unverified",
+      "citations": [
+        {
+          "accessedAt": "2026-10-19",
+          "coverage": "root",
+          "locator": "https://corpus.quran.com/qurandictionary.jsp?q=ktb",
+          "note": "Migrated root reference; per-lexeme and per-sense verification is pending.",
+          "sourceID": "source:root-reference:كتب"
+        }
+      ],
+      "formNumber": 1,
+      "id": "lexeme:كتب:1",
+      "lemma": "كَتَبَ",
+      "note": "The simplest verb form. Its vowels are lexical data: the present vowel cannot always be predicted from the root.",
+      "review": {
+        "status": "needsReview"
+      },
+      "rootID": "root:كتب",
+      "transliteration": "kataba",
+      "vowelClass": {
+        "perfect": "a",
+        "imperfect": "u"
+      }
+    },
+    {
+      "attestation": "unverified",
+      "citations": [
+        {
+          "sourceID": "source:wiktionary:كاتب",
+          "locator": "Arabic / Verb / senses and conjugation",
+          "coverage": "lexeme",
+          "accessedAt": "2026-10-19",
+          "note": "Supports the modern sense in the seed. Does not verify the original learning sentence or its preposition."
+        },
+        {
+          "accessedAt": "2026-10-19",
+          "coverage": "root",
+          "locator": "https://corpus.quran.com/qurandictionary.jsp?q=ktb",
+          "note": "Migrated root reference; per-lexeme and per-sense verification is pending.",
+          "sourceID": "source:root-reference:كتب"
+        }
+      ],
+      "formNumber": 3,
+      "id": "lexeme:كتب:3",
+      "lemma": "كَاتَبَ",
+      "note": "Here Form III carries the idea of writing to someone. A pattern suggests a relationship; each meaning still needs its own dictionary entry.",
+      "review": {
+        "status": "needsReview"
+      },
+      "rootID": "root:كتب",
+      "transliteration": "kātaba"
+    },
+    {
+      "attestation": "unverified",
+      "citations": [
+        {
+          "sourceID": "source:wiktionary:اكتتب",
+          "locator": "Arabic / Verb / senses and conjugation",
+          "coverage": "lexeme",
+          "accessedAt": "2026-10-19",
+          "note": "Supports the modern sense in the seed. Does not verify the original learning sentence or its preposition."
+        },
+        {
+          "accessedAt": "2026-10-19",
+          "coverage": "root",
+          "locator": "https://corpus.quran.com/qurandictionary.jsp?q=ktb",
+          "note": "Migrated root reference; per-lexeme and per-sense verification is pending.",
+          "sourceID": "source:root-reference:كتب"
+        }
+      ],
+      "formNumber": 8,
+      "id": "lexeme:كتب:8",
+      "lemma": "اِكْتَتَبَ",
+      "note": "This modern sense has a Wiktionary reference. Its usage and this original example still await Arabic editorial review.",
+      "review": {
+        "status": "needsReview"
+      },
+      "rootID": "root:كتب",
+      "transliteration": "iktataba"
+    },
+    {
+      "attestation": "unverified",
+      "citations": [
+        {
+          "accessedAt": "2026-10-19",
+          "coverage": "root",
+          "locator": "https://corpus.quran.com/qurandictionary.jsp?q=Elm",
+          "note": "Migrated root reference; per-lexeme and per-sense verification is pending.",
+          "sourceID": "source:root-reference:علم"
+        }
+      ],
+      "formNumber": 1,
+      "id": "lexeme:علم:1",
+      "lemma": "عَلِمَ",
+      "note": "Notice the i vowel in the past: Form I does not have one universal vowel pattern.",
+      "review": {
+        "status": "needsReview"
+      },
+      "rootID": "root:علم",
+      "transliteration": "ʿalima",
+      "vowelClass": {
+        "perfect": "i",
+        "imperfect": "a"
+      }
+    },
+    {
+      "attestation": "unverified",
+      "citations": [
+        {
+          "accessedAt": "2026-10-19",
+          "coverage": "root",
+          "locator": "https://corpus.quran.com/qurandictionary.jsp?q=Elm",
+          "note": "Migrated root reference; per-lexeme and per-sense verification is pending.",
+          "sourceID": "source:root-reference:علم"
+        }
+      ],
+      "formNumber": 2,
+      "id": "lexeme:علم:2",
+      "lemma": "عَلَّمَ",
+      "note": "The doubled middle consonant marks Form II. Here the meaning moves from knowing to helping someone know.",
+      "review": {
+        "status": "needsReview"
+      },
+      "rootID": "root:علم",
+      "transliteration": "ʿallama"
+    },
+    {
+      "attestation": "unverified",
+      "citations": [
+        {
+          "accessedAt": "2026-10-19",
+          "coverage": "root",
+          "locator": "https://corpus.quran.com/qurandictionary.jsp?q=Elm",
+          "note": "Migrated root reference; per-lexeme and per-sense verification is pending.",
+          "sourceID": "source:root-reference:علم"
+        }
+      ],
+      "formNumber": 5,
+      "id": "lexeme:علم:5",
+      "lemma": "تَعَلَّمَ",
+      "note": "Here Form V expresses learning for oneself. Compare it with Form II, to teach.",
+      "review": {
+        "status": "needsReview"
+      },
+      "rootID": "root:علم",
+      "transliteration": "taʿallama"
+    },
+    {
+      "attestation": "unverified",
+      "citations": [
+        {
+          "accessedAt": "2026-10-19",
+          "coverage": "root",
+          "locator": "https://corpus.quran.com/qurandictionary.jsp?q=qwl",
+          "note": "Migrated root reference; per-lexeme and per-sense verification is pending.",
+          "sourceID": "source:root-reference:قول"
+        }
+      ],
+      "formNumber": 1,
+      "id": "lexeme:قول:1",
+      "lemma": "قَالَ",
+      "note": "A hollow root: the middle و changes in the past, and the imperative is قُلْ. These are explicit lexical forms, not concatenated letters.",
+      "review": {
+        "status": "needsReview"
+      },
+      "rootID": "root:قول",
+      "transliteration": "qāla",
+      "vowelClass": {
+        "perfect": "a",
+        "imperfect": "u"
+      }
+    }
+  ],
+  "proposals": [],
+  "roots": [
+    {
+      "aliases": [],
+      "citations": [
+        {
+          "accessedAt": "2026-10-19",
+          "coverage": "root",
+          "locator": "https://corpus.quran.com/qurandictionary.jsp?q=ktb",
+          "note": "Migrated root reference; per-lexeme and per-sense verification is pending.",
+          "sourceID": "source:root-reference:كتب"
+        }
+      ],
+      "consonants": [
+        "ك",
+        "ت",
+        "ب"
+      ],
+      "id": "root:كتب",
+      "note": "A book, a writer, a library. Follow the same three letters into a family of related meanings.",
+      "review": {
+        "status": "needsReview"
+      },
+      "title": "Writing & written things",
+      "transliteration": "k · t · b"
+    },
+    {
+      "aliases": [],
+      "citations": [
+        {
+          "accessedAt": "2026-10-19",
+          "coverage": "root",
+          "locator": "https://corpus.quran.com/qurandictionary.jsp?q=Elm",
+          "note": "Migrated root reference; per-lexeme and per-sense verification is pending.",
+          "sourceID": "source:root-reference:علم"
+        }
+      ],
+      "consonants": [
+        "ع",
+        "ل",
+        "م"
+      ],
+      "id": "root:علم",
+      "note": "Know something. Teach it to someone. Learn it yourself. One root, three different perspectives.",
+      "review": {
+        "status": "needsReview"
+      },
+      "title": "Knowing, teaching & learning",
+      "transliteration": "ʿ · l · m"
+    },
+    {
+      "aliases": [],
+      "citations": [
+        {
+          "accessedAt": "2026-10-19",
+          "coverage": "root",
+          "locator": "https://corpus.quran.com/qurandictionary.jsp?q=qwl",
+          "note": "Migrated root reference; per-lexeme and per-sense verification is pending.",
+          "sourceID": "source:root-reference:قول"
+        }
+      ],
+      "consonants": [
+        "ق",
+        "و",
+        "ل"
+      ],
+      "id": "root:قول",
+      "note": "The middle root letter is و, but the past-tense word is قَالَ. Some roots need more than a pattern.",
+      "review": {
+        "status": "needsReview"
+      },
+      "title": "Saying & speaking",
+      "transliteration": "q · w · l"
+    }
+  ],
+  "schemaVersion": 2,
+  "senses": [
+    {
+      "citations": [],
+      "gloss": "to write",
+      "id": "sense:كتب:1:1",
+      "language": "en",
+      "lexemeID": "lexeme:كتب:1",
+      "prepositions": [],
+      "register": "unspecified",
+      "review": {
+        "status": "needsReview"
+      },
+      "revision": 1,
+      "variety": "msa"
+    },
+    {
+      "citations": [
+        {
+          "sourceID": "source:wiktionary:كاتب",
+          "locator": "Arabic / Verb / senses and conjugation",
+          "coverage": "sense",
+          "accessedAt": "2026-10-19",
+          "note": "Supports the modern sense in the seed. Does not verify the original learning sentence or its preposition."
+        }
+      ],
+      "gloss": "to correspond with",
+      "id": "sense:كتب:3:1",
+      "language": "en",
+      "lexemeID": "lexeme:كتب:3",
+      "prepositions": [],
+      "register": "unspecified",
+      "review": {
+        "status": "needsReview"
+      },
+      "revision": 1,
+      "variety": "msa"
+    },
+    {
+      "citations": [
+        {
+          "sourceID": "source:wiktionary:اكتتب",
+          "locator": "Arabic / Verb / senses and conjugation",
+          "coverage": "sense",
+          "accessedAt": "2026-10-19",
+          "note": "Supports the modern sense in the seed. Does not verify the original learning sentence or its preposition."
+        }
+      ],
+      "gloss": "to subscribe; to sign up",
+      "id": "sense:كتب:8:1",
+      "language": "en",
+      "lexemeID": "lexeme:كتب:8",
+      "prepositions": [],
+      "register": "unspecified",
+      "review": {
+        "status": "needsReview"
+      },
+      "revision": 1,
+      "variety": "msa"
+    },
+    {
+      "citations": [],
+      "gloss": "to know",
+      "id": "sense:علم:1:1",
+      "language": "en",
+      "lexemeID": "lexeme:علم:1",
+      "prepositions": [],
+      "register": "unspecified",
+      "review": {
+        "status": "needsReview"
+      },
+      "revision": 1,
+      "variety": "msa"
+    },
+    {
+      "citations": [],
+      "gloss": "to teach",
+      "id": "sense:علم:2:1",
+      "language": "en",
+      "lexemeID": "lexeme:علم:2",
+      "prepositions": [],
+      "register": "unspecified",
+      "review": {
+        "status": "needsReview"
+      },
+      "revision": 1,
+      "variety": "msa"
+    },
+    {
+      "citations": [],
+      "gloss": "to learn",
+      "id": "sense:علم:5:1",
+      "language": "en",
+      "lexemeID": "lexeme:علم:5",
+      "prepositions": [],
+      "register": "unspecified",
+      "review": {
+        "status": "needsReview"
+      },
+      "revision": 1,
+      "variety": "msa"
+    },
+    {
+      "citations": [],
+      "gloss": "to say",
+      "id": "sense:قول:1:1",
+      "language": "en",
+      "lexemeID": "lexeme:قول:1",
+      "prepositions": [],
+      "register": "unspecified",
+      "review": {
+        "status": "needsReview"
+      },
+      "revision": 1,
+      "variety": "msa"
+    }
+  ],
+  "sources": [
+    {
+      "id": "source:original-seed",
+      "note": "Original project draft; no redistribution license assigned. Arabic editorial review pending.",
+      "reuseStatus": "projectOriginal",
+      "title": "Awzaan original seed content",
+      "url": "urn:juthoor:original-seed"
+    },
+    {
+      "id": "source:root-reference:كتب",
+      "note": "Link only. Evidence of root usage; not a license to redistribute the dataset or evidence for every modern sense.",
+      "reuseStatus": "referenceOnly",
+      "title": "Quranic Arabic Corpus root reference: كتب",
+      "url": "https://corpus.quran.com/qurandictionary.jsp?q=ktb"
+    },
+    {
+      "id": "source:root-reference:علم",
+      "note": "Link only. Evidence of root usage; not a license to redistribute the dataset or evidence for every modern sense.",
+      "reuseStatus": "referenceOnly",
+      "title": "Quranic Arabic Corpus root reference: علم",
+      "url": "https://corpus.quran.com/qurandictionary.jsp?q=Elm"
+    },
+    {
+      "id": "source:root-reference:قول",
+      "note": "Link only. Evidence of root usage; not a license to redistribute the dataset or evidence for every modern sense.",
+      "reuseStatus": "referenceOnly",
+      "title": "Quranic Arabic Corpus root reference: قول",
+      "url": "https://corpus.quran.com/qurandictionary.jsp?q=qwl"
+    },
+    {
+      "id": "source:wiktionary:كاتب",
+      "title": "Wiktionary contributors — كاتب Arabic verb",
+      "url": "https://en.wiktionary.org/w/index.php?title=كاتب&oldid=92999325",
+      "licenseIdentifier": "CC-BY-SA-4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "reuseStatus": "referenceOnly",
+      "attribution": "Wiktionary contributors, كاتب, revision 92999325",
+      "snapshot": "92999325",
+      "note": "Reference link for the existing original seed wording, not a bulk dictionary import. Editorial approval remains pending."
+    },
+    {
+      "id": "source:wiktionary:اكتتب",
+      "title": "Wiktionary contributors — اكتتب Arabic verb",
+      "url": "https://en.wiktionary.org/w/index.php?title=اكتتب&oldid=93321679",
+      "licenseIdentifier": "CC-BY-SA-4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "reuseStatus": "referenceOnly",
+      "attribution": "Wiktionary contributors, اكتتب, revision 93321679",
+      "snapshot": "93321679",
+      "note": "Reference link for the existing original seed wording, not a bulk dictionary import. Editorial approval remains pending."
+    }
+  ]
+}

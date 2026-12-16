@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "terms": [
+    {"id":"domain:media","dimension":"domain","label":"Media Arabic","description":"Usage evidenced in news or media; not inferred from a political gloss."},
+    {"id":"domain:politics","dimension":"domain","label":"Politics"},
+    {"id":"domain:medicine","dimension":"domain","label":"Medicine"},
+    {"id":"domain:law","dimension":"domain","label":"Law"},
+    {"id":"register:slang","dimension":"register","label":"Slang"},
+    {"id":"register:colloquial","dimension":"register","label":"Colloquial"},
+    {"id":"register:poetic","dimension":"register","label":"Poetic"},
+    {"id":"register:literary","dimension":"register","label":"Literary"},
+    {"id":"variety:msa","dimension":"variety","label":"Modern Standard Arabic"},
+    {"id":"region:egypt","dimension":"region","label":"Egypt"},
+    {"id":"region:levant","dimension":"region","label":"Levant"},
+    {"id":"region:iraq","dimension":"region","label":"Iraq"},
+    {"id":"frequency:common","dimension":"frequency","label":"Frequently used","description":"Requires a named corpus, counts, sample size and observation scope; not an LLM popularity guess."}
+  ],
+  "assertions": []
+}

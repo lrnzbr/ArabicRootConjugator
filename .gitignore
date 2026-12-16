@@ -9,3 +9,11 @@ DerivedData/
 .env
 .env.*
 !.env.example
+
+# Private content-agent jobs, PDF page images, model responses and local databases.
+.content-agent/
+data/agent/
+__pycache__/
+
+# Signed release artifacts and Xcode distribution logs.
+.release-artifacts/

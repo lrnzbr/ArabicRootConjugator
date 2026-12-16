@@ -1,13 +1,13 @@
 # Development handoff
 
-This repository uses `master` as its only branch. The app, browser preview, pilot data, feedback backend schema, tests, and documentation are committed together there. There are no separate feature branches to fetch or merge as of November 10, 2026.
+This repository uses `main` as its only branch. The app, browser preview, pilot data, content agent, backend schemas, tests, and documentation are consolidated there. The former `master` history is preserved in `main`.
 
 ## Resume on another Mac
 
 ```sh
 git clone https://github.com/lrnzbr/ArabicRootConjugator.git
 cd ArabicRootConjugator
-git switch master
+git switch main
 bash scripts/check.sh
 bash scripts/build-ios.sh
 ```
@@ -30,3 +30,10 @@ The last documented release operation was the successful upload and processing o
 The seed and pilot meanings and generated conjugations still need Arabic editorial review. The 136-form morphology worksheet and 23 imported pilot meanings are under `tests/fixtures/` and `data/pilot/`. Complete VoiceOver, Dynamic Type, larger iPhone and iPad checks. The plan for broader dictionary content, irregular morphology, and moderated proposals/voting is in [EXECUTION_PLAN.md](EXECUTION_PLAN.md). [VERIFICATION.md](VERIFICATION.md) records the last local and hosted checks; [FEEDBACK_BETA.md](FEEDBACK_BETA.md) covers the connected Supabase project.
 
 The prototype's local votes are a demonstration only. The native app still uses the seed dataset; the Wiktionary pilot is available only in the browser. Do not treat imported or generated forms as editorially approved.
+
+
+## Content-agent milestone — 2026-12-12
+
+The local content agent is implemented and has processed two real PDF page jobs using the existing Codex account. Native and default browser resources now include nine roots, thirteen lexemes and nineteen pending senses. The original seed remains in `data/seed/lexicon.json`; the Wiktionary pilot remains separate. Open metadata claims support domain, register, region, variety, frequency and future dimensions. The private Supabase catalog has the matching snapshot, without granting app accounts catalog access.
+
+Start with [CONTENT_AGENT.md](CONTENT_AGENT.md) for source registration, bounded runs, queue recovery, candidate review, metadata packages, safe publication and catalog sync. Local `.content-agent/` state is ignored by git; copy it separately to retain jobs and review history on another machine. No new TestFlight build was distributed for this milestone. Full checks, database constraints/isolation checks and simulator builds pass; new Arabic content still needs editorial review.

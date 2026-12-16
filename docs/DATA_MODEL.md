@@ -77,3 +77,10 @@ The [Wiktionary pilot adapter](PILOT_IMPORT.md) builds a separate version 2 docu
 `tests/fixtures/legacy-roots-v1.json` preserves the original source array for migration checks. `tests/fixtures/irregular-roots-v2.json` covers the irregular classes, alternative surfaces, multiple Form I vowel classes under حسب, multiple senses, explicit unavailable cells and a separate community proposal.
 
 A source-scoped absence and its reviewer in the latter file are explicitly synthetic test data. They are not claims that كتب Form IX is absent from any real dictionary. The fixture is never bundled in the iOS app or used to generate the default browser preview.
+
+
+## Sourced flexible metadata and private catalog
+
+Schema 2 now accepts an optional `metadata` envelope with `schemaVersion: 1`, `terms` and `assertions`. Terms use open namespaced IDs and dimensions. Assertions target a root, lexeme, sense or example, retaining independent origin, review, confidence and metadata-specific citations. Arbitrary nested JSON is allowed only inside `details`; unknown structural fields still fail validation. Frequency observations require a named corpus and valid counts. Rejected claims do not appear in UI projections. PDF snapshots can use content-addressed `urn:sha256:` source URLs without exposing them as external web links.
+
+The [content agent](CONTENT_AGENT.md) preserves the original three-root base at `data/seed/lexicon.json`. The bundled resource now includes the first PDF-derived draft batch. `backend/content_schema.sql` stores immutable source and dataset snapshots, lexical parent links, scoped metadata assertions, taxonomy definitions, JSONB details and full-text indexes in private `lexicon_admin` tables. SQLite holds local extraction jobs and review/audit state. The complete document remains available for lossless offline export, including irregular overrides, missing forms and form availability. Optional pgvector records are derived indexes tied to exact content hashes; they never replace those canonical records.

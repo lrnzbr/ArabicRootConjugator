@@ -14,6 +14,8 @@ Keep the current database quota, Auth IP rate limit and RLS controls for this be
 
 ## TestFlight handoff
 
+The [friends beta setup sheet](TESTFLIGHT_SETUP.md) now contains the proposed organizer-only internal group, copy-ready TestFlight fields and a twelve-case device worksheet. These are prepared artifacts, not a created group. On November 12, 2026 the available session had no authenticated App Store Connect access; current build status, group creation/review and invitations remain pending.
+
 The bundle ID is confirmed as `dev.lorenzobrown.ArabicRootTranslator` and the monitored beta support address is `lorenzo@vydr.io`. The archive uses the team's Apple Development identity; Xcode's App Store Connect export successfully re-signed it with the team's cloud-managed distribution certificate and explicit App Store provisioning profile. Before enabling testers or submitting an external beta review:
 
 1. Confirm that automatic signing selects team `L63W9QSW59` for the registered `dev.lorenzobrown.ArabicRootTranslator` bundle ID.
@@ -47,4 +49,50 @@ bash scripts/check.sh
 bash scripts/build-ios.sh
 ```
 
-The first command validates the data, morphology, search, feedback, project file, export-compliance setting, privacy manifest, display name and icon constraints. The second is an unsigned compile baseline for both simulator architectures. The Release archive, local App Store Connect export and build 3 upload also pass; tester configuration and the physical-device/TestFlight run remain release operations rather than local checks.
+The first command validates the data, morphology, search, feedback, project file, export-compliance setting, privacy manifest, display name and icon constraints. The second is an unsigned compile baseline for both simulator architectures. The Release archive, local App Store Connect export and build 3 upload also pass; the organizer has since confirmed an existing TestFlight installation. The remaining physical-device/TestFlight behaviors still need to be exercised and recorded.
+
+## Organizer device session, November 12
+
+The organizer confirms the installation shown in App Store Connect is theirs. Reuse the existing tester enrollment. The screenshot confirms the uploaded 1.0 (3) row, Ready to Submit, one invitation and one installation; it does not establish the handset model, iOS version or which behaviors work. The next operation is the [first device session](TESTFLIGHT_SETUP.md#first-device-session), including the labeled offline report and one-row receipt check. Group creation and external beta review are not prerequisites for testing an already installed build.
+
+## Picker spacing candidate 1.0 (4)
+
+The organizer reported that the ب dot in the row above selected ت overlaps it, making ت look like ث in build 3. The screenshot is preserved as [selector-overlap-build-3.png](screenshots/selector-overlap-build-3.png). The exact text-size setting was not separately confirmed.
+
+Candidate build 4 replaces the SwiftUI wheel's implicit row sizing with a native UIPickerView bridge. Each row uses the Arabic font's line height plus 20 points of vertical clearance, at least 64 points total. The viewport reserves three rows; letter size and row height scale together with Dynamic Type. Each centered label clips to its own row. Root bindings, shortcut-driven selection and the existing adjustable accessibility interface remain wired; those interactions still require a device regression pass because the underlying wheel implementation changed.
+
+The simulator build, signed generic-device Release archive and release checks pass. The archive was checked for version 1.0 (4), the unchanged bundle ID, the intended Supabase project and the privacy manifest. Distribution export succeeded, producing `/private/tmp/awzaan-testflight-1.0-4/ArabicRootTranslator.ipa`. Upload then failed before transfer because Xcode could not load valid Apple-account credentials (missing Xcode-Username) and requires App Store Connect access for team L63W9QSW59. Those command-line failures are historical: on November 13 the organizer confirmed a successful interactive upload after exiting Organizer full screen. Apple processing and TestFlight availability are not yet verified. This local compile/archive validation does not establish that the visual issue is resolved on the organizer's phone.
+
+Retest ب, ت and ث at normal text size and the largest accessibility size, scroll through dotted letters in all three columns, choose each root shortcut and adjust the columns with VoiceOver. Confirm selected letters match the resulting root, dots remain distinct and the Conjugate button stays reachable by scrolling.
+
+The signed archive is `/private/tmp/awzaan-1.0-4.xcarchive`. The following command is retained as the historical retry procedure. Build 4 has since been uploaded by the organizer; do not run it again merely to verify processing:
+
+```bash
+DEVELOPER_DIR=/Applications/Xcode.app/Contents/Developer xcodebuild -exportArchive \
+  -archivePath /private/tmp/awzaan-1.0-4.xcarchive \
+  -exportPath /private/tmp/awzaan-testflight-upload-1.0-4 \
+  -exportOptionsPlist config/UploadOptions-TestFlight.plist \
+  -allowProvisioningUpdates
+```
+
+Run from the repository root. This command performs the upload, not just a local export. Verify successful upload and Apple processing before telling the organizer to install build 4.
+
+### Upload retry after reauthentication
+
+The organizer reported Xcode ready. A fresh upload attempt in Xcode 27.2 still exited 70 with Failed to Use Accounts / App Store Connect access for L63W9QSW59 required. The earlier missing Xcode-Username message no longer appeared. Both Xcode 27.2 and Xcode-27.1 were running; trying the same archive with 27.1 produced the same team-access error. No successful upload is claimed, and no certificates, accounts or permissions were removed or changed.
+
+The prepared archive was opened with `/Applications/Xcode.app` so the organizer can use its interactive Organizer distribution flow: select 1.0 (4), Distribute App, then the TestFlight/App Store Connect upload method and the Apple account/team that owns Awzaan. Labels may differ by Xcode version. If it stops, capture the exact account/team or error screen before further changes. Do not create a replacement app, change the bundle ID or increment the build solely because of this account error.
+
+### Build 4 uploaded, November 13
+
+The organizer confirmed that exiting full screen made Distribute App respond and that the app uploaded to App Store Connect. Record build 1.0 (4) as uploaded by user report; do not retry its upload or create another build for the earlier UI problem. Apple processing, assignment to the existing tester group and installation of build 4 are still unverified. The phone's last confirmed installed version remains 1.0 (3).
+
+Next confirm that 1.0 (4) is processed under Awzaan > TestFlight. If the update is not offered to the organizer, add build 4 to the existing tester group. Update through TestFlight without deleting the app. Confirm the installed build is 4, then compare ب / ت / ث at both normal and largest accessibility sizes in all three wheels, try the root shortcuts and verify that Conjugate opens the selected root. Follow with the adjustable VoiceOver test. Preserve the build 3 failure as historical evidence until the new-build result is recorded.
+
+### Build 4 installed and selector retest passed
+
+The organizer confirms installed TestFlight 1.0 (4), separated letters at normal and largest text sizes, and working root shortcuts and Conjugate. These user-reported device results close the dotted-letter overlap regression. No code change or new upload is needed for this result. The next test is VoiceOver, followed by the remaining larger-text screens and device matrix. This confirmation does not imply that all accessibility or typed-input cases pass.
+
+### Build 4 VoiceOver check passed
+
+The organizer confirms that wheel labels/values are announced correctly, letter adjustments work and focus returns after dismissing the report sheet. Continue with the [held-report test](TESTFLIGHT_SETUP.md#next-test-hold-and-resume-a-meaning-report), verifying the unsent state before allowing an explicit resume. Larger-text screens beyond the selectors and the remaining device matrix are still pending.

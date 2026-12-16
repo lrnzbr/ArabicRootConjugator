@@ -1,0 +1,68 @@
+{
+  "schemaVersion": 1,
+  "state": "hold_resume_and_meaning_context_passed_lookup_pending",
+  "appName": "Awzaan",
+  "bundleID": "dev.lorenzobrown.ArabicRootTranslator",
+  "appleTeamID": "L63W9QSW59",
+  "candidate": {
+    "marketingVersion": "1.0",
+    "buildNumber": "4",
+    "currentHostedStatus": "available_to_organizer_user_reported",
+    "localStatus": "signed_archive_and_distribution_export_passed",
+    "uploadEvidence": "Organizer confirmed successful App Store Connect upload after exiting full screen in Xcode Organizer on November 13, 2026"
+  },
+  "externalGroup": {
+    "name": "Awzaan Friends Beta",
+    "publicLinkEnabled": false,
+    "automaticDistributionEnabled": false,
+    "state": "deferred_until_friends_are_added"
+  },
+  "internalGroupIfNeeded": {
+    "name": "Awzaan Internal QA",
+    "automaticDistributionEnabled": false
+  },
+  "feedbackEmail": "lorenzo@vydr.io",
+  "locale": "en-US",
+  "testerEmails": [],
+  "pending": [
+    "Run typed vocalized-root, invalid-length and missing-entry lookup checks on build 4",
+    "Complete generated-cell reporting, remaining larger-text screens, support/privacy and additional-device cases"
+  ],
+  "activeGroup": {
+    "name": null,
+    "evidence": "App Store Connect screenshot shows a group badge labeled AI; exact group name/type not verified",
+    "reuseExisting": true
+  },
+  "testerCount": 1,
+  "testerAddressSource": "Organizer address supplied in chat; not stored in the repository",
+  "organizerInstallation": {
+    "confirmed": true,
+    "evidence": "Organizer confirms installed TestFlight 1.0 (4), distinct selector letters at normal/largest text sizes, working root shortcuts and Conjugate",
+    "installedVersion": "1.0 (4) (user-confirmed)",
+    "device": "iPhone Duo (user-reported)",
+    "iosVersion": "27.3 developer beta (user-reported)"
+  },
+  "deviceResults": {
+    "offlineSavedRoot": "pass_user_reported",
+    "reportDelivery": "pass_user_reported_server_verified",
+    "verifiedReportID": "be5498a5-e28b-4d37-a460-5996f0986ade",
+    "selectorLayoutBuild3": "failed_historical_resolved_in_build4_by_user_report",
+    "selectorLayoutBuild4": "pass_user_reported_normal_and_largest_text",
+    "rootShortcutsAndConjugateBuild4": "pass_user_reported",
+    "voiceOverWheelAndReportFocusBuild4": "pass_user_reported",
+    "heldReportPersistenceBuild4": "pass_user_reported_actual_comment_absence_not_verified",
+    "meaningContextBuild4": "server_verified_for_two_test_reports",
+    "meaningReportIDs": [
+      "b3fa5374-e27c-4766-9510-1a5677a50d2e",
+      "42076be9-692d-4c75-a1f2-610e0c70a1e2"
+    ],
+    "holdResumeDuplicateCheck": "pass_two_intentional_reports_match_two_hosted_ids",
+    "holdResumeBuild4": "pass_user_reported_server_receipts_verified"
+  },
+  "lastUploadedBuild": {
+    "marketingVersion": "1.0",
+    "buildNumber": "4",
+    "evidence": "Organizer confirms upload and subsequent installation of build 1.0 (4)",
+    "reportedUploadDate": "2026-11-13"
+  }
+}

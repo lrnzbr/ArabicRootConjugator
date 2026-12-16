@@ -32,13 +32,63 @@ struct DictionarySource: Codable, Identifiable, Hashable {
     var note: String
 }
 
-enum EvidenceCoverage: String, Codable { case root, lexeme, sense, inflection, example }
+enum EvidenceCoverage: String, Codable { case root, lexeme, sense, inflection, example, metadata }
 struct Citation: Codable, Hashable {
     var sourceID: String
     var locator: String
     var coverage: EvidenceCoverage
     var accessedAt: String?
     var note: String
+}
+
+// Metadata is a set of sourced claims, not a single classification forced on
+// every sense. Open dimension names and JSON details permit future use cases.
+enum MetadataValue: Codable, Hashable {
+    case string(String), number(Double), bool(Bool), array([MetadataValue]), object([String: MetadataValue]), null
+    init(from decoder: Decoder) throws {
+        let c = try decoder.singleValueContainer()
+        if c.decodeNil() { self = .null }
+        else if let v = try? c.decode(Bool.self) { self = .bool(v) }
+        else if let v = try? c.decode(Double.self) { self = .number(v) }
+        else if let v = try? c.decode(String.self) { self = .string(v) }
+        else if let v = try? c.decode([MetadataValue].self) { self = .array(v) }
+        else { self = .object(try c.decode([String: MetadataValue].self)) }
+    }
+    func encode(to encoder: Encoder) throws {
+        var c = encoder.singleValueContainer()
+        switch self {
+        case .string(let v): try c.encode(v)
+        case .number(let v): try c.encode(v)
+        case .bool(let v): try c.encode(v)
+        case .array(let v): try c.encode(v)
+        case .object(let v): try c.encode(v)
+        case .null: try c.encodeNil()
+        }
+    }
+}
+struct MetadataTerm: Codable, Identifiable, Hashable {
+    var id: String
+    var dimension: String
+    var label: String
+    var description: String?
+}
+enum MetadataTargetKind: String, Codable { case root, lexeme, sense, example }
+enum MetadataOrigin: String, Codable { case imported, editorial, modelProposed }
+struct MetadataAssertion: Codable, Identifiable, Hashable {
+    var id: String
+    var targetKind: MetadataTargetKind
+    var targetID: String
+    var termID: String
+    var origin: MetadataOrigin
+    var confidence: Double?
+    var citations: [Citation]
+    var review: Review
+    var details: [String: MetadataValue]?
+}
+struct LexicalMetadata: Codable, Hashable {
+    var schemaVersion: Int
+    var terms: [MetadataTerm]
+    var assertions: [MetadataAssertion]
 }
 
 enum RootTrait: String, Codable, CaseIterable {
@@ -228,10 +278,21 @@ struct LexiconDocument: Codable, Equatable {
     var inflectedForms: [InflectedForm]
     var examples: [LearningExample]
     var proposals: [TranslationProposal]
+    var metadata: LexicalMetadata? = nil
 
     func root(for key: String) -> LexicalRoot? {
         // Aliases are explicit. Do not collapse hamza seats or weak letters globally.
         roots.first { ($0.key == key || $0.aliases.contains(key)) && $0.review.status != .rejected }
+    }
+
+    func metadataBadges(targetIDs: Set<String>) -> [MetadataBadge]? {
+        guard let metadata else { return nil }
+        let badges = metadata.assertions.filter { targetIDs.contains($0.targetID) && $0.review.status != .rejected }.compactMap { assertion -> MetadataBadge? in
+            guard let term = metadata.terms.first(where: { $0.id == assertion.termID }) else { return nil }
+            return MetadataBadge(id: assertion.id, termID: term.id, dimension: term.dimension,
+                label: term.label, reviewStatus: assertion.review.status, origin: assertion.origin)
+        }.sorted { $0.id < $1.id }
+        return badges.isEmpty ? nil : badges
     }
 
     func project(language: String = "en") -> [RootEntry] {
@@ -244,7 +305,9 @@ struct LexiconDocument: Codable, Equatable {
         }
         func reference(for citations: [Citation]) -> String? {
             guard let citation = citations.first else { return nil }
-            return sources.first(where: { $0.id == citation.sourceID })?.url
+            guard let url = sources.first(where: { $0.id == citation.sourceID })?.url,
+                  ["https", "http"].contains(URL(string: url)?.scheme ?? "") else { return nil }
+            return url
         }
         var result: [RootEntry] = []
         for root in roots where root.review.status != .rejected {
@@ -260,6 +323,7 @@ struct LexiconDocument: Codable, Equatable {
                         present: surface(lexeme.id, .presentHe), imperative: surface(lexeme.id, .imperativeYou),
                         example: example?.arabic, translation: example?.translation, note: lexeme.note,
                         source: reference(for: citations), reviewStatus: sense.review.status,
+                        metadata: metadataBadges(targetIDs: [root.id, lexeme.id, sense.id]),
                         senseRevision: sense.revision, datasetVersion: datasetVersion,
                         conjugation: ConjugationSection.project(lexemeID: lexeme.id, using: conjugator),
                         conjugationNote: conjugator.unsupportedReason(lexemeID: lexeme.id)
@@ -293,6 +357,14 @@ struct RootEntry: Codable, Identifiable, Hashable {
         availability.first { $0.formNumber == number }?.label ?? "Not yet reviewed"
     }
 }
+struct MetadataBadge: Codable, Identifiable, Hashable {
+    var id: String
+    var termID: String
+    var dimension: String
+    var label: String
+    var reviewStatus: ReviewStatus
+    var origin: MetadataOrigin
+}
 struct LexicalForm: Codable, Identifiable, Hashable {
     var id: String
     var lexemeID: String
@@ -307,6 +379,7 @@ struct LexicalForm: Codable, Identifiable, Hashable {
     var note: String
     var source: String?
     var reviewStatus: ReviewStatus
+    var metadata: [MetadataBadge]? = nil
     var senseRevision: Int?
     var datasetVersion: String?
     var conjugation: [ConjugationSection]?
@@ -351,7 +424,10 @@ enum LexiconImporter {
             "review": ["status", "reviewerID", "reviewedAt", "note"],
             "citations": ["sourceID", "locator", "coverage", "accessedAt", "note"],
             "features": ["aspect", "mood", "voice", "person", "number", "gender"],
-            "vowelClass": ["perfect", "imperfect"], "variants": ["text", "label"]
+            "vowelClass": ["perfect", "imperfect"], "variants": ["text", "label"],
+            "metadata": ["schemaVersion", "terms", "assertions"],
+            "terms": ["id", "dimension", "label", "description"],
+            "assertions": ["id", "targetKind", "targetID", "termID", "origin", "confidence", "citations", "review", "details"]
         ]
         func check(_ value: [String: Any], allowed: Set<String>, path: String) {
             for key in value.keys where !allowed.contains(key) { issues.append("\(path).\(key): unknown field") }
@@ -370,7 +446,7 @@ enum LexiconImporter {
                 }
             }
         } else if let top = object as? [String: Any] {
-            check(top, allowed: Set(records.keys).union(["schemaVersion", "datasetVersion"]), path: "document")
+            check(top, allowed: Set(records.keys).union(["schemaVersion", "datasetVersion", "metadata"]), path: "document")
             for (key, fields) in records {
                 for (i, record) in ((top[key] as? [[String: Any]]) ?? []).enumerated() {
                     check(record, allowed: fields, path: "\(key)[\(i)]")
@@ -423,10 +499,42 @@ enum LexiconImporter {
                 if let accessedAt = c.accessedAt { require(date(accessedAt), "\(context): invalid citation date") }
             }
         }
+        if let metadata = d.metadata {
+            require(metadata.schemaVersion == 1, "metadata: unsupported schema version")
+            let termIDs = ids(metadata.terms, "metadata terms")
+            _ = ids(metadata.assertions, "metadata assertions")
+            for term in metadata.terms {
+                require(term.id.range(of: "^[a-z][a-z0-9._-]*:[a-z0-9._-]+$", options: .regularExpression) != nil,
+                    "metadata term \(term.id): use a namespaced ID")
+                require(term.dimension.range(of: "^[a-z][a-z0-9._-]{0,63}$", options: .regularExpression) != nil && term.id.hasPrefix(term.dimension + ":") && nonempty(term.label),
+                    "metadata term \(term.id): invalid dimension or label")
+            }
+            let targets: [MetadataTargetKind: Set<String>] = [.root: rootIDs, .lexeme: lexemeIDs,
+                .sense: senseIDs, .example: Set(d.examples.map(\.id))]
+            for a in metadata.assertions {
+                require(targets[a.targetKind]?.contains(a.targetID) == true && termIDs.contains(a.termID),
+                    "metadata assertion \(a.id): unknown target or term")
+                require(!a.citations.isEmpty && a.citations.allSatisfy { $0.coverage == .metadata },
+                    "metadata assertion \(a.id): needs metadata-specific source evidence")
+                if let confidence = a.confidence {
+                    require(confidence.isFinite && (0...1).contains(confidence), "metadata assertion \(a.id): invalid confidence")
+                }
+                if a.termID.hasPrefix("frequency:") {
+                    let details = a.details ?? [:]
+                    if case .string(let corpus) = details["corpusID"] { require(nonempty(corpus), "metadata \(a.id): empty corpus") }
+                    else { require(false, "metadata \(a.id): frequency needs corpusID") }
+                    if case .number(let tokens) = details["totalTokens"], case .number(let count) = details["count"] {
+                        require(tokens.isFinite && count.isFinite && tokens > 0 && count >= 0 && count <= tokens,
+                            "metadata \(a.id): invalid corpus counts")
+                    } else { require(false, "metadata \(a.id): frequency needs count and totalTokens") }
+                }
+                citations(a.citations, a.id); review(a.review, a.id)
+            }
+        }
         require(d.schemaVersion == 2, "schemaVersion: only version 2 is supported")
         require(nonempty(d.datasetVersion), "datasetVersion: required")
         for source in d.sources {
-            require((webURL(source.url) || (source.reuseStatus == .projectOriginal && source.url.hasPrefix("urn:juthoor:"))) && nonempty(source.title), "source \(source.id): invalid URL or title")
+            require((webURL(source.url) || source.url.range(of: "^urn:sha256:[a-f0-9]{64}$", options: .regularExpression) != nil || (source.reuseStatus == .projectOriginal && source.url.hasPrefix("urn:juthoor:"))) && nonempty(source.title), "source \(source.id): invalid URL or title")
             if source.reuseStatus == .licensedWithConditions {
                 require(source.licenseIdentifier.map(nonempty) == true && source.licenseURL.map(webURL) == true && source.attribution.map(nonempty) == true,
                         "source \(source.id): licensed content needs license and attribution")

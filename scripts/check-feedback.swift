@@ -74,7 +74,7 @@ struct FeedbackChecks {
         })
         do { try await disabled.send(fixture); preconditionFailure("Unconfigured service accepted report") }
         catch FeedbackError.notConfigured { checks += 1 }
-        let original = try LexiconImporter.decode(Data(contentsOf: URL(fileURLWithPath: "ArabicRootTranslator/ArabicRootTranslator/roots.json")))
+        let original = try LexiconImporter.decode(Data(contentsOf: URL(fileURLWithPath: "data/seed/lexicon.json")))
         let entry = original.project().first { $0.id == "كتب" }!, form = entry.forms.first { $0.number == 1 }!
         let section = form.conjugation!.first { $0.id == "jussive" }!, row = section.rows.first { $0.id == "3ms" }!
         let context = FeedbackContext.inflection(entry: entry, form: form, section: section, row: row)

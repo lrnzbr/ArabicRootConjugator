@@ -1,4 +1,5 @@
 import SwiftUI
+import UIKit
 
 enum Palette {
     static let paper = Color(red: 0.97, green: 0.96, blue: 0.93)
@@ -11,17 +12,17 @@ enum Palette {
 struct ArabicLetterView: View {
     @Binding var letter: String
     var position: Int
+    @ScaledMetric(relativeTo: .title) private var letterSize: CGFloat = 38
+
+    private var metrics: ArabicWheelMetrics { ArabicWheelMetrics(pointSize: letterSize) }
+
     var body: some View {
         VStack(spacing: 0) {
             Text("\(position)").font(.caption).foregroundStyle(Palette.muted)
-            Picker("Root letter \(position)", selection: $letter) {
-                ForEach(RootLexicon.letters, id: \.self) { letter in
-                    Text(letter).font(.system(size: 38)).tag(letter)
-                }
-            }
-            .pickerStyle(.wheel)
-            .frame(height: 150)
-            .clipped()
+            ArabicRootWheel(letter: $letter, metrics: metrics)
+                .frame(maxWidth: .infinity)
+                .frame(height: metrics.rowHeight * 3)
+                .clipped()
         }
         .padding(.top, 14)
         .background(.white, in: RoundedRectangle(cornerRadius: 22))
@@ -36,6 +37,80 @@ struct ArabicLetterView: View {
             case .decrement: letter = RootLexicon.letters[max(index - 1, 0)]
             @unknown default: break
             }
+        }
+    }
+}
+
+// Arabic dots can extend beyond the default SwiftUI wheel row. Size each
+// native row from the Arabic font, with breathing room above and below it.
+private struct ArabicWheelMetrics {
+    var pointSize: CGFloat
+    var font: UIFont { UIFont(name: "GeezaPro", size: pointSize) ?? .systemFont(ofSize: pointSize) }
+    var rowHeight: CGFloat { ceil(max(64, font.lineHeight + 20)) }
+}
+
+private struct ArabicRootWheel: UIViewRepresentable {
+    @Binding var letter: String
+    var metrics: ArabicWheelMetrics
+
+    func makeCoordinator() -> Coordinator { Coordinator(parent: self) }
+
+    func makeUIView(context: Context) -> UIPickerView {
+        let picker = UIPickerView()
+        picker.dataSource = context.coordinator
+        picker.delegate = context.coordinator
+        picker.clipsToBounds = true
+        picker.setContentHuggingPriority(.defaultLow, for: .horizontal)
+        picker.setContentCompressionResistancePriority(.defaultLow, for: .horizontal)
+        return picker
+    }
+
+    func updateUIView(_ picker: UIPickerView, context: Context) {
+        context.coordinator.parent = self
+        if context.coordinator.renderedPointSize != metrics.pointSize {
+            context.coordinator.renderedPointSize = metrics.pointSize
+            picker.reloadAllComponents()
+        }
+        // Root shortcuts, typed lookup and VoiceOver can also change the binding.
+        if let row = RootLexicon.letters.firstIndex(of: letter), picker.selectedRow(inComponent: 0) != row {
+            picker.selectRow(row, inComponent: 0, animated: false)
+        }
+    }
+
+    final class Coordinator: NSObject, UIPickerViewDataSource, UIPickerViewDelegate {
+        var parent: ArabicRootWheel
+        var renderedPointSize: CGFloat?
+
+        init(parent: ArabicRootWheel) { self.parent = parent }
+
+        func numberOfComponents(in pickerView: UIPickerView) -> Int { 1 }
+
+        func pickerView(_ pickerView: UIPickerView, numberOfRowsInComponent component: Int) -> Int {
+            RootLexicon.letters.count
+        }
+
+        func pickerView(_ pickerView: UIPickerView, rowHeightForComponent component: Int) -> CGFloat {
+            parent.metrics.rowHeight
+        }
+
+        func pickerView(_ pickerView: UIPickerView, viewForRow row: Int, forComponent component: Int, reusing view: UIView?) -> UIView {
+            let label = (view as? UILabel) ?? UILabel()
+            label.frame = CGRect(x: 0, y: 0, width: pickerView.bounds.width, height: parent.metrics.rowHeight)
+            label.text = RootLexicon.letters[row]
+            label.font = parent.metrics.font
+            label.textColor = UIColor(Palette.green)
+            label.textAlignment = .center
+            label.numberOfLines = 1
+            label.adjustsFontSizeToFitWidth = true
+            label.minimumScaleFactor = 0.5
+            label.baselineAdjustment = .alignCenters
+            // A row's dots must never be painted over an adjacent letter.
+            label.clipsToBounds = true
+            return label
+        }
+
+        func pickerView(_ pickerView: UIPickerView, didSelectRow row: Int, inComponent component: Int) {
+            parent.letter = RootLexicon.letters[row]
         }
     }
 }
@@ -71,7 +146,7 @@ struct GuideView: View {
                         Text(item.2).foregroundStyle(Palette.muted)
                     }
                 }
-                Text("This preliminary edition includes three sample roots. Meanings and original example sentences are seed content awaiting Arabic editorial review. Hans Wehr text has not been imported.")
+                Text("This growing edition includes \(RootLexicon.entries.count) roots. Dictionary drafts and original learning examples await Arabic editorial review. PDF-derived meanings identify their source and page. Unrecorded verb forms and examples remain empty.")
                     .font(.footnote).foregroundStyle(Palette.muted)
                 NavigationLink("Your reports") { FeedbackInboxView() }
                 NavigationLink("How Awzaan works") { OnboardingView() }

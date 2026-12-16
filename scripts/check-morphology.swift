@@ -30,7 +30,7 @@ struct MorphologyChecks {
         if case .unsupported(let reason) = result { return !reason.isEmpty }; return false
     }
     static func main() throws {
-        let seed = try load("ArabicRootTranslator/ArabicRootTranslator/roots.json")
+        let seed = try load("data/seed/lexicon.json")
         let irregular = try load("tests/fixtures/irregular-roots-v2.json")
         let benchmark = try JSONDecoder().decode(Benchmark.self, from: Data(contentsOf: URL(fileURLWithPath: "tests/fixtures/sound-form-i-benchmark.json")))
         expect(Set(benchmark.cases.map { $0.perfect + $0.imperfect }).count == 6, "Benchmark must cover all six supported vowel pairs")

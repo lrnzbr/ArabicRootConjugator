@@ -16,6 +16,14 @@ struct VerbTensesView: View {
                 Text(form.transliteration).font(.subheadline.monospaced()).foregroundStyle(Palette.muted).frame(maxWidth: .infinity)
                 Text(form.meaning).font(.system(size: 38, design: .serif))
                 Button { reportContext = .meaning(entry: entry, form: form) } label: { Label("Report this meaning", systemImage: "flag") }.font(.footnote)
+                if let metadata = form.metadata, !metadata.isEmpty {
+                    VStack(alignment: .leading, spacing: 8) {
+                        ForEach(metadata) { badge in
+                            Label(badge.label + (badge.reviewStatus == .needsReview ? " · draft" : ""), systemImage: "tag")
+                                .font(.caption).padding(8).background(Palette.sage, in: RoundedRectangle(cornerRadius: 8))
+                        }
+                    }
+                }
                 Text(form.note).foregroundStyle(Palette.muted).lineSpacing(4)
                 Eyebrow(text: "Three ways to use it")
                 VStack(spacing: 0) {
@@ -34,7 +42,7 @@ struct VerbTensesView: View {
                     } else {
                         Text("An example has not been recorded yet.").font(.body)
                     }
-                    Text("Original learning example · review pending").font(.caption).foregroundStyle(Palette.muted)
+                    if form.example != nil { Text("Original learning example · review pending").font(.caption).foregroundStyle(Palette.muted) }
                 }.padding(23).background(Palette.sage.opacity(0.55), in: RoundedRectangle(cornerRadius: 22))
                 if let source = form.source, let url = URL(string: source), ["https", "http"].contains(url.scheme ?? "") {
                     Link("Entry reference ↗", destination: url).font(.caption)

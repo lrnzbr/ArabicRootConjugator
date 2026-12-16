@@ -1,0 +1,14 @@
+Please try a short root-learning session:
+
+Build 1.0 (5): expanded draft dictionary, searchable root catalog, source/page notes, and flexible usage metadata.
+
+1. Find كتب using both the three letter wheels and typed Arabic search. Explore Form I, compare its past/present forms and open the available conjugation sections.
+2. Scroll to Browse all 9 roots. Search for درس or an English meaning such as study. Open the draft meanings and check their source/page notes. Also explore علم and قول. Tell us if a meaning, vowel mark, example or missing-form explanation seems inconsistent.
+3. Save a root, close and reopen the app, then check it in airplane mode.
+4. Flag a meaning or conjugation. For a connectivity test, write TEST ONLY, turn off connectivity, save the report, then reconnect and retry it from Your reports. Check that it says Sent for review.
+5. Try larger text and VoiceOver if you use them. Check the order and names of the three root positions and whether Arabic vowel marks remain readable.
+6. Find Field notes > Beta support & privacy and Your reports.
+
+For problems, include your device, iOS version, build number, root/form, what you expected and what happened. The dictionary is a small draft collection; an unknown root does not mean the root does not exist. Suggestions go through review before dictionary corrections.
+
+Support: lorenzo@vydr.io

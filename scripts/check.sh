@@ -9,6 +9,9 @@ swiftc -module-cache-path "$check_dir/modules" ArabicRootTranslator/Model.swift 
 "$check_dir/morphology-check"
 swiftc -module-cache-path "$check_dir/modules" ArabicRootTranslator/Model.swift ArabicRootTranslator/SoundFormIMorphology.swift ArabicRootTranslator/RootSearch.swift scripts/check-search.swift -o "$check_dir/search-check"
 "$check_dir/search-check"
+swiftc -module-cache-path "$check_dir/modules" ArabicRootTranslator/Model.swift ArabicRootTranslator/SoundFormIMorphology.swift ArabicRootTranslator/RootSearch.swift scripts/check-metadata.swift -o "$check_dir/metadata-check"
+"$check_dir/metadata-check"
+PYTHONDONTWRITEBYTECODE=1 python3 -m unittest discover -s tests -p 'test_content_agent.py'
 node scripts/check-search.mjs
 python3 scripts/export-morphology-review.py --check
 swiftc -module-cache-path "$check_dir/modules" ArabicRootTranslator/Model.swift ArabicRootTranslator/SoundFormIMorphology.swift ArabicRootTranslator/Feedback.swift scripts/check-feedback.swift -o "$check_dir/feedback-check"
@@ -29,7 +32,13 @@ plutil -lint ArabicRootTranslator/ArabicRootTranslator/PrivacyInfo.xcprivacy
 plutil -lint config/ExportOptions-TestFlight.plist
 plutil -lint config/UploadOptions-TestFlight.plist
 test "$(rg -c 'INFOPLIST_KEY_CFBundleDisplayName = Awzaan;' ArabicRootTranslator/ArabicRootTranslator.xcodeproj/project.pbxproj)" -eq 2
-test "$(rg -c 'CURRENT_PROJECT_VERSION = 3;' ArabicRootTranslator/ArabicRootTranslator.xcodeproj/project.pbxproj)" -eq 2
+python3 - <<'PY_BUILD_NUMBER'
+from pathlib import Path
+import re
+project = Path('ArabicRootTranslator/ArabicRootTranslator.xcodeproj/project.pbxproj').read_text()
+versions = re.findall(r'CURRENT_PROJECT_VERSION = ([1-9][0-9]*);', project)
+assert len(versions) == 2 and len(set(versions)) == 1, 'Debug and Release need the same positive build number'
+PY_BUILD_NUMBER
 test "$(rg -c 'INFOPLIST_KEY_ITSAppUsesNonExemptEncryption = NO;' ArabicRootTranslator/ArabicRootTranslator.xcodeproj/project.pbxproj)" -eq 2
 rg -q 'mailto:lorenzo@vydr.io' ArabicRootTranslator/ArabicRootTranslator/BetaReadinessViews.swift
 rg -q 'Awzaan%20beta%20support' ArabicRootTranslator/ArabicRootTranslator/BetaReadinessViews.swift

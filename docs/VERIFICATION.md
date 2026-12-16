@@ -117,3 +117,76 @@ These browser captures show the companion preview. The SwiftUI layout uses the s
 ## Remaining checks
 
 The native build blocker is resolved by using the installed Xcode through its explicit path. A large iPhone, iPad, Dynamic Type and full spoken VoiceOver pass remain unchecked. Named root-position controls are now present in the accessibility tree, but spoken Arabic/order still needs device review. Arabic content review, passive/energetic and irregular generation, audio, TestFlight/device feedback coverage and real community voting remain future work.
+
+## November 12 TestFlight preparation checks
+
+The organizer selected a single tester address in chat. The prepared active group is **Awzaan Internal QA**, contingent on that address being an eligible existing App Store Connect user. Its personal address is not copied into repository artifacts. The external friends group is deferred. [Setup details](TESTFLIGHT_SETUP.md), copy-ready TestFlight fields and a twelve-case physical-device worksheet are prepared; all device cases remain `not_run`. No Apple group, review submission or invitation was created by this session, which has neither authenticated browser-control tools nor configured App Store Connect API credentials. The historical 1.0 (3) upload still needs a current hosted-status check.
+
+A fresh `bash scripts/check.sh` initially found that the bundled CC BY-SA 4.0 text lacked one final newline. The official file from `https://creativecommons.org/licenses/by-sa/4.0/legalcode.txt` matches the manifest's existing SHA-256 `28a9529c7d0bb4dc51f4bf5c116a3d16ef247a052f7591466768ddf563fd1cf5`. Restoring that exact file resolves the failure; the checksum was not changed. `.gitattributes` preserves its byte representation and permits the official final blank line.
+
+The full check script then passed: 85 model, 597 morphology, 57 Swift search, 60 JavaScript search, 27 Swift feedback, 12 JavaScript feedback and 20 pilot-import checks, plus deterministic projections, project/privacy/export settings and icon validation. Prepared group settings, local setup links, worksheet structure and `git diff --check` also pass. These local checks do not verify TestFlight enrollment or a physical-device installation.
+
+## Organizer TestFlight installation confirmed
+
+On November 12 the organizer confirmed that the existing installation is theirs. Their App Store Connect screenshot shows Awzaan 1.0 (3), Ready to Submit, a group badge AI, one invitation and one installation. TF-01 is now partial_user_confirmed: installation is reported, but onboarding/relaunch, handset/iOS and the installed build remain unverified. No duplicate group or invitation is needed for this round. The exact comment `TESTFLIGHT-DEVICE-01: offline retry test` currently matches zero hosted reports; subsequent receipt/context/duplicate verification will follow the organizer's offline/retry exercise. No device test has been marked passed from that backend readiness query.
+
+## First organizer device results
+
+The organizer confirms TestFlight 1.0 (3) and successful offline saved-root use on their reported iPhone Duo / iOS 27.3 developer beta. TF-05 is pass_user_reported. Onboarding-specific behavior remains unconfirmed.
+
+TF-06 is partial_delivery_unverified. The organizer reports Sent for review, but the exact comment `TESTFLIGHT-DEVICE-01: offline retry test` matches no hosted row and a latest-reports query returns none. A separate ownership check confirms current_user postgres, table owner postgres, rolbypassrls true and total feedback row count zero in project jxdwebvhkcvlicskwykx via Supabase Vydrio. A last-24-hours log search also returned no matching submit_feedback events; log coverage is not sufficient to prove the phone made no request. The local archive search found no available Awzaan archive to inspect; the repository configuration points to the intended project but does not prove which resource was packaged in the installed binary.
+
+The exact on-device report comment has been requested. No report row was deleted or modified, no delivery assertion was inferred from the UI alone, and no code change has been made for this unresolved discrepancy. Larger-text testing can proceed independently; hosted context and duplicate checks remain pending until the report is identified.
+
+## Device report receipt verified
+
+The organizer clarified that the actual comment was `Testflight message`. A later Supabase Vydrio query returned one total feedback row and exactly one case-insensitive, trimmed comment match: report `be5498a5-e28b-4d37-a460-5996f0986ade`, created at `2026-11-13T03:49:24.111911Z` (November 12 in the organizer's America/Mexico_City timezone), with pending review status. Context matches the stored كتب Form I perfect, كَتَبَ, Past · he, cell `perfect:notApplicable:active:third:singular:masculine`, dataset seed-2.0.0 and sense revision 1. The row remains available for inspection; it was not edited or deleted.
+
+TF-06 is now pass_user_reported_server_verified: the handset flow is reported by the organizer and server persistence is independently verified. There is no duplicate at this snapshot; that is not evidence that every device retry scenario was exercised. TF-07 is partial_server_verified because this report covers a stored cell, not a generated cell or a meaning target. The previous empty-table observation is retained above as history and superseded by this subsequent successful receipt. No client or database code change was required. Larger-text testing is next.
+
+## Picker overlap regression and build 4 candidate
+
+Build 3 fails the selector-layout portion of TF-09 by user report and screenshot: the dot below ب above selected ت visually merges with ت. The source used a fixed 38-point Text inside a SwiftUI wheel with implicit row heights. The fix supplies explicit native UIPickerView delegate row heights from an Arabic UIFont plus padding, scales the font and geometry together, clips each row label and keeps three visible rows. The existing binding and accessibility adjustments are preserved in source. Build number 4 is reserved; the release check now validates consistent positive Debug/Release build numbers rather than permanently requiring 3.
+
+Both simulator architectures compile; the signed Release archive succeeds; scripts/check.sh passes. The archived bundle's version, bundle ID, public feedback project and privacy manifest were checked. No new build has been verified visually on a simulator or phone in this session; TF-09 stays failed/pending retest until a new-build device result is recorded. Distribution export also succeeded and produced a signed IPA. The subsequent upload command exited 70: Xcode reports invalid cached credentials, missing Xcode-Username and required App Store Connect access for team L63W9QSW59. No upload success or Apple-processing status is claimed; reauthentication is the next user action.
+
+## Build 4 upload retry after Xcode reauthentication
+
+The user reported Xcode ready. The command-line retry with Xcode 27.2 failed immediately with exit 70 and App Store Connect access for team L63W9QSW59 required; the prior missing-username diagnostic was absent. A read-only process-path check found both Xcode.app (27.2) and Xcode-27.1.app running, so the same archive was tried once with 27.1; it returned the same account/team-access error. No upload success or processing status is recorded. The existing signed archive was opened in Xcode for the organizer's interactive distribution flow. Local signing/export success remains distinct from authenticated upload access.
+
+## Build 4 interactive upload confirmed, November 13
+
+The organizer reports that exiting full screen restored the Distribute App button and the app uploaded to App Store Connect. Build 1.0 (4) is recorded as uploaded_user_reported_processing_unverified. The earlier command-line account failures remain historical; no further upload attempt was made after the user confirmed success. Apple processing, existing-group assignment and installed build 4 have not yet been verified. Build 3 remains the last confirmed handset version. The next test is the build 4 picker regression at normal and largest text sizes, followed by root-shortcut and VoiceOver checks.
+
+## Build 4 device selector regression passed
+
+The organizer confirms installed 1.0 (4), clear letter separation at normal and largest text sizes, and functional root shortcuts/Conjugate. Added TF-09-R1 and TF-02-R1 as pass_user_reported, retaining the earlier build 3 selector failure and its screenshot. TF-09 is partial because larger-text details/conjugations/report-sheet coverage is not separately confirmed. TF-02 typed vocalized lookup and TF-10 VoiceOver remain uncompleted. No additional build/test execution was needed for these documentation-only result updates.
+
+## Build 4 VoiceOver result and hold-test preparation
+
+The organizer confirms correct wheel announcements, working letter adjustment and restored focus after closing the report sheet. TF-10 is pass_user_reported for build 1.0 (4); no code changes or new upload were required. The next test is TF-08 hold/resume using the exact comment TESTFLIGHT-HOLD-01 on a meaning target. A read-only baseline query returned zero matching rows. Device hold persistence, absence after reconnect and the later explicit-send receipt remain untested; TF-08 remains not_run until those observations arrive.
+
+## Held report remains local
+
+The organizer confirms TESTFLIGHT-HOLD-01 still displays Kept on this device after reconnect/restart and that Send this report has not been selected. A subsequent Supabase Vydrio query returned zero matching rows using a case-insensitive trimmed exact-comment match. TF-08 is partial_hold_verified_resume_pending: the reported hold scenario passes, but explicit resume, hosted receipt/context and duplication checks are pending. No report was inserted, altered or removed by the agent.
+
+## Meaning reports received; held-report identity unresolved
+
+The organizer reports explicit resume followed by Sent for review, then clarifies the comment was test. The previous held-state absence checks searched TESTFLIGHT-HOLD-01 and did not verify absence of the actual item; that earlier conclusion is corrected here. A new Supabase query finds two case-insensitive trimmed test matches, IDs b3fa5374-e27c-4766-9510-1a5677a50d2e and 42076be9-692d-4c75-a1f2-610e0c70a1e2. They have distinct device creation timestamps (20:55:56Z and 20:56:14Z) and server receipt timestamps (20:55:58.228215Z and 20:58:22.24301Z), all November 13. Both are pending meaning reports for the Form I meaning to write, target sense, sense revision 1 and seed-2.0.0.
+
+Meaning context is verified. Exactly-one submission/hold-resume identity remains unresolved until the organizer confirms whether two drafts were intentionally created. Different IDs and creation times are consistent with separate report creation but do not alone establish the user action that caused it. No rows were edited/deleted and no speculative code fix was made. TF-08 is partial_resume_received_identity_pending; TF-07 still lacks generated-cell coverage. Next independent test: vocalized lookup, invalid length and unknown sample root.
+
+## Two intended meaning reports confirmed
+
+The organizer confirms creating the two test reports separately and that this is expected behavior. Two intended drafts match the two distinct hosted IDs already inspected; no unintended duplicate is observed. TF-08 is pass_user_reported_server_receipts_verified for held persistence/resume and the received meaning reports. The historical held-phase absence check was for a different comment and is not retroactively counted as independent evidence. No code fix or remote mutation was needed. Vocalized, short and missing-entry lookup checks remain next.
+
+
+## Local content agent and metadata — 2026-12-12
+
+- Registered the user-supplied 941-page PDF by SHA-256, indexed all pages locally, and completed actual Codex extraction of PDF pages 111 and 236. Six pending candidates, twelve senses; no quarantined entries in that batch. The installed prompt now also warns about collective/colloquial and poetry-terminology abbreviations.
+- Published the validated local draft dataset `agent-e37a2e5740358dbd`: nine roots, thirteen lexemes, nineteen senses, twenty-seven stored inflection cells. Native and browser projection agree. Thirteen starter taxonomy terms, zero inferred usage claims; nested/custom metadata and frequency are tested with explicit synthetic fixtures.
+- Full `bash scripts/check.sh` passes: original 85 model checks, 597 morphology checks (136 independently specified expected forms), 57 Swift search checks, 60 JavaScript search checks, 15 new Swift metadata checks, 15 content-worker tests, existing Swift/JavaScript feedback and pilot checks, resource projection comparison, native syntax and project/privacy lints.
+- `python3 scripts/check-content-db.py` passes 23 isolated PostgreSQL 17 checks: immutable/idempotent snapshots, source identity, foreign keys/claim scope, JSONB filters, full-text search, frequency requirements, transactional rollback and denial for anon/authenticated/service_role.
+- `bash scripts/build-ios.sh` succeeds for arm64 and x86_64 simulator targets with the new root catalog and metadata views.
+- Applied `private_lexical_content_catalog` through Supabase Vydrio to Juthoor `jxdwebvhkcvlicskwykx`. Imported the matching snapshot: 75 lexical records, 13 terms, zero assertions. Owner query confirmed all three existing feedback reports remain; all client roles lack schema usage. Catalog RLS-without-policy informational advisories are intentional. Existing anonymous-feedback and leaked-password advisories remain outside this change. Optional vectors SQL has not been applied; no semantic-search feature or model has been enabled.
+- No new TestFlight archive/upload or physical-device verification was performed for this content milestone. The first source-derived batch remains pending Arabic review.

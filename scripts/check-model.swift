@@ -14,7 +14,7 @@ struct ModelChecks {
         catch { preconditionFailure("Unexpected error for \(name): \(error)") }
     }
     static func main() throws {
-        let file = "ArabicRootTranslator/ArabicRootTranslator/roots.json"
+        let file = "data/seed/lexicon.json"
         let d = try LexiconImporter.decode(Data(contentsOf: URL(fileURLWithPath: file)))
         let fixtures = try LexiconImporter.decode(Data(contentsOf: URL(fileURLWithPath: "tests/fixtures/irregular-roots-v2.json")))
         for document in [d, fixtures] {

@@ -1,0 +1,7 @@
+Awzaan is an Arabic root dictionary beta. No sign-in screen, password, subscription or purchase is required to browse the bundled dictionary, save roots or view conjugations. Initial browsing and saved roots work offline.
+
+To inspect the main flow: finish the learner onboarding, select or search كتب, open its root family, then open Form I. Compare the stored summary forms and supported active conjugation sections. علم and قول provide other seeded examples. The small beta dictionary intentionally shows unknown or missing data rather than generating unsupported lexical entries.
+
+To inspect reporting: select Report this meaning or a flag beside a conjugation cell, choose an issue category, enter a clearly labeled review-test comment and send. Sending creates a Supabase anonymous identity without requiring personal credentials. Reports are saved locally before sending; Your reports shows delivery state and retry controls. Submissions are suggestions and do not change dictionary content. Field notes > Beta support & privacy explains local and transmitted data and provides organizer-assisted deletion support.
+
+Please label any test submission APPLE REVIEW TEST so it can be distinguished from learner feedback. Feedback support: lorenzo@vydr.io.

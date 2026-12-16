@@ -1,42 +1,6 @@
 {
-  "datasetVersion": "seed-2.0.0",
+  "datasetVersion": "agent-e37a2e5740358dbd",
   "examples": [
-    {
-      "arabic": "كَتَبَ الطَّالِبُ رِسَالَةً.",
-      "citations": [],
-      "id": "example:كتب:1:1",
-      "origin": "originalLearningExample",
-      "review": {
-        "status": "needsReview"
-      },
-      "senseID": "sense:كتب:1:1",
-      "translation": "The student wrote a letter.",
-      "translationLanguage": "en"
-    },
-    {
-      "arabic": "كَاتَبَ الطَّالِبُ صَدِيقَهُ.",
-      "citations": [],
-      "id": "example:كتب:3:1",
-      "origin": "originalLearningExample",
-      "review": {
-        "status": "needsReview"
-      },
-      "senseID": "sense:كتب:3:1",
-      "translation": "The student corresponded with his friend.",
-      "translationLanguage": "en"
-    },
-    {
-      "arabic": "اِكْتَتَبَ فِي الْمَجَلَّةِ.",
-      "citations": [],
-      "id": "example:كتب:8:1",
-      "origin": "originalLearningExample",
-      "review": {
-        "status": "needsReview"
-      },
-      "senseID": "sense:كتب:8:1",
-      "translation": "He subscribed to the magazine.",
-      "translationLanguage": "en"
-    },
     {
       "arabic": "عَلِمَ الطَّالِبُ الْجَوَابَ.",
       "citations": [],
@@ -84,6 +48,42 @@
       "senseID": "sense:قول:1:1",
       "translation": "The student said thank you.",
       "translationLanguage": "en"
+    },
+    {
+      "arabic": "كَتَبَ الطَّالِبُ رِسَالَةً.",
+      "citations": [],
+      "id": "example:كتب:1:1",
+      "origin": "originalLearningExample",
+      "review": {
+        "status": "needsReview"
+      },
+      "senseID": "sense:كتب:1:1",
+      "translation": "The student wrote a letter.",
+      "translationLanguage": "en"
+    },
+    {
+      "arabic": "كَاتَبَ الطَّالِبُ صَدِيقَهُ.",
+      "citations": [],
+      "id": "example:كتب:3:1",
+      "origin": "originalLearningExample",
+      "review": {
+        "status": "needsReview"
+      },
+      "senseID": "sense:كتب:3:1",
+      "translation": "The student corresponded with his friend.",
+      "translationLanguage": "en"
+    },
+    {
+      "arabic": "اِكْتَتَبَ فِي الْمَجَلَّةِ.",
+      "citations": [],
+      "id": "example:كتب:8:1",
+      "origin": "originalLearningExample",
+      "review": {
+        "status": "needsReview"
+      },
+      "senseID": "sense:كتب:8:1",
+      "translation": "He subscribed to the magazine.",
+      "translationLanguage": "en"
     }
   ],
   "formAvailability": [
@@ -94,102 +94,12 @@
       "review": {
         "status": "needsReview"
       },
-      "rootID": "root:كتب",
-      "status": "unknown"
-    },
-    {
-      "citations": [],
-      "formNumber": 2,
-      "note": "Not yet assessed against a named dictionary. Seed entries are unreviewed.",
-      "review": {
-        "status": "needsReview"
-      },
-      "rootID": "root:كتب",
-      "status": "unknown"
-    },
-    {
-      "citations": [],
-      "formNumber": 3,
-      "note": "Not yet assessed against a named dictionary. Seed entries are unreviewed.",
-      "review": {
-        "status": "needsReview"
-      },
-      "rootID": "root:كتب",
-      "status": "unknown"
-    },
-    {
-      "citations": [],
-      "formNumber": 4,
-      "note": "Not yet assessed against a named dictionary. Seed entries are unreviewed.",
-      "review": {
-        "status": "needsReview"
-      },
-      "rootID": "root:كتب",
-      "status": "unknown"
-    },
-    {
-      "citations": [],
-      "formNumber": 5,
-      "note": "Not yet assessed against a named dictionary. Seed entries are unreviewed.",
-      "review": {
-        "status": "needsReview"
-      },
-      "rootID": "root:كتب",
-      "status": "unknown"
-    },
-    {
-      "citations": [],
-      "formNumber": 6,
-      "note": "Not yet assessed against a named dictionary. Seed entries are unreviewed.",
-      "review": {
-        "status": "needsReview"
-      },
-      "rootID": "root:كتب",
-      "status": "unknown"
-    },
-    {
-      "citations": [],
-      "formNumber": 7,
-      "note": "Not yet assessed against a named dictionary. Seed entries are unreviewed.",
-      "review": {
-        "status": "needsReview"
-      },
-      "rootID": "root:كتب",
-      "status": "unknown"
-    },
-    {
-      "citations": [],
-      "formNumber": 8,
-      "note": "Not yet assessed against a named dictionary. Seed entries are unreviewed.",
-      "review": {
-        "status": "needsReview"
-      },
-      "rootID": "root:كتب",
-      "status": "unknown"
-    },
-    {
-      "citations": [],
-      "formNumber": 9,
-      "note": "Not yet assessed against a named dictionary. Seed entries are unreviewed.",
-      "review": {
-        "status": "needsReview"
-      },
-      "rootID": "root:كتب",
+      "rootID": "root:علم",
       "status": "unknown"
     },
     {
       "citations": [],
       "formNumber": 10,
-      "note": "Not yet assessed against a named dictionary. Seed entries are unreviewed.",
-      "review": {
-        "status": "needsReview"
-      },
-      "rootID": "root:كتب",
-      "status": "unknown"
-    },
-    {
-      "citations": [],
-      "formNumber": 1,
       "note": "Not yet assessed against a named dictionary. Seed entries are unreviewed.",
       "review": {
         "status": "needsReview"
@@ -270,16 +180,6 @@
     {
       "citations": [],
       "formNumber": 9,
-      "note": "Not yet assessed against a named dictionary. Seed entries are unreviewed.",
-      "review": {
-        "status": "needsReview"
-      },
-      "rootID": "root:علم",
-      "status": "unknown"
-    },
-    {
-      "citations": [],
-      "formNumber": 10,
       "note": "Not yet assessed against a named dictionary. Seed entries are unreviewed.",
       "review": {
         "status": "needsReview"
@@ -299,6 +199,16 @@
     },
     {
       "citations": [],
+      "formNumber": 10,
+      "note": "Not yet assessed against a named dictionary. Seed entries are unreviewed.",
+      "review": {
+        "status": "needsReview"
+      },
+      "rootID": "root:قول",
+      "status": "unknown"
+    },
+    {
+      "citations": [],
       "formNumber": 2,
       "note": "Not yet assessed against a named dictionary. Seed entries are unreviewed.",
       "review": {
@@ -379,18 +289,116 @@
     },
     {
       "citations": [],
+      "formNumber": 1,
+      "note": "Not yet assessed against a named dictionary. Seed entries are unreviewed.",
+      "review": {
+        "status": "needsReview"
+      },
+      "rootID": "root:كتب",
+      "status": "unknown"
+    },
+    {
+      "citations": [],
       "formNumber": 10,
       "note": "Not yet assessed against a named dictionary. Seed entries are unreviewed.",
       "review": {
         "status": "needsReview"
       },
-      "rootID": "root:قول",
+      "rootID": "root:كتب",
+      "status": "unknown"
+    },
+    {
+      "citations": [],
+      "formNumber": 2,
+      "note": "Not yet assessed against a named dictionary. Seed entries are unreviewed.",
+      "review": {
+        "status": "needsReview"
+      },
+      "rootID": "root:كتب",
+      "status": "unknown"
+    },
+    {
+      "citations": [],
+      "formNumber": 3,
+      "note": "Not yet assessed against a named dictionary. Seed entries are unreviewed.",
+      "review": {
+        "status": "needsReview"
+      },
+      "rootID": "root:كتب",
+      "status": "unknown"
+    },
+    {
+      "citations": [],
+      "formNumber": 4,
+      "note": "Not yet assessed against a named dictionary. Seed entries are unreviewed.",
+      "review": {
+        "status": "needsReview"
+      },
+      "rootID": "root:كتب",
+      "status": "unknown"
+    },
+    {
+      "citations": [],
+      "formNumber": 5,
+      "note": "Not yet assessed against a named dictionary. Seed entries are unreviewed.",
+      "review": {
+        "status": "needsReview"
+      },
+      "rootID": "root:كتب",
+      "status": "unknown"
+    },
+    {
+      "citations": [],
+      "formNumber": 6,
+      "note": "Not yet assessed against a named dictionary. Seed entries are unreviewed.",
+      "review": {
+        "status": "needsReview"
+      },
+      "rootID": "root:كتب",
+      "status": "unknown"
+    },
+    {
+      "citations": [],
+      "formNumber": 7,
+      "note": "Not yet assessed against a named dictionary. Seed entries are unreviewed.",
+      "review": {
+        "status": "needsReview"
+      },
+      "rootID": "root:كتب",
+      "status": "unknown"
+    },
+    {
+      "citations": [],
+      "formNumber": 8,
+      "note": "Not yet assessed against a named dictionary. Seed entries are unreviewed.",
+      "review": {
+        "status": "needsReview"
+      },
+      "rootID": "root:كتب",
+      "status": "unknown"
+    },
+    {
+      "citations": [],
+      "formNumber": 9,
+      "note": "Not yet assessed against a named dictionary. Seed entries are unreviewed.",
+      "review": {
+        "status": "needsReview"
+      },
+      "rootID": "root:كتب",
       "status": "unknown"
     }
   ],
   "inflectedForms": [
     {
-      "citations": [],
+      "citations": [
+        {
+          "accessedAt": "2026-12-12",
+          "coverage": "inflection",
+          "locator": "PDF page 236; printed label 236",
+          "note": "Extracted evidence: daraza u to sew, stitch درز1",
+          "sourceID": "source:pdf:0301b1dbc40b2531a2a2280b0258c8710d7b232194e4f4960469a64198781825"
+        }
+      ],
       "features": {
         "aspect": "perfect",
         "gender": "masculine",
@@ -399,39 +407,177 @@
         "person": "third",
         "voice": "active"
       },
-      "id": "inflection:كتب:1:past-3ms",
-      "lexemeID": "lexeme:كتب:1",
-      "origin": "lexicalOverride",
+      "id": "inflection:candidate:1c9ddda1947fa070d89d5c660c82:perfect-3ms",
+      "lexemeID": "lexeme:candidate:1c9ddda1947fa070d89d5c660c82",
+      "origin": "imported",
       "review": {
         "status": "needsReview"
       },
       "status": "available",
       "variants": [
         {
-          "text": "كَتَبَ"
+          "label": "Written source headword; review vowel marks",
+          "text": "درز"
         }
       ]
     },
     {
-      "citations": [],
+      "citations": [
+        {
+          "accessedAt": "2026-12-12",
+          "coverage": "inflection",
+          "locator": "PDF page 111; printed label 111",
+          "note": "Extracted evidence: jalama i (jalm) to clip, shear off جلم",
+          "sourceID": "source:pdf:0301b1dbc40b2531a2a2280b0258c8710d7b232194e4f4960469a64198781825"
+        }
+      ],
       "features": {
-        "aspect": "imperfect",
+        "aspect": "perfect",
         "gender": "masculine",
-        "mood": "indicative",
+        "mood": "notApplicable",
         "number": "singular",
         "person": "third",
         "voice": "active"
       },
-      "id": "inflection:كتب:1:present-3ms",
-      "lexemeID": "lexeme:كتب:1",
-      "origin": "lexicalOverride",
+      "id": "inflection:candidate:583199cd01401c6bf4193a81735c:perfect-3ms",
+      "lexemeID": "lexeme:candidate:583199cd01401c6bf4193a81735c",
+      "origin": "imported",
       "review": {
         "status": "needsReview"
       },
       "status": "available",
       "variants": [
         {
-          "text": "يَكْتُبُ"
+          "label": "Written source headword; review vowel marks",
+          "text": "جلم"
+        }
+      ]
+    },
+    {
+      "citations": [
+        {
+          "accessedAt": "2026-12-12",
+          "coverage": "inflection",
+          "locator": "PDF page 236; printed label 236",
+          "note": "Extracted evidence: darida a (darad) to become toothless, lose درد",
+          "sourceID": "source:pdf:0301b1dbc40b2531a2a2280b0258c8710d7b232194e4f4960469a64198781825"
+        }
+      ],
+      "features": {
+        "aspect": "perfect",
+        "gender": "masculine",
+        "mood": "notApplicable",
+        "number": "singular",
+        "person": "third",
+        "voice": "active"
+      },
+      "id": "inflection:candidate:7c8162f4eea10e834d2719503f62:perfect-3ms",
+      "lexemeID": "lexeme:candidate:7c8162f4eea10e834d2719503f62",
+      "origin": "imported",
+      "review": {
+        "status": "needsReview"
+      },
+      "status": "available",
+      "variants": [
+        {
+          "label": "Written source headword; review vowel marks",
+          "text": "درد"
+        }
+      ]
+    },
+    {
+      "citations": [
+        {
+          "accessedAt": "2026-12-12",
+          "coverage": "inflection",
+          "locator": "PDF page 111; printed label 111",
+          "note": "Extracted evidence: julūs) to sit down جلوس( jalasa i جلس",
+          "sourceID": "source:pdf:0301b1dbc40b2531a2a2280b0258c8710d7b232194e4f4960469a64198781825"
+        }
+      ],
+      "features": {
+        "aspect": "perfect",
+        "gender": "masculine",
+        "mood": "notApplicable",
+        "number": "singular",
+        "person": "third",
+        "voice": "active"
+      },
+      "id": "inflection:candidate:8063579c8a79d27824e207f914f7:perfect-3ms",
+      "lexemeID": "lexeme:candidate:8063579c8a79d27824e207f914f7",
+      "origin": "imported",
+      "review": {
+        "status": "needsReview"
+      },
+      "status": "available",
+      "variants": [
+        {
+          "label": "Written source headword; review vowel marks",
+          "text": "جلس"
+        }
+      ]
+    },
+    {
+      "citations": [
+        {
+          "accessedAt": "2026-12-12",
+          "coverage": "inflection",
+          "locator": "PDF page 111; printed label 111",
+          "note": "Extracted evidence: jalaṯa i (jalṯ) to chafe, gall, abrade جلط",
+          "sourceID": "source:pdf:0301b1dbc40b2531a2a2280b0258c8710d7b232194e4f4960469a64198781825"
+        }
+      ],
+      "features": {
+        "aspect": "perfect",
+        "gender": "masculine",
+        "mood": "notApplicable",
+        "number": "singular",
+        "person": "third",
+        "voice": "active"
+      },
+      "id": "inflection:candidate:88c6fc8dc65469a35e69a0d8ac45:perfect-3ms",
+      "lexemeID": "lexeme:candidate:88c6fc8dc65469a35e69a0d8ac45",
+      "origin": "imported",
+      "review": {
+        "status": "needsReview"
+      },
+      "status": "available",
+      "variants": [
+        {
+          "label": "Written source headword; review vowel marks",
+          "text": "جلط"
+        }
+      ]
+    },
+    {
+      "citations": [
+        {
+          "accessedAt": "2026-12-12",
+          "coverage": "inflection",
+          "locator": "PDF page 236; printed label 236",
+          "note": "Extracted evidence: ,darasa u (dars) to wipe out, blot out درس",
+          "sourceID": "source:pdf:0301b1dbc40b2531a2a2280b0258c8710d7b232194e4f4960469a64198781825"
+        }
+      ],
+      "features": {
+        "aspect": "perfect",
+        "gender": "masculine",
+        "mood": "notApplicable",
+        "number": "singular",
+        "person": "third",
+        "voice": "active"
+      },
+      "id": "inflection:candidate:bce5491d54893e784a0c3166d01f:perfect-3ms",
+      "lexemeID": "lexeme:candidate:bce5491d54893e784a0c3166d01f",
+      "origin": "imported",
+      "review": {
+        "status": "needsReview"
+      },
+      "status": "available",
+      "variants": [
+        {
+          "label": "Written source headword; review vowel marks",
+          "text": "درس"
         }
       ]
     },
@@ -445,8 +591,8 @@
         "person": "second",
         "voice": "active"
       },
-      "id": "inflection:كتب:1:imperative-2ms",
-      "lexemeID": "lexeme:كتب:1",
+      "id": "inflection:علم:1:imperative-2ms",
+      "lexemeID": "lexeme:علم:1",
       "origin": "lexicalOverride",
       "review": {
         "status": "needsReview"
@@ -454,145 +600,7 @@
       "status": "available",
       "variants": [
         {
-          "text": "اُكْتُبْ"
-        }
-      ]
-    },
-    {
-      "citations": [],
-      "features": {
-        "aspect": "perfect",
-        "gender": "masculine",
-        "mood": "notApplicable",
-        "number": "singular",
-        "person": "third",
-        "voice": "active"
-      },
-      "id": "inflection:كتب:3:past-3ms",
-      "lexemeID": "lexeme:كتب:3",
-      "origin": "lexicalOverride",
-      "review": {
-        "status": "needsReview"
-      },
-      "status": "available",
-      "variants": [
-        {
-          "text": "كَاتَبَ"
-        }
-      ]
-    },
-    {
-      "citations": [],
-      "features": {
-        "aspect": "imperfect",
-        "gender": "masculine",
-        "mood": "indicative",
-        "number": "singular",
-        "person": "third",
-        "voice": "active"
-      },
-      "id": "inflection:كتب:3:present-3ms",
-      "lexemeID": "lexeme:كتب:3",
-      "origin": "lexicalOverride",
-      "review": {
-        "status": "needsReview"
-      },
-      "status": "available",
-      "variants": [
-        {
-          "text": "يُكَاتِبُ"
-        }
-      ]
-    },
-    {
-      "citations": [],
-      "features": {
-        "aspect": "imperative",
-        "gender": "masculine",
-        "mood": "notApplicable",
-        "number": "singular",
-        "person": "second",
-        "voice": "active"
-      },
-      "id": "inflection:كتب:3:imperative-2ms",
-      "lexemeID": "lexeme:كتب:3",
-      "origin": "lexicalOverride",
-      "review": {
-        "status": "needsReview"
-      },
-      "status": "available",
-      "variants": [
-        {
-          "text": "كَاتِبْ"
-        }
-      ]
-    },
-    {
-      "citations": [],
-      "features": {
-        "aspect": "perfect",
-        "gender": "masculine",
-        "mood": "notApplicable",
-        "number": "singular",
-        "person": "third",
-        "voice": "active"
-      },
-      "id": "inflection:كتب:8:past-3ms",
-      "lexemeID": "lexeme:كتب:8",
-      "origin": "lexicalOverride",
-      "review": {
-        "status": "needsReview"
-      },
-      "status": "available",
-      "variants": [
-        {
-          "text": "اِكْتَتَبَ"
-        }
-      ]
-    },
-    {
-      "citations": [],
-      "features": {
-        "aspect": "imperfect",
-        "gender": "masculine",
-        "mood": "indicative",
-        "number": "singular",
-        "person": "third",
-        "voice": "active"
-      },
-      "id": "inflection:كتب:8:present-3ms",
-      "lexemeID": "lexeme:كتب:8",
-      "origin": "lexicalOverride",
-      "review": {
-        "status": "needsReview"
-      },
-      "status": "available",
-      "variants": [
-        {
-          "text": "يَكْتَتِبُ"
-        }
-      ]
-    },
-    {
-      "citations": [],
-      "features": {
-        "aspect": "imperative",
-        "gender": "masculine",
-        "mood": "notApplicable",
-        "number": "singular",
-        "person": "second",
-        "voice": "active"
-      },
-      "id": "inflection:كتب:8:imperative-2ms",
-      "lexemeID": "lexeme:كتب:8",
-      "origin": "lexicalOverride",
-      "review": {
-        "status": "needsReview"
-      },
-      "status": "available",
-      "variants": [
-        {
-          "text": "اِكْتَتِبْ"
+          "text": "اِعْلَمْ"
         }
       ]
     },
@@ -652,8 +660,8 @@
         "person": "second",
         "voice": "active"
       },
-      "id": "inflection:علم:1:imperative-2ms",
-      "lexemeID": "lexeme:علم:1",
+      "id": "inflection:علم:2:imperative-2ms",
+      "lexemeID": "lexeme:علم:2",
       "origin": "lexicalOverride",
       "review": {
         "status": "needsReview"
@@ -661,7 +669,7 @@
       "status": "available",
       "variants": [
         {
-          "text": "اِعْلَمْ"
+          "text": "عَلِّمْ"
         }
       ]
     },
@@ -721,8 +729,8 @@
         "person": "second",
         "voice": "active"
       },
-      "id": "inflection:علم:2:imperative-2ms",
-      "lexemeID": "lexeme:علم:2",
+      "id": "inflection:علم:5:imperative-2ms",
+      "lexemeID": "lexeme:علم:5",
       "origin": "lexicalOverride",
       "review": {
         "status": "needsReview"
@@ -730,7 +738,7 @@
       "status": "available",
       "variants": [
         {
-          "text": "عَلِّمْ"
+          "text": "تَعَلَّمْ"
         }
       ]
     },
@@ -790,8 +798,8 @@
         "person": "second",
         "voice": "active"
       },
-      "id": "inflection:علم:5:imperative-2ms",
-      "lexemeID": "lexeme:علم:5",
+      "id": "inflection:قول:1:imperative-2ms",
+      "lexemeID": "lexeme:قول:1",
       "origin": "lexicalOverride",
       "review": {
         "status": "needsReview"
@@ -799,7 +807,7 @@
       "status": "available",
       "variants": [
         {
-          "text": "تَعَلَّمْ"
+          "text": "قُلْ"
         }
       ]
     },
@@ -859,8 +867,8 @@
         "person": "second",
         "voice": "active"
       },
-      "id": "inflection:قول:1:imperative-2ms",
-      "lexemeID": "lexeme:قول:1",
+      "id": "inflection:كتب:1:imperative-2ms",
+      "lexemeID": "lexeme:كتب:1",
       "origin": "lexicalOverride",
       "review": {
         "status": "needsReview"
@@ -868,7 +876,191 @@
       "status": "available",
       "variants": [
         {
-          "text": "قُلْ"
+          "text": "اُكْتُبْ"
+        }
+      ]
+    },
+    {
+      "citations": [],
+      "features": {
+        "aspect": "perfect",
+        "gender": "masculine",
+        "mood": "notApplicable",
+        "number": "singular",
+        "person": "third",
+        "voice": "active"
+      },
+      "id": "inflection:كتب:1:past-3ms",
+      "lexemeID": "lexeme:كتب:1",
+      "origin": "lexicalOverride",
+      "review": {
+        "status": "needsReview"
+      },
+      "status": "available",
+      "variants": [
+        {
+          "text": "كَتَبَ"
+        }
+      ]
+    },
+    {
+      "citations": [],
+      "features": {
+        "aspect": "imperfect",
+        "gender": "masculine",
+        "mood": "indicative",
+        "number": "singular",
+        "person": "third",
+        "voice": "active"
+      },
+      "id": "inflection:كتب:1:present-3ms",
+      "lexemeID": "lexeme:كتب:1",
+      "origin": "lexicalOverride",
+      "review": {
+        "status": "needsReview"
+      },
+      "status": "available",
+      "variants": [
+        {
+          "text": "يَكْتُبُ"
+        }
+      ]
+    },
+    {
+      "citations": [],
+      "features": {
+        "aspect": "imperative",
+        "gender": "masculine",
+        "mood": "notApplicable",
+        "number": "singular",
+        "person": "second",
+        "voice": "active"
+      },
+      "id": "inflection:كتب:3:imperative-2ms",
+      "lexemeID": "lexeme:كتب:3",
+      "origin": "lexicalOverride",
+      "review": {
+        "status": "needsReview"
+      },
+      "status": "available",
+      "variants": [
+        {
+          "text": "كَاتِبْ"
+        }
+      ]
+    },
+    {
+      "citations": [],
+      "features": {
+        "aspect": "perfect",
+        "gender": "masculine",
+        "mood": "notApplicable",
+        "number": "singular",
+        "person": "third",
+        "voice": "active"
+      },
+      "id": "inflection:كتب:3:past-3ms",
+      "lexemeID": "lexeme:كتب:3",
+      "origin": "lexicalOverride",
+      "review": {
+        "status": "needsReview"
+      },
+      "status": "available",
+      "variants": [
+        {
+          "text": "كَاتَبَ"
+        }
+      ]
+    },
+    {
+      "citations": [],
+      "features": {
+        "aspect": "imperfect",
+        "gender": "masculine",
+        "mood": "indicative",
+        "number": "singular",
+        "person": "third",
+        "voice": "active"
+      },
+      "id": "inflection:كتب:3:present-3ms",
+      "lexemeID": "lexeme:كتب:3",
+      "origin": "lexicalOverride",
+      "review": {
+        "status": "needsReview"
+      },
+      "status": "available",
+      "variants": [
+        {
+          "text": "يُكَاتِبُ"
+        }
+      ]
+    },
+    {
+      "citations": [],
+      "features": {
+        "aspect": "imperative",
+        "gender": "masculine",
+        "mood": "notApplicable",
+        "number": "singular",
+        "person": "second",
+        "voice": "active"
+      },
+      "id": "inflection:كتب:8:imperative-2ms",
+      "lexemeID": "lexeme:كتب:8",
+      "origin": "lexicalOverride",
+      "review": {
+        "status": "needsReview"
+      },
+      "status": "available",
+      "variants": [
+        {
+          "text": "اِكْتَتِبْ"
+        }
+      ]
+    },
+    {
+      "citations": [],
+      "features": {
+        "aspect": "perfect",
+        "gender": "masculine",
+        "mood": "notApplicable",
+        "number": "singular",
+        "person": "third",
+        "voice": "active"
+      },
+      "id": "inflection:كتب:8:past-3ms",
+      "lexemeID": "lexeme:كتب:8",
+      "origin": "lexicalOverride",
+      "review": {
+        "status": "needsReview"
+      },
+      "status": "available",
+      "variants": [
+        {
+          "text": "اِكْتَتَبَ"
+        }
+      ]
+    },
+    {
+      "citations": [],
+      "features": {
+        "aspect": "imperfect",
+        "gender": "masculine",
+        "mood": "indicative",
+        "number": "singular",
+        "person": "third",
+        "voice": "active"
+      },
+      "id": "inflection:كتب:8:present-3ms",
+      "lexemeID": "lexeme:كتب:8",
+      "origin": "lexicalOverride",
+      "review": {
+        "status": "needsReview"
+      },
+      "status": "available",
+      "variants": [
+        {
+          "text": "يَكْتَتِبُ"
         }
       ]
     }
@@ -878,82 +1070,151 @@
       "attestation": "unverified",
       "citations": [
         {
-          "accessedAt": "2026-10-19",
-          "coverage": "root",
-          "locator": "https://corpus.quran.com/qurandictionary.jsp?q=ktb",
-          "note": "Migrated root reference; per-lexeme and per-sense verification is pending.",
-          "sourceID": "source:root-reference:كتب"
+          "accessedAt": "2026-12-12",
+          "coverage": "lexeme",
+          "locator": "PDF page 236; printed label 236",
+          "note": "Extracted evidence: daraza u to sew, stitch درز1",
+          "sourceID": "source:pdf:0301b1dbc40b2531a2a2280b0258c8710d7b232194e4f4960469a64198781825"
         }
       ],
       "formNumber": 1,
-      "id": "lexeme:كتب:1",
-      "lemma": "كَتَبَ",
-      "note": "The simplest verb form. Its vowels are lexical data: the present vowel cannot always be predicted from the root.",
+      "id": "lexeme:candidate:1c9ddda1947fa070d89d5c660c82",
+      "lemma": "درز",
+      "note": "Hans Wehr - user-provided searchable PDF (edition unverified) · PDF page 236. Draft; Arabic review pending. ",
       "review": {
         "status": "needsReview"
       },
-      "rootID": "root:كتب",
-      "transliteration": "kataba",
+      "rootID": "root:درز",
+      "transliteration": "daraza",
       "vowelClass": {
-        "perfect": "a",
-        "imperfect": "u"
+        "imperfect": "u",
+        "perfect": "a"
       }
     },
     {
       "attestation": "unverified",
       "citations": [
         {
-          "sourceID": "source:wiktionary:كاتب",
-          "locator": "Arabic / Verb / senses and conjugation",
+          "accessedAt": "2026-12-12",
           "coverage": "lexeme",
-          "accessedAt": "2026-10-19",
-          "note": "Supports the modern sense in the seed. Does not verify the original learning sentence or its preposition."
-        },
-        {
-          "accessedAt": "2026-10-19",
-          "coverage": "root",
-          "locator": "https://corpus.quran.com/qurandictionary.jsp?q=ktb",
-          "note": "Migrated root reference; per-lexeme and per-sense verification is pending.",
-          "sourceID": "source:root-reference:كتب"
+          "locator": "PDF page 111; printed label 111",
+          "note": "Extracted evidence: jalama i (jalm) to clip, shear off جلم",
+          "sourceID": "source:pdf:0301b1dbc40b2531a2a2280b0258c8710d7b232194e4f4960469a64198781825"
         }
       ],
-      "formNumber": 3,
-      "id": "lexeme:كتب:3",
-      "lemma": "كَاتَبَ",
-      "note": "Here Form III carries the idea of writing to someone. A pattern suggests a relationship; each meaning still needs its own dictionary entry.",
+      "formNumber": 1,
+      "id": "lexeme:candidate:583199cd01401c6bf4193a81735c",
+      "lemma": "جلم",
+      "note": "Hans Wehr - user-provided searchable PDF (edition unverified) · PDF page 111. Draft; Arabic review pending. ",
       "review": {
         "status": "needsReview"
       },
-      "rootID": "root:كتب",
-      "transliteration": "kātaba"
+      "rootID": "root:جلم",
+      "transliteration": "jalama",
+      "vowelClass": {
+        "imperfect": "i",
+        "perfect": "a"
+      }
     },
     {
       "attestation": "unverified",
       "citations": [
         {
-          "sourceID": "source:wiktionary:اكتتب",
-          "locator": "Arabic / Verb / senses and conjugation",
+          "accessedAt": "2026-12-12",
           "coverage": "lexeme",
-          "accessedAt": "2026-10-19",
-          "note": "Supports the modern sense in the seed. Does not verify the original learning sentence or its preposition."
-        },
-        {
-          "accessedAt": "2026-10-19",
-          "coverage": "root",
-          "locator": "https://corpus.quran.com/qurandictionary.jsp?q=ktb",
-          "note": "Migrated root reference; per-lexeme and per-sense verification is pending.",
-          "sourceID": "source:root-reference:كتب"
+          "locator": "PDF page 236; printed label 236",
+          "note": "Extracted evidence: darida a (darad) to become toothless, lose درد",
+          "sourceID": "source:pdf:0301b1dbc40b2531a2a2280b0258c8710d7b232194e4f4960469a64198781825"
         }
       ],
-      "formNumber": 8,
-      "id": "lexeme:كتب:8",
-      "lemma": "اِكْتَتَبَ",
-      "note": "This modern sense has a Wiktionary reference. Its usage and this original example still await Arabic editorial review.",
+      "formNumber": 1,
+      "id": "lexeme:candidate:7c8162f4eea10e834d2719503f62",
+      "lemma": "درد",
+      "note": "Hans Wehr - user-provided searchable PDF (edition unverified) · PDF page 236. Draft; Arabic review pending. ",
       "review": {
         "status": "needsReview"
       },
-      "rootID": "root:كتب",
-      "transliteration": "iktataba"
+      "rootID": "root:درد",
+      "transliteration": "darida",
+      "vowelClass": {
+        "imperfect": "a",
+        "perfect": "i"
+      }
+    },
+    {
+      "attestation": "unverified",
+      "citations": [
+        {
+          "accessedAt": "2026-12-12",
+          "coverage": "lexeme",
+          "locator": "PDF page 111; printed label 111",
+          "note": "Extracted evidence: julūs) to sit down جلوس( jalasa i جلس",
+          "sourceID": "source:pdf:0301b1dbc40b2531a2a2280b0258c8710d7b232194e4f4960469a64198781825"
+        }
+      ],
+      "formNumber": 1,
+      "id": "lexeme:candidate:8063579c8a79d27824e207f914f7",
+      "lemma": "جلس",
+      "note": "Hans Wehr - user-provided searchable PDF (edition unverified) · PDF page 111. Draft; Arabic review pending. ",
+      "review": {
+        "status": "needsReview"
+      },
+      "rootID": "root:جلس",
+      "transliteration": "jalasa",
+      "vowelClass": {
+        "imperfect": "i",
+        "perfect": "a"
+      }
+    },
+    {
+      "attestation": "unverified",
+      "citations": [
+        {
+          "accessedAt": "2026-12-12",
+          "coverage": "lexeme",
+          "locator": "PDF page 111; printed label 111",
+          "note": "Extracted evidence: jalaṯa i (jalṯ) to chafe, gall, abrade جلط",
+          "sourceID": "source:pdf:0301b1dbc40b2531a2a2280b0258c8710d7b232194e4f4960469a64198781825"
+        }
+      ],
+      "formNumber": 1,
+      "id": "lexeme:candidate:88c6fc8dc65469a35e69a0d8ac45",
+      "lemma": "جلط",
+      "note": "Hans Wehr - user-provided searchable PDF (edition unverified) · PDF page 111. Draft; Arabic review pending. ",
+      "review": {
+        "status": "needsReview"
+      },
+      "rootID": "root:جلط",
+      "transliteration": "jalaṯa",
+      "vowelClass": {
+        "imperfect": "i",
+        "perfect": "a"
+      }
+    },
+    {
+      "attestation": "unverified",
+      "citations": [
+        {
+          "accessedAt": "2026-12-12",
+          "coverage": "lexeme",
+          "locator": "PDF page 236; printed label 236",
+          "note": "Extracted evidence: ,darasa u (dars) to wipe out, blot out درس",
+          "sourceID": "source:pdf:0301b1dbc40b2531a2a2280b0258c8710d7b232194e4f4960469a64198781825"
+        }
+      ],
+      "formNumber": 1,
+      "id": "lexeme:candidate:bce5491d54893e784a0c3166d01f",
+      "lemma": "درس",
+      "note": "Hans Wehr - user-provided searchable PDF (edition unverified) · PDF page 236. Draft; Arabic review pending. The intransitive effacement sense is marked separately with u and the verbal noun durūs.",
+      "review": {
+        "status": "needsReview"
+      },
+      "rootID": "root:درس",
+      "transliteration": "darasa",
+      "vowelClass": {
+        "imperfect": "u",
+        "perfect": "a"
+      }
     },
     {
       "attestation": "unverified",
@@ -976,8 +1237,8 @@
       "rootID": "root:علم",
       "transliteration": "ʿalima",
       "vowelClass": {
-        "perfect": "i",
-        "imperfect": "a"
+        "imperfect": "a",
+        "perfect": "i"
       }
     },
     {
@@ -1043,15 +1304,12 @@
       "rootID": "root:قول",
       "transliteration": "qāla",
       "vowelClass": {
-        "perfect": "a",
-        "imperfect": "u"
+        "imperfect": "u",
+        "perfect": "a"
       }
-    }
-  ],
-  "proposals": [],
-  "roots": [
+    },
     {
-      "aliases": [],
+      "attestation": "unverified",
       "citations": [
         {
           "accessedAt": "2026-10-19",
@@ -1061,18 +1319,295 @@
           "sourceID": "source:root-reference:كتب"
         }
       ],
-      "consonants": [
-        "ك",
-        "ت",
-        "ب"
-      ],
-      "id": "root:كتب",
-      "note": "A book, a writer, a library. Follow the same three letters into a family of related meanings.",
+      "formNumber": 1,
+      "id": "lexeme:كتب:1",
+      "lemma": "كَتَبَ",
+      "note": "The simplest verb form. Its vowels are lexical data: the present vowel cannot always be predicted from the root.",
       "review": {
         "status": "needsReview"
       },
-      "title": "Writing & written things",
-      "transliteration": "k · t · b"
+      "rootID": "root:كتب",
+      "transliteration": "kataba",
+      "vowelClass": {
+        "imperfect": "u",
+        "perfect": "a"
+      }
+    },
+    {
+      "attestation": "unverified",
+      "citations": [
+        {
+          "accessedAt": "2026-10-19",
+          "coverage": "lexeme",
+          "locator": "Arabic / Verb / senses and conjugation",
+          "note": "Supports the modern sense in the seed. Does not verify the original learning sentence or its preposition.",
+          "sourceID": "source:wiktionary:كاتب"
+        },
+        {
+          "accessedAt": "2026-10-19",
+          "coverage": "root",
+          "locator": "https://corpus.quran.com/qurandictionary.jsp?q=ktb",
+          "note": "Migrated root reference; per-lexeme and per-sense verification is pending.",
+          "sourceID": "source:root-reference:كتب"
+        }
+      ],
+      "formNumber": 3,
+      "id": "lexeme:كتب:3",
+      "lemma": "كَاتَبَ",
+      "note": "Here Form III carries the idea of writing to someone. A pattern suggests a relationship; each meaning still needs its own dictionary entry.",
+      "review": {
+        "status": "needsReview"
+      },
+      "rootID": "root:كتب",
+      "transliteration": "kātaba"
+    },
+    {
+      "attestation": "unverified",
+      "citations": [
+        {
+          "accessedAt": "2026-10-19",
+          "coverage": "lexeme",
+          "locator": "Arabic / Verb / senses and conjugation",
+          "note": "Supports the modern sense in the seed. Does not verify the original learning sentence or its preposition.",
+          "sourceID": "source:wiktionary:اكتتب"
+        },
+        {
+          "accessedAt": "2026-10-19",
+          "coverage": "root",
+          "locator": "https://corpus.quran.com/qurandictionary.jsp?q=ktb",
+          "note": "Migrated root reference; per-lexeme and per-sense verification is pending.",
+          "sourceID": "source:root-reference:كتب"
+        }
+      ],
+      "formNumber": 8,
+      "id": "lexeme:كتب:8",
+      "lemma": "اِكْتَتَبَ",
+      "note": "This modern sense has a Wiktionary reference. Its usage and this original example still await Arabic editorial review.",
+      "review": {
+        "status": "needsReview"
+      },
+      "rootID": "root:كتب",
+      "transliteration": "iktataba"
+    }
+  ],
+  "metadata": {
+    "assertions": [],
+    "schemaVersion": 1,
+    "terms": [
+      {
+        "dimension": "domain",
+        "id": "domain:law",
+        "label": "Law"
+      },
+      {
+        "description": "Usage evidenced in news or media; not inferred from a political gloss.",
+        "dimension": "domain",
+        "id": "domain:media",
+        "label": "Media Arabic"
+      },
+      {
+        "dimension": "domain",
+        "id": "domain:medicine",
+        "label": "Medicine"
+      },
+      {
+        "dimension": "domain",
+        "id": "domain:politics",
+        "label": "Politics"
+      },
+      {
+        "description": "Requires a named corpus, counts, sample size and observation scope; not an LLM popularity guess.",
+        "dimension": "frequency",
+        "id": "frequency:common",
+        "label": "Frequently used"
+      },
+      {
+        "dimension": "region",
+        "id": "region:egypt",
+        "label": "Egypt"
+      },
+      {
+        "dimension": "region",
+        "id": "region:iraq",
+        "label": "Iraq"
+      },
+      {
+        "dimension": "region",
+        "id": "region:levant",
+        "label": "Levant"
+      },
+      {
+        "dimension": "register",
+        "id": "register:colloquial",
+        "label": "Colloquial"
+      },
+      {
+        "dimension": "register",
+        "id": "register:literary",
+        "label": "Literary"
+      },
+      {
+        "dimension": "register",
+        "id": "register:poetic",
+        "label": "Poetic"
+      },
+      {
+        "dimension": "register",
+        "id": "register:slang",
+        "label": "Slang"
+      },
+      {
+        "dimension": "variety",
+        "id": "variety:msa",
+        "label": "Modern Standard Arabic"
+      }
+    ]
+  },
+  "proposals": [],
+  "roots": [
+    {
+      "aliases": [],
+      "citations": [
+        {
+          "accessedAt": "2026-12-12",
+          "coverage": "root",
+          "locator": "PDF page 111; printed label 111",
+          "note": "Extracted evidence: julūs) to sit down جلوس( jalasa i جلس",
+          "sourceID": "source:pdf:0301b1dbc40b2531a2a2280b0258c8710d7b232194e4f4960469a64198781825"
+        }
+      ],
+      "consonants": [
+        "ج",
+        "ل",
+        "س"
+      ],
+      "id": "root:جلس",
+      "note": "PDF-derived draft; awaiting Arabic editorial review.",
+      "review": {
+        "status": "needsReview"
+      },
+      "title": "to sit down (with someone, at a table, or on a chair)",
+      "transliteration": "jalasa"
+    },
+    {
+      "aliases": [],
+      "citations": [
+        {
+          "accessedAt": "2026-12-12",
+          "coverage": "root",
+          "locator": "PDF page 111; printed label 111",
+          "note": "Extracted evidence: jalaṯa i (jalṯ) to chafe, gall, abrade جلط",
+          "sourceID": "source:pdf:0301b1dbc40b2531a2a2280b0258c8710d7b232194e4f4960469a64198781825"
+        }
+      ],
+      "consonants": [
+        "ج",
+        "ل",
+        "ط"
+      ],
+      "id": "root:جلط",
+      "note": "PDF-derived draft; awaiting Arabic editorial review.",
+      "review": {
+        "status": "needsReview"
+      },
+      "title": "to chafe, gall, abrade the skin",
+      "transliteration": "jalaṯa"
+    },
+    {
+      "aliases": [],
+      "citations": [
+        {
+          "accessedAt": "2026-12-12",
+          "coverage": "root",
+          "locator": "PDF page 111; printed label 111",
+          "note": "Extracted evidence: jalama i (jalm) to clip, shear off جلم",
+          "sourceID": "source:pdf:0301b1dbc40b2531a2a2280b0258c8710d7b232194e4f4960469a64198781825"
+        }
+      ],
+      "consonants": [
+        "ج",
+        "ل",
+        "م"
+      ],
+      "id": "root:جلم",
+      "note": "PDF-derived draft; awaiting Arabic editorial review.",
+      "review": {
+        "status": "needsReview"
+      },
+      "title": "to clip, shear off",
+      "transliteration": "jalama"
+    },
+    {
+      "aliases": [],
+      "citations": [
+        {
+          "accessedAt": "2026-12-12",
+          "coverage": "root",
+          "locator": "PDF page 236; printed label 236",
+          "note": "Extracted evidence: darida a (darad) to become toothless, lose درد",
+          "sourceID": "source:pdf:0301b1dbc40b2531a2a2280b0258c8710d7b232194e4f4960469a64198781825"
+        }
+      ],
+      "consonants": [
+        "د",
+        "ر",
+        "د"
+      ],
+      "id": "root:درد",
+      "note": "PDF-derived draft; awaiting Arabic editorial review.",
+      "review": {
+        "status": "needsReview"
+      },
+      "title": "to become toothless, lose one’s teeth",
+      "transliteration": "darida"
+    },
+    {
+      "aliases": [],
+      "citations": [
+        {
+          "accessedAt": "2026-12-12",
+          "coverage": "root",
+          "locator": "PDF page 236; printed label 236",
+          "note": "Extracted evidence: daraza u to sew, stitch درز1",
+          "sourceID": "source:pdf:0301b1dbc40b2531a2a2280b0258c8710d7b232194e4f4960469a64198781825"
+        }
+      ],
+      "consonants": [
+        "د",
+        "ر",
+        "ز"
+      ],
+      "id": "root:درز",
+      "note": "PDF-derived draft; awaiting Arabic editorial review.",
+      "review": {
+        "status": "needsReview"
+      },
+      "title": "to sew, stitch",
+      "transliteration": "daraza"
+    },
+    {
+      "aliases": [],
+      "citations": [
+        {
+          "accessedAt": "2026-12-12",
+          "coverage": "root",
+          "locator": "PDF page 236; printed label 236",
+          "note": "Extracted evidence: ,darasa u (dars) to wipe out, blot out درس",
+          "sourceID": "source:pdf:0301b1dbc40b2531a2a2280b0258c8710d7b232194e4f4960469a64198781825"
+        }
+      ],
+      "consonants": [
+        "د",
+        "ر",
+        "س"
+      ],
+      "id": "root:درس",
+      "note": "PDF-derived draft; awaiting Arabic editorial review.",
+      "review": {
+        "status": "needsReview"
+      },
+      "title": "to wipe out, blot out, obliterate, efface, extinguish",
+      "transliteration": "darasa"
     },
     {
       "aliases": [],
@@ -1121,67 +1656,297 @@
       },
       "title": "Saying & speaking",
       "transliteration": "q · w · l"
+    },
+    {
+      "aliases": [],
+      "citations": [
+        {
+          "accessedAt": "2026-10-19",
+          "coverage": "root",
+          "locator": "https://corpus.quran.com/qurandictionary.jsp?q=ktb",
+          "note": "Migrated root reference; per-lexeme and per-sense verification is pending.",
+          "sourceID": "source:root-reference:كتب"
+        }
+      ],
+      "consonants": [
+        "ك",
+        "ت",
+        "ب"
+      ],
+      "id": "root:كتب",
+      "note": "A book, a writer, a library. Follow the same three letters into a family of related meanings.",
+      "review": {
+        "status": "needsReview"
+      },
+      "title": "Writing & written things",
+      "transliteration": "k · t · b"
     }
   ],
   "schemaVersion": 2,
   "senses": [
     {
-      "citations": [],
-      "gloss": "to write",
-      "id": "sense:كتب:1:1",
+      "citations": [
+        {
+          "accessedAt": "2026-12-12",
+          "coverage": "sense",
+          "locator": "PDF page 236; printed label 236",
+          "note": "Extracted evidence: to sew, stitch",
+          "sourceID": "source:pdf:0301b1dbc40b2531a2a2280b0258c8710d7b232194e4f4960469a64198781825"
+        }
+      ],
+      "gloss": "to sew, stitch",
+      "id": "sense:candidate:1c9ddda1947fa070d89d5c660c82:eb10e050ee94",
       "language": "en",
-      "lexemeID": "lexeme:كتب:1",
+      "lexemeID": "lexeme:candidate:1c9ddda1947fa070d89d5c660c82",
       "prepositions": [],
       "register": "unspecified",
       "review": {
         "status": "needsReview"
       },
       "revision": 1,
-      "variety": "msa"
+      "variety": "unspecified"
     },
     {
       "citations": [
         {
-          "sourceID": "source:wiktionary:كاتب",
-          "locator": "Arabic / Verb / senses and conjugation",
+          "accessedAt": "2026-12-12",
           "coverage": "sense",
-          "accessedAt": "2026-10-19",
-          "note": "Supports the modern sense in the seed. Does not verify the original learning sentence or its preposition."
+          "locator": "PDF page 111; printed label 111",
+          "note": "Extracted evidence: ).s.th ھـ( jalama i (jalm) to clip, shear off جلم",
+          "sourceID": "source:pdf:0301b1dbc40b2531a2a2280b0258c8710d7b232194e4f4960469a64198781825"
         }
       ],
-      "gloss": "to correspond with",
-      "id": "sense:كتب:3:1",
+      "gloss": "to clip, shear off",
+      "id": "sense:candidate:583199cd01401c6bf4193a81735c:0e7639d06901",
       "language": "en",
-      "lexemeID": "lexeme:كتب:3",
+      "lexemeID": "lexeme:candidate:583199cd01401c6bf4193a81735c",
       "prepositions": [],
       "register": "unspecified",
       "review": {
         "status": "needsReview"
       },
       "revision": 1,
-      "variety": "msa"
+      "variety": "unspecified"
     },
     {
       "citations": [
         {
-          "sourceID": "source:wiktionary:اكتتب",
-          "locator": "Arabic / Verb / senses and conjugation",
+          "accessedAt": "2026-12-12",
           "coverage": "sense",
-          "accessedAt": "2026-10-19",
-          "note": "Supports the modern sense in the seed. Does not verify the original learning sentence or its preposition."
+          "locator": "PDF page 236; printed label 236",
+          "note": "Extracted evidence: to become toothless, lose درد\none’s teeth",
+          "sourceID": "source:pdf:0301b1dbc40b2531a2a2280b0258c8710d7b232194e4f4960469a64198781825"
         }
       ],
-      "gloss": "to subscribe; to sign up",
-      "id": "sense:كتب:8:1",
+      "gloss": "to become toothless, lose one’s teeth",
+      "id": "sense:candidate:7c8162f4eea10e834d2719503f62:12fa52c7cb66",
       "language": "en",
-      "lexemeID": "lexeme:كتب:8",
+      "lexemeID": "lexeme:candidate:7c8162f4eea10e834d2719503f62",
       "prepositions": [],
       "register": "unspecified",
       "review": {
         "status": "needsReview"
       },
       "revision": 1,
-      "variety": "msa"
+      "variety": "unspecified"
+    },
+    {
+      "citations": [
+        {
+          "accessedAt": "2026-12-12",
+          "coverage": "sense",
+          "locator": "PDF page 111; printed label 111",
+          "note": "Extracted evidence: to sit (\n│)on a chair على ,with s.o., at a table الى",
+          "sourceID": "source:pdf:0301b1dbc40b2531a2a2280b0258c8710d7b232194e4f4960469a64198781825"
+        }
+      ],
+      "gloss": "to sit (with someone, at a table, or on a chair)",
+      "id": "sense:candidate:8063579c8a79d27824e207f914f7:a57840ff573a",
+      "language": "en",
+      "lexemeID": "lexeme:candidate:8063579c8a79d27824e207f914f7",
+      "prepositions": [],
+      "register": "unspecified",
+      "review": {
+        "status": "needsReview"
+      },
+      "revision": 1,
+      "variety": "unspecified"
+    },
+    {
+      "citations": [
+        {
+          "accessedAt": "2026-12-12",
+          "coverage": "sense",
+          "locator": "PDF page 111; printed label 111",
+          "note": "Extracted evidence: rassām) to sit for a painter( جلس الى الرسام",
+          "sourceID": "source:pdf:0301b1dbc40b2531a2a2280b0258c8710d7b232194e4f4960469a64198781825"
+        }
+      ],
+      "gloss": "to sit for a painter",
+      "id": "sense:candidate:8063579c8a79d27824e207f914f7:b428bcc764b9",
+      "language": "en",
+      "lexemeID": "lexeme:candidate:8063579c8a79d27824e207f914f7",
+      "prepositions": [],
+      "register": "unspecified",
+      "review": {
+        "status": "needsReview"
+      },
+      "revision": 1,
+      "variety": "unspecified"
+    },
+    {
+      "citations": [
+        {
+          "accessedAt": "2026-12-12",
+          "coverage": "sense",
+          "locator": "PDF page 111; printed label 111",
+          "note": "Extracted evidence: with الى( julūs) to sit down جلوس( jalasa i جلس\ns.o., at a tabl., etc., على on a chair)",
+          "sourceID": "source:pdf:0301b1dbc40b2531a2a2280b0258c8710d7b232194e4f4960469a64198781825"
+        }
+      ],
+      "gloss": "to sit down (with someone, at a table, or on a chair)",
+      "id": "sense:candidate:8063579c8a79d27824e207f914f7:ff76c36e109e",
+      "language": "en",
+      "lexemeID": "lexeme:candidate:8063579c8a79d27824e207f914f7",
+      "prepositions": [],
+      "register": "unspecified",
+      "review": {
+        "status": "needsReview"
+      },
+      "revision": 1,
+      "variety": "unspecified"
+    },
+    {
+      "citations": [
+        {
+          "accessedAt": "2026-12-12",
+          "coverage": "sense",
+          "locator": "PDF page 111; printed label 111",
+          "note": "Extracted evidence: the ھـ( jalaṯa i (jalṯ) to chafe, gall, abrade جلط\nskin)",
+          "sourceID": "source:pdf:0301b1dbc40b2531a2a2280b0258c8710d7b232194e4f4960469a64198781825"
+        }
+      ],
+      "gloss": "to chafe, gall, abrade the skin",
+      "id": "sense:candidate:88c6fc8dc65469a35e69a0d8ac45:dd76fd362ed8",
+      "language": "en",
+      "lexemeID": "lexeme:candidate:88c6fc8dc65469a35e69a0d8ac45",
+      "prepositions": [],
+      "register": "unspecified",
+      "review": {
+        "status": "needsReview"
+      },
+      "revision": 1,
+      "variety": "unspecified"
+    },
+    {
+      "citations": [
+        {
+          "accessedAt": "2026-12-12",
+          "coverage": "sense",
+          "locator": "PDF page 111; printed label 111",
+          "note": "Extracted evidence: to shave (الرأس ar-ra’sa the head",
+          "sourceID": "source:pdf:0301b1dbc40b2531a2a2280b0258c8710d7b232194e4f4960469a64198781825"
+        }
+      ],
+      "gloss": "to shave the head",
+      "id": "sense:candidate:88c6fc8dc65469a35e69a0d8ac45:f54cfe0d5183",
+      "language": "en",
+      "lexemeID": "lexeme:candidate:88c6fc8dc65469a35e69a0d8ac45",
+      "prepositions": [],
+      "register": "unspecified",
+      "review": {
+        "status": "needsReview"
+      },
+      "revision": 1,
+      "variety": "unspecified"
+    },
+    {
+      "citations": [
+        {
+          "accessedAt": "2026-12-12",
+          "coverage": "sense",
+          "locator": "PDF page 236; printed label 236",
+          "note": "Extracted evidence: to be effaced, obliterated, blotted\nه( out, extinguished",
+          "sourceID": "source:pdf:0301b1dbc40b2531a2a2280b0258c8710d7b232194e4f4960469a64198781825"
+        }
+      ],
+      "gloss": "to be effaced, obliterated, blotted out, extinguished",
+      "id": "sense:candidate:bce5491d54893e784a0c3166d01f:5298f7d1d017",
+      "language": "en",
+      "lexemeID": "lexeme:candidate:bce5491d54893e784a0c3166d01f",
+      "prepositions": [],
+      "register": "unspecified",
+      "review": {
+        "status": "needsReview"
+      },
+      "revision": 1,
+      "variety": "unspecified"
+    },
+    {
+      "citations": [
+        {
+          "accessedAt": "2026-12-12",
+          "coverage": "sense",
+          "locator": "PDF page 236; printed label 236",
+          "note": "Extracted evidence: to\nthresh (ھـ grain)",
+          "sourceID": "source:pdf:0301b1dbc40b2531a2a2280b0258c8710d7b232194e4f4960469a64198781825"
+        }
+      ],
+      "gloss": "to thresh grain",
+      "id": "sense:candidate:bce5491d54893e784a0c3166d01f:9189bf976d72",
+      "language": "en",
+      "lexemeID": "lexeme:candidate:bce5491d54893e784a0c3166d01f",
+      "prepositions": [],
+      "register": "unspecified",
+      "review": {
+        "status": "needsReview"
+      },
+      "revision": 1,
+      "variety": "unspecified"
+    },
+    {
+      "citations": [
+        {
+          "accessedAt": "2026-12-12",
+          "coverage": "sense",
+          "locator": "PDF page 236; printed label 236",
+          "note": "Extracted evidence: to wipe out, blot out درس\nobliterate, efface, extinguish",
+          "sourceID": "source:pdf:0301b1dbc40b2531a2a2280b0258c8710d7b232194e4f4960469a64198781825"
+        }
+      ],
+      "gloss": "to wipe out, blot out, obliterate, efface, extinguish",
+      "id": "sense:candidate:bce5491d54893e784a0c3166d01f:d7bb18456240",
+      "language": "en",
+      "lexemeID": "lexeme:candidate:bce5491d54893e784a0c3166d01f",
+      "prepositions": [],
+      "register": "unspecified",
+      "review": {
+        "status": "needsReview"
+      },
+      "revision": 1,
+      "variety": "unspecified"
+    },
+    {
+      "citations": [
+        {
+          "accessedAt": "2026-12-12",
+          "coverage": "sense",
+          "locator": "PDF page 236; printed label 236",
+          "note": "Extracted evidence: to learn, study (ھـ s.th.,\nilm) to study‘( درس العلم على ,).under s.o على\nدروس( under (a teacher, a professor)",
+          "sourceID": "source:pdf:0301b1dbc40b2531a2a2280b0258c8710d7b232194e4f4960469a64198781825"
+        }
+      ],
+      "gloss": "to learn, study, including under a teacher or professor",
+      "id": "sense:candidate:bce5491d54893e784a0c3166d01f:f4fdeee8ec15",
+      "language": "en",
+      "lexemeID": "lexeme:candidate:bce5491d54893e784a0c3166d01f",
+      "prepositions": [],
+      "register": "unspecified",
+      "review": {
+        "status": "needsReview"
+      },
+      "revision": 1,
+      "variety": "unspecified"
     },
     {
       "citations": [],
@@ -1238,6 +2003,64 @@
       },
       "revision": 1,
       "variety": "msa"
+    },
+    {
+      "citations": [],
+      "gloss": "to write",
+      "id": "sense:كتب:1:1",
+      "language": "en",
+      "lexemeID": "lexeme:كتب:1",
+      "prepositions": [],
+      "register": "unspecified",
+      "review": {
+        "status": "needsReview"
+      },
+      "revision": 1,
+      "variety": "msa"
+    },
+    {
+      "citations": [
+        {
+          "accessedAt": "2026-10-19",
+          "coverage": "sense",
+          "locator": "Arabic / Verb / senses and conjugation",
+          "note": "Supports the modern sense in the seed. Does not verify the original learning sentence or its preposition.",
+          "sourceID": "source:wiktionary:كاتب"
+        }
+      ],
+      "gloss": "to correspond with",
+      "id": "sense:كتب:3:1",
+      "language": "en",
+      "lexemeID": "lexeme:كتب:3",
+      "prepositions": [],
+      "register": "unspecified",
+      "review": {
+        "status": "needsReview"
+      },
+      "revision": 1,
+      "variety": "msa"
+    },
+    {
+      "citations": [
+        {
+          "accessedAt": "2026-10-19",
+          "coverage": "sense",
+          "locator": "Arabic / Verb / senses and conjugation",
+          "note": "Supports the modern sense in the seed. Does not verify the original learning sentence or its preposition.",
+          "sourceID": "source:wiktionary:اكتتب"
+        }
+      ],
+      "gloss": "to subscribe; to sign up",
+      "id": "sense:كتب:8:1",
+      "language": "en",
+      "lexemeID": "lexeme:كتب:8",
+      "prepositions": [],
+      "register": "unspecified",
+      "review": {
+        "status": "needsReview"
+      },
+      "revision": 1,
+      "variety": "msa"
     }
   ],
   "sources": [
@@ -1249,11 +2072,12 @@
       "url": "urn:juthoor:original-seed"
     },
     {
-      "id": "source:root-reference:كتب",
-      "note": "Link only. Evidence of root usage; not a license to redistribute the dataset or evidence for every modern sense.",
-      "reuseStatus": "referenceOnly",
-      "title": "Quranic Arabic Corpus root reference: كتب",
-      "url": "https://corpus.quran.com/qurandictionary.jsp?q=ktb"
+      "id": "source:pdf:0301b1dbc40b2531a2a2280b0258c8710d7b232194e4f4960469a64198781825",
+      "note": "User-provided PDF. Edition and redistribution rights not established by extraction. Page references are one-based PDF positions; printed labels are recorded separately.",
+      "reuseStatus": "unresolved",
+      "snapshot": "0301b1dbc40b2531a2a2280b0258c8710d7b232194e4f4960469a64198781825",
+      "title": "Hans Wehr - user-provided searchable PDF (edition unverified)",
+      "url": "urn:sha256:0301b1dbc40b2531a2a2280b0258c8710d7b232194e4f4960469a64198781825"
     },
     {
       "id": "source:root-reference:علم",
@@ -1270,26 +2094,33 @@
       "url": "https://corpus.quran.com/qurandictionary.jsp?q=qwl"
     },
     {
-      "id": "source:wiktionary:كاتب",
-      "title": "Wiktionary contributors — كاتب Arabic verb",
-      "url": "https://en.wiktionary.org/w/index.php?title=كاتب&oldid=92999325",
-      "licenseIdentifier": "CC-BY-SA-4.0",
-      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "id": "source:root-reference:كتب",
+      "note": "Link only. Evidence of root usage; not a license to redistribute the dataset or evidence for every modern sense.",
       "reuseStatus": "referenceOnly",
-      "attribution": "Wiktionary contributors, كاتب, revision 92999325",
-      "snapshot": "92999325",
-      "note": "Reference link for the existing original seed wording, not a bulk dictionary import. Editorial approval remains pending."
+      "title": "Quranic Arabic Corpus root reference: كتب",
+      "url": "https://corpus.quran.com/qurandictionary.jsp?q=ktb"
     },
     {
+      "attribution": "Wiktionary contributors, اكتتب, revision 93321679",
       "id": "source:wiktionary:اكتتب",
-      "title": "Wiktionary contributors — اكتتب Arabic verb",
-      "url": "https://en.wiktionary.org/w/index.php?title=اكتتب&oldid=93321679",
       "licenseIdentifier": "CC-BY-SA-4.0",
       "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "note": "Reference link for the existing original seed wording, not a bulk dictionary import. Editorial approval remains pending.",
       "reuseStatus": "referenceOnly",
-      "attribution": "Wiktionary contributors, اكتتب, revision 93321679",
       "snapshot": "93321679",
-      "note": "Reference link for the existing original seed wording, not a bulk dictionary import. Editorial approval remains pending."
+      "title": "Wiktionary contributors — اكتتب Arabic verb",
+      "url": "https://en.wiktionary.org/w/index.php?title=اكتتب&oldid=93321679"
+    },
+    {
+      "attribution": "Wiktionary contributors, كاتب, revision 92999325",
+      "id": "source:wiktionary:كاتب",
+      "licenseIdentifier": "CC-BY-SA-4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "note": "Reference link for the existing original seed wording, not a bulk dictionary import. Editorial approval remains pending.",
+      "reuseStatus": "referenceOnly",
+      "snapshot": "92999325",
+      "title": "Wiktionary contributors — كاتب Arabic verb",
+      "url": "https://en.wiktionary.org/w/index.php?title=كاتب&oldid=92999325"
     }
   ]
 }

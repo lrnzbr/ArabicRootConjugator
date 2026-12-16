@@ -13,6 +13,21 @@ Build an approachable Arabic root dictionary for learners. Keep dictionary evide
 - [x] Add persistent root bookmarks and a clearly labeled local voting preview.
 - [x] Validate model data and check browser interactions at desktop and phone widths.
 
+## Local content-agent milestone — 2026-12-12
+
+- [x] Index the supplied 941-page PDF locally and run two real extraction jobs through the existing Codex account.
+- [x] Add six roots and twelve meanings as cited drafts; local app totals are nine roots, thirteen lexemes and nineteen senses.
+- [x] Build a resumable, bounded queue with validation, quarantine, explicit review, idempotency, audit history and publication backups.
+- [x] Add open metadata dimensions and scoped evidence/review claims with extensible JSON details and corpus requirements for frequency.
+- [x] Deploy and import a private PostgreSQL lexical catalog through Supabase Vydrio; preserve the feedback reports.
+- [x] Add searchable root browsing and usage badges; pass model/worker/database checks and simulator builds.
+- [ ] Review the initial content in the app, then expand in inspected batches.
+- [ ] Add licensed frequency and current media/dialect evidence as metadata packages.
+- [ ] Build the editor moderation UI and evaluate optional semantic retrieval.
+- [ ] Prepare and distribute a new TestFlight build after reviewing this local milestone.
+
+See [Content agent](CONTENT_AGENT.md) for runnable commands, architecture and verification.
+
 ## Current progress
 
 - Task 1: The simulator build now passes using the installed Xcode 27.1 through its explicit developer path. Native launch, root selection, detail navigation, hollow-root surfaces and saved-root collection checks pass on iPhone 17e. Large iPhone, iPad and complete accessibility checks remain pending.
@@ -21,12 +36,12 @@ Build an approachable Arabic root dictionary for learners. Keep dictionary evide
 - Task 4: Implemented active sound Form I rules for all six explicit vowel pairs, with 62 paradigm cells, stored exceptions and unavailable-cell precedence. Both interfaces expose the shared results. There are 597 morphology checks, including 136 independent expected forms; Arabic editorial approval and broader irregular rules remain pending. See [Morphology and review handoff](MORPHOLOGY.md).
 - Task 5: Added typed root lookup, indexed canonical keys and explicit aliases, compatibility/diacritic normalization and prefix suggestions to both interfaces. Fifty-seven Swift and sixty JavaScript checks cover the shared input contract. The reviewed 100-root collection, update/rollback packaging and related nouns remain pending.
 - Task 6: The native root wheels now expose named root positions, selected Arabic values and adjustable accessibility controls. A complete spoken VoiceOver and Dynamic Type pass remains pending.
-- Task 8 preparation: The Awzaan display identity, opaque 1024px icon, first-run onboarding, beta support/privacy copy, Apple privacy manifest and export-compliance declaration are in place. Bundle ID `dev.lorenzobrown.ArabicRootTranslator` and support address `lorenzo@vydr.io` are confirmed. CAPTCHA is deliberately deferred for the invitation-only friends beta because enabling it also requires a native challenge-token flow. A fresh Release archive and local App Store Connect distribution export succeed; build 3 is uploaded, processed, and **Ready to Submit** in TestFlight. Tester setup and device sessions remain pending. See [Learner beta release](BETA_RELEASE.md).
+- Task 8 preparation: The Awzaan display identity, opaque 1024px icon, first-run onboarding, beta support/privacy copy, Apple privacy manifest and export-compliance declaration are in place. Bundle ID `dev.lorenzobrown.ArabicRootTranslator` and support address `lorenzo@vydr.io` are confirmed. CAPTCHA is deliberately deferred for the invitation-only friends beta because enabling it also requires a native challenge-token flow. A fresh Release archive and local App Store Connect distribution export succeed; build 3 is uploaded, processed, and **Ready to Submit** in TestFlight. The organizer is already installed through TestFlight; build 4 is uploaded by user report and its device regression is pending. See [Learner beta release](BETA_RELEASE.md).
 - Content pilot: Completed a reproducible import of 6 roots, 8 lexemes and 23 draft senses from pinned Wiktionary revisions. Twenty adapter checks supplement the 85 model checks. Four ambiguous items are deferred, and the pilot is available separately in the browser. See [Pilot import and editorial handoff](PILOT_IMPORT.md).
 
 **Review approach:** the user prefers friends to flag inconsistencies directly in the app. The issue-report UI, persistent outbox, anonymous Supabase client and hosted RLS schema are implemented; local policy checks, hosted isolation/quota checks and signed native delivery/retry checks pass. See [Feedback beta setup](FEEDBACK_BETA.md).
 
-**Next gate:** the friends-feedback connection is complete for Awzaan project `jxdwebvhkcvlicskwykx`. Anonymous Sign-Ins, the migration, public client configuration, hosted RLS/isolation, idempotent retries, the rolling quota and a signed native-UI delivery/relaunch retry were verified on October 22, 2026. CAPTCHA will stay off for the small invitation-only beta and must be implemented client-side before it is enabled for public distribution. Build 3 is now uploaded and processed; the next release operation is to configure the intended tester cohort and run the [TestFlight/device matrix](BETA_RELEASE.md). Friends' reports still go through review before any canonical correction. The [136-form worksheet](../tests/fixtures/sound-form-i-review.csv) and [23 imported meanings](../data/pilot/review.csv) remain useful references for that review.
+**Next gate:** the organizer has installed **1.0 (4)** and confirms that selector letters are separated at normal and largest text sizes, root shortcuts work, and Conjugate opens the selected root. The build 3 selector defect is resolved by user-reported device results, retained alongside the original screenshot. The organizer also confirms correct VoiceOver announcements, working wheel adjustments and restored focus after closing the report sheet. The organizer clarified that the held comment was test, so the earlier TESTFLIGHT-HOLD-01 absence query did not verify the actual item. Two test reports with distinct IDs/device creation times have arrived, both with correct meaning context. The organizer confirms creating those two drafts intentionally: two intended reports match two hosted IDs, resolving the duplicate concern. Hold/resume passes by user report with hosted meaning receipts verified; the original actual-comment absence check was not independently captured. Next run typed vocalized-root and invalid/missing-input checks. Broader detail/conjugation/report-sheet larger-text coverage and the remaining device cases are still pending. Offline saved-root use passes by user report, and its earlier `Testflight message` report was verified once in Supabase with the expected stored-cell context. Meaning/generated-cell reporting still needs device coverage. Reuse the organizer's existing tester enrollment; external friends testing is deferred. See [TestFlight setup and device checks](TESTFLIGHT_SETUP.md).
 
 ## Sequential implementation tasks
 

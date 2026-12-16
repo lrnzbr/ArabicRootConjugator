@@ -6,6 +6,12 @@ Awzaan is a preliminary redesign of the original SwiftUI ArabicRootTranslator ap
 
 The name **Awzaan** comes from أوزان, patterns or measures, reflecting the app's focus on Arabic roots and morphological forms. The visual direction uses warm paper, forest green, large Arabic text, and a small botanical word-family illustration.
 
+## Local content agent
+
+The [local content agent](docs/CONTENT_AGENT.md) uses your existing Codex sign-in to extract bounded PDF page batches, validate evidence, retain review history and publish offline resources. The first real batch adds six draft roots and twelve meanings: the app now contains **9 roots, 13 lexemes and 19 senses**. Browse all roots in the native app or browser. New content remains pending Arabic review; this is a local source update, not a new TestFlight release.
+
+Metadata supports independently sourced domain, register, region, variety, frequency and future custom dimensions, with nested JSON details. PostgreSQL stores the versioned private catalog in Supabase; vectors remain an optional future semantic index. See the workflow for extraction, review, metadata packages, backups and next tasks.
+
 ## Try the preview
 
 From this repository root:
@@ -14,7 +20,7 @@ From this repository root:
 python3 -m http.server 8766 --bind 127.0.0.1
 ```
 
-Open [the interactive preview](http://127.0.0.1:8766/prototype/). It supports desktop and phone layouts, scrolling letter wheels, arrow buttons and keyboard controls, root results, verb details, examples, saved roots, and a local voting demonstration. Serve the repository root. The browser reads a generated projection of the canonical seed dictionary; the checks verify that projection stays current.
+Open [the interactive preview](http://127.0.0.1:8766/prototype/). It supports desktop and phone layouts, scrolling letter wheels, arrow buttons and keyboard controls, root results, verb details, examples, saved roots, and a local voting demonstration. Serve the repository root. The browser reads a generated projection of the canonical dictionary; the checks verify that projection stays current.
 
 Saved roots persist in this browser. Votes reset when a detail panel is opened; nothing is submitted to a server. The browser is a companion for design review, while the iOS app remains SwiftUI.
 
@@ -22,9 +28,9 @@ Type an Arabic root or use the wheels. Typed lookup accepts vowel marks, tatweel
 
 Flags beside meanings and forms open an issue report. Reports are saved before sending, with an outbox for retry or keeping an unsent report on-device. The friends-beta Supabase project, RLS schema, anonymous authentication, live Data API isolation/quota checks and signed native delivery/relaunch retry are verified. See [feedback beta setup](docs/FEEDBACK_BETA.md).
 
-The native app now uses the Awzaan display name, first-run learner onboarding, an in-app support/privacy explanation, an Apple privacy manifest and an export-compliance declaration. CAPTCHA is deferred for the invitation-only beta. Awzaan 1.0 build 3 has been uploaded, processed by App Store Connect and is **Ready to Submit** in TestFlight; tester setup and the physical-device matrix are the next release operations. See [learner beta release](docs/BETA_RELEASE.md).
+The native app uses the Awzaan display name, first-run learner onboarding, an in-app support/privacy explanation, an Apple privacy manifest and an export-compliance declaration. CAPTCHA is deferred for the invitation-only beta. Awzaan 1.0 build 4 is installed through TestFlight and has passed the user’s selector spacing, VoiceOver and held-report/resume checks. New content-agent changes have not been distributed. See [learner beta release](docs/BETA_RELEASE.md).
 
-Choose **Imported pilot** in the dataset selector, or open [the pilot preview](http://127.0.0.1:8766/prototype/?dataset=pilot), to explore 6 roots, 8 verbs and 23 draft English senses imported from pinned Wiktionary revisions. Missing paradigms remain visibly unrecorded. The [review worksheet](data/pilot/review.csv), [credits](data/pilot/credits.html) and [import guide](docs/PILOT_IMPORT.md) are included. All pilot content awaits Arabic editorial review; the native app continues to use the original seed.
+Choose **Imported pilot** in the dataset selector, or open [the pilot preview](http://127.0.0.1:8766/prototype/?dataset=pilot), to explore 6 roots, 8 verbs and 23 draft English senses imported from pinned Wiktionary revisions. Missing paradigms remain visibly unrecorded. The [review worksheet](data/pilot/review.csv), [credits](data/pilot/credits.html) and [import guide](docs/PILOT_IMPORT.md) are included. All pilot content awaits Arabic editorial review; the native app uses the seed plus the separate PDF-derived draft batch.
 
 ## Open the iOS app
 
@@ -32,9 +38,9 @@ Open `ArabicRootTranslator/ArabicRootTranslator.xcodeproj` in Xcode and run the 
 
 The new flow is Explore → Root family → Verb detail. Saved roots and Field notes are separate tabs. The older mood, pronoun and translation screens remain in the project as historical scaffolding and are not linked from the new flow.
 
-## Seed dictionary
+## Offline dictionary
 
-`ArabicRootTranslator/ArabicRootTranslator/roots.json` is the version 2 canonical source for the SwiftUI app and browser preview. It contains three roots and seven sample verb entries:
+`ArabicRootTranslator/ArabicRootTranslator/roots.json` is the version 2 canonical source for the SwiftUI app and browser preview. It contains nine roots and thirteen verb entries (nineteen meanings). The original three-root base is preserved in `data/seed/lexicon.json`:
 
 | Root | Family | Included forms |
 | --- | --- | --- |
@@ -42,9 +48,9 @@ The new flow is Explore → Root family → Verb detail. Saved roots and Field n
 | علم | Knowing and learning | I, II, V |
 | قول | Saying | I, with explicit hollow-root forms |
 
-The model separates roots, lexemes, senses, examples, sources and inflection cells. It supports overlapping irregular classes, multiple Form I vowel classes, per-sense citations, source-scoped form availability and explicit lexical overrides. Entries store their past, present and imperative explicitly. The bounded sound Form I provider generates additional inflections only for existing lexemes with explicit vowel classes and a matching lemma. It never invents dictionary meanings from root permutations. Unknown combinations display a missing-entry state; forms without entries are labeled “Not yet reviewed.” Neither state claims that a root or form is linguistically impossible.
+The model separates roots, lexemes, senses, examples, sources and inflection cells. It supports overlapping irregular classes, multiple Form I vowel classes, per-sense citations, source-scoped form availability and explicit lexical overrides. The original entries store past, present and imperative explicitly; PDF drafts retain only the written headword when other cells are unrecorded. The bounded sound Form I provider generates additional inflections only for existing lexemes with explicit vowel classes and a matching lemma. It never invents dictionary meanings from root permutations. Unknown combinations display a missing-entry state; forms without entries are labeled “Not yet reviewed.” Neither state claims that a root or form is linguistically impossible.
 
-All seed meanings and original example sentences await Arabic editorial review. Root-level references are the Quranic Arabic Corpus entries for [كتب](https://corpus.quran.com/qurandictionary.jsp?q=ktb), [علم](https://corpus.quran.com/qurandictionary.jsp?q=Elm), and [قول](https://corpus.quran.com/qurandictionary.jsp?q=qwl). Those links establish root usage, not all modern senses or the original learning sentences. The correspondence and subscription senses also have pinned Wiktionary references recorded in the version 2 document; editorial approval is still pending. No Hans Wehr text has been imported.
+All seed meanings and original example sentences await Arabic editorial review. Root-level references are the Quranic Arabic Corpus entries for [كتب](https://corpus.quran.com/qurandictionary.jsp?q=ktb), [علم](https://corpus.quran.com/qurandictionary.jsp?q=Elm), and [قول](https://corpus.quran.com/qurandictionary.jsp?q=qwl). Those links establish root usage, not all modern senses or the original learning sentences. The correspondence and subscription senses also have pinned Wiktionary references recorded in the version 2 document; editorial approval is still pending. A small PDF-derived batch is now included as unreviewed drafts with page citations; see the content agent workflow.
 
 ## Design references
 

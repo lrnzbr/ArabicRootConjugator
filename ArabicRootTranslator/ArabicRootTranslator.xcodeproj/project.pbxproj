@@ -7,14 +7,14 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		AB1000000000000000000001 /* roots.json in Resources */ = {isa = PBXBuildFile; fileRef = AB1000000000000000000002 /* roots.json */; };
+		AB2000000000000000000001 /* SoundFormIMorphology.swift in Sources */ = {isa = PBXBuildFile; fileRef = AB2000000000000000000002 /* SoundFormIMorphology.swift */; };
+		AB3000000000000000000001 /* RootSearch.swift in Sources */ = {isa = PBXBuildFile; fileRef = AB3000000000000000000002 /* RootSearch.swift */; };
+		AB4000000000000000000001 /* Feedback.swift in Sources */ = {isa = PBXBuildFile; fileRef = AB4000000000000000000002 /* Feedback.swift */; };
+		AB5000000000000000000001 /* FeedbackViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = AB5000000000000000000002 /* FeedbackViews.swift */; };
+		AB6000000000000000000001 /* ../config/feedback-config.json in Resources */ = {isa = PBXBuildFile; fileRef = AB6000000000000000000002 /* ../config/feedback-config.json */; };
 		AB7000000000000000000001 /* BetaReadinessViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = AB7000000000000000000002 /* BetaReadinessViews.swift */; };
 		AB7000000000000000000003 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = AB7000000000000000000004 /* PrivacyInfo.xcprivacy */; };
-		AB6000000000000000000001 /* feedback-config.json in Resources */ = {isa = PBXBuildFile; fileRef = AB6000000000000000000002 /* feedback-config.json */; };
-		AB5000000000000000000001 /* FeedbackViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = AB5000000000000000000002 /* FeedbackViews.swift */; };
-		AB4000000000000000000001 /* Feedback.swift in Sources */ = {isa = PBXBuildFile; fileRef = AB4000000000000000000002 /* Feedback.swift */; };
-		AB3000000000000000000001 /* RootSearch.swift in Sources */ = {isa = PBXBuildFile; fileRef = AB3000000000000000000002 /* RootSearch.swift */; };
-		AB2000000000000000000001 /* SoundFormIMorphology.swift in Sources */ = {isa = PBXBuildFile; fileRef = AB2000000000000000000002 /* SoundFormIMorphology.swift */; };
-		AB1000000000000000000001 /* roots.json in Resources */ = {isa = PBXBuildFile; fileRef = AB1000000000000000000002 /* roots.json */; };
 		EB018D1D2935250E003B4D69 /* ArabicRootTranslatorApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = EB018D1C2935250E003B4D69 /* ArabicRootTranslatorApp.swift */; };
 		EB018D1F2935250E003B4D69 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = EB018D1E2935250E003B4D69 /* ContentView.swift */; };
 		EB018D212935250F003B4D69 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = EB018D202935250F003B4D69 /* Assets.xcassets */; };
@@ -29,14 +29,14 @@
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
+		AB1000000000000000000002 /* roots.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = roots.json; sourceTree = "<group>"; };
+		AB2000000000000000000002 /* SoundFormIMorphology.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SoundFormIMorphology.swift; sourceTree = "<group>"; };
+		AB3000000000000000000002 /* RootSearch.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootSearch.swift; sourceTree = "<group>"; };
+		AB4000000000000000000002 /* Feedback.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Feedback.swift; sourceTree = "<group>"; };
+		AB5000000000000000000002 /* FeedbackViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FeedbackViews.swift; sourceTree = "<group>"; };
+		AB6000000000000000000002 /* ../config/feedback-config.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "../config/feedback-config.json"; sourceTree = "<group>"; };
 		AB7000000000000000000002 /* BetaReadinessViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BetaReadinessViews.swift; sourceTree = "<group>"; };
 		AB7000000000000000000004 /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; lastKnownFileType = text.xml; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
-		AB6000000000000000000002 /* feedback-config.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "../config/feedback-config.json"; sourceTree = "<group>"; };
-		AB5000000000000000000002 /* FeedbackViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FeedbackViews.swift; sourceTree = "<group>"; };
-		AB4000000000000000000002 /* Feedback.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Feedback.swift; sourceTree = "<group>"; };
-		AB3000000000000000000002 /* RootSearch.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootSearch.swift; sourceTree = "<group>"; };
-		AB2000000000000000000002 /* SoundFormIMorphology.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SoundFormIMorphology.swift; sourceTree = "<group>"; };
-		AB1000000000000000000002 /* roots.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = roots.json; sourceTree = "<group>"; };
 		EB018D192935250E003B4D69 /* ArabicRootTranslator.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = ArabicRootTranslator.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		EB018D1C2935250E003B4D69 /* ArabicRootTranslatorApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ArabicRootTranslatorApp.swift; sourceTree = "<group>"; };
 		EB018D1E2935250E003B4D69 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
@@ -72,7 +72,7 @@
 				EB2603962BBFAAE900C6AAEF /* Model.swift */,
 				AB2000000000000000000002 /* SoundFormIMorphology.swift */,
 				AB3000000000000000000002 /* RootSearch.swift */,
-				AB6000000000000000000002 /* feedback-config.json */,
+				AB6000000000000000000002 /* ../config/feedback-config.json */,
 				AB5000000000000000000002 /* FeedbackViews.swift */,
 				AB4000000000000000000002 /* Feedback.swift */,
 				EB018D1B2935250E003B4D69 /* ArabicRootTranslator */,
@@ -172,7 +172,7 @@
 			files = (
 				AB1000000000000000000001 /* roots.json in Resources */,
 				AB7000000000000000000003 /* PrivacyInfo.xcprivacy in Resources */,
-				AB6000000000000000000001 /* feedback-config.json in Resources */,
+				AB6000000000000000000001 /* ../config/feedback-config.json in Resources */,
 				EB018D242935250F003B4D69 /* Preview Assets.xcassets in Resources */,
 				EB018D212935250F003B4D69 /* Assets.xcassets in Resources */,
 			);
@@ -325,7 +325,7 @@
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 3;
+				CURRENT_PROJECT_VERSION = 5;
 				DEVELOPMENT_ASSET_PATHS = "\"ArabicRootTranslator/Preview Content\"";
 				DEVELOPMENT_TEAM = L63W9QSW59;
 				ENABLE_PREVIEWS = YES;
@@ -356,7 +356,7 @@
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 3;
+				CURRENT_PROJECT_VERSION = 5;
 				DEVELOPMENT_ASSET_PATHS = "\"ArabicRootTranslator/Preview Content\"";
 				DEVELOPMENT_TEAM = L63W9QSW59;
 				ENABLE_PREVIEWS = YES;
