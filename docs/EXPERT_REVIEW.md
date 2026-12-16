@@ -1,6 +1,6 @@
 # Community submissions and expert review
 
-Work in progress; version 1.0 (6) is being prepared for TestFlight. Upload and tester availability require separate verification.
+Work in progress; version 1.0 (6) is signed and exported, but upload needs the existing Apple account refreshed in Xcode. See COMMUNITY_BETA_RELEASE.md for the actual failure and retry handoff.
 
 ## Runtime
 

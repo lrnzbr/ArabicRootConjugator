@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
-  "state": "community_review_release_preparation",
+  "state": "community_review_upload_blocked_on_apple_account",
   "appName": "Awzaan",
   "bundleID": "dev.lorenzobrown.ArabicRootTranslator",
   "appleTeamID": "L63W9QSW59",
   "candidate": {
     "marketingVersion": "1.0",
     "buildNumber": "6",
-    "currentHostedStatus": "not_uploaded",
-    "localStatus": "release_checks_passed_archive_pending",
-    "uploadEvidence": null
+    "currentHostedStatus": "upload_blocked_before_delivery",
+    "localStatus": "signed_archive_and_distribution_export_passed",
+    "uploadEvidence": "Xcode exportArchive Failed to Use Accounts: App Store Connect access for team L63W9QSW59 is required. No upload success or processing evidence."
   },
   "externalGroup": {
     "name": "Awzaan Friends Beta",
@@ -25,7 +25,7 @@
   "locale": "en-US",
   "testerEmails": [],
   "pending": [
-    "Sign, export and upload committed main as 1.0 (6)",
+    "Refresh the existing Apple account in Xcode Settings > Accounts for team L63W9QSW59, then retry build 6 upload",
     "Verify Apple processing and availability to the existing organizer enrollment",
     "Configure/verify portal confirmation URL and SMTP, confirm organizer account, and activate first administrator",
     "Run native suggestion delivery, offline/relaunch/retry and exactly-one-row verification on a physical device",

@@ -2,7 +2,7 @@
 
 ## Candidate and scope
 
-Release preparation is in progress. Build 6 has not yet been verified as uploaded or available to testers. Build 5 is the previously verified upload; build 4 is the last physical-device installation reported by the organizer.
+Build 6 is signed and exported. Its upload is blocked by the existing Apple account authentication; it has not been verified as uploaded or available to testers. Build 5 is the previously verified upload; build 4 is the last physical-device installation reported by the organizer.
 
 Build 6 adds native sourced translation suggestions, save-before-send persistence, a retry inbox, paginated online expert-approved meanings and the external expert portal link. It preserves the existing bundled nine-root/nineteen-meaning offline dictionary, conjugation, bookmarks and contextual issue reports. Imported PDF meanings remain pending in the hosted moderation queue; they do not become public or offline content automatically.
 
@@ -28,3 +28,14 @@ Prepared tester instructions and Apple review notes are under `config/testflight
 - Keep the project active, email confirmation enabled and the existing anonymous sign-in path usable. CAPTCHA requires a native challenge flow before it can be enabled for native anonymous submissions.
 - Test a sourced suggestion, then an offline/relaunch/reconnect/retry. Retain the unique test marker so exactly-one-row delivery and correct Arabic/meaning context can be checked in Supabase.
 - Keep the Mac online with the original PDF and private `.content-agent/` state available while the full-page extraction worker runs. Use the coverage report to inspect skipped/quarantined material after completion.
+
+
+## Actual build-6 outcome
+
+- Full release checks passed; signed iOS archive and App Store Connect export both succeeded.
+- Archived application source: `446e13bf5c4dffd928eb5d0102238b20b81f29df`. Later handoff edits affect release documentation/configuration only.
+- Verified IPA: 4,810,574 bytes; SHA-256 `5544d98a5b0fcb2a5bb601e6cbf104b1524a48f061bd17872463be6b2d78ebd9`.
+- Bundle/version/build are `dev.lorenzobrown.ArabicRootTranslator`, 1.0 (6). The exported dictionary exactly matches the repository resource. No PDF, private content-agent state or .p8 key is bundled.
+- The upload attempt exited 70 with `error: exportArchive Failed to Use Accounts` and requested App Store Connect account access for team `L63W9QSW59`. It did not report upload success or Apple processing. Do not claim build 6 is in TestFlight.
+- Refresh the existing Apple account in Xcode → Settings → Accounts for that team, then retry. No password or private-key contents belong in chat. The signed archive/export and logs remain available locally under `.release-artifacts/1.0-6/`.
+- Prepared metadata under `config/testflight/` has not been applied in App Store Connect; the browser has no authenticated Apple session. After processing, verify the existing tester group's build selection and apply the new What to Test notes.
